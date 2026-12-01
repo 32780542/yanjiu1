@@ -1,5 +1,7 @@
 # 局部感知的时距交错编队与车道收缩
 
+[2026.12.2 无网联阶段存档：论文、详细讲解与复现实验](docs/archive/2026.12.2/README.md)
+
 **12 月 1 日研究分支**从 GitHub 的 `11.24版` 建立。本机研究目录为 `D:\yanjiu1\keyan1-dec01`。在此处运行 `python runrun.py corridor --mode geometry --case 222 --gui`，可观察六辆车经过连续三变二、二变三。要看有限视野如何影响更长的车队，用 `python runrun.py corridor --mode visible --cars 24 --spacing 24 --seed 120101 --gui` 打开同一条路的 24 车实测案例。两项研究分别检验实车能否接近最少换道下界，以及目标道后车在什么条件下能主动打开间隙。[研究结论、逐例数据和复现入口](docs/experiments/2026-12-01-local/README.md)
 
 本机的 12 月研究工作区采用 Git 稀疏检出，省去 326 份旧实验压缩包的重复副本，共 1,557 MiB。这些历史文件保存在仓库提交中。如需在本机查阅全部旧压缩包，在该研究目录运行 `git sparse-checkout disable` 即可恢复。
