@@ -1,0 +1,15 @@
+population,prediction,solver_reason,initial_issue,pairs,unknown,known,started,centered,ahead_at_center,strict,centered_not_strict,no_movement_by_6s,moving_unfinished_at_6s,aborted,wrong_direction,already_moving,unknown_identity,unknown_end,strict_fraction_all,strict_fraction_known
+first_call,active,yield,,390,0,390,319,312,308,278,34,71,7,0,0,0,0,0,0.7128205128205128,0.7128205128205128
+first_call,coast,coast,,516,0,516,348,336,331,316,20,168,12,0,0,0,0,0,0.6124031007751938,0.6124031007751938
+first_call,infeasible,comfort_or_speed,,886,0,886,476,438,328,284,154,410,38,0,0,0,0,0,0.32054176072234764,0.32054176072234764
+first_call,infeasible,entrant_front,,2774,0,2774,2256,2163,2084,1618,545,518,93,0,0,0,0,0,0.5832732516222062,0.5832732516222062
+first_call,infeasible,receiver_rear,,717,0,717,392,363,256,194,169,325,29,0,0,0,0,0,0.2705718270571827,0.2705718270571827
+first_call,not_applicable,coast,already_moving,80,80,0,0,0,0,0,0,0,0,0,0,80,0,0,0.0,
+first_call,not_applicable,entrant_front,already_moving,938,938,0,0,0,0,0,0,0,0,0,0,938,0,0,0.0,
+first_call,not_applicable,receiver_rear,already_moving,19,19,0,0,0,0,0,0,0,0,0,0,19,0,0,0.0,
+first_call,not_applicable,yield,already_moving,26,26,0,0,0,0,0,0,0,0,0,0,26,0,0,0.0,
+first_eligible,active,yield,,396,0,396,323,316,312,282,34,73,7,0,0,0,0,0,0.7121212121212122,0.7121212121212122
+first_eligible,coast,coast,,803,0,803,547,528,522,503,25,256,19,0,0,0,0,0,0.6264009962640099,0.6264009962640099
+first_eligible,infeasible,comfort_or_speed,,889,0,889,477,439,329,285,154,412,38,0,0,0,0,0,0.3205849268841395,0.3205849268841395
+first_eligible,infeasible,entrant_front,,2870,0,2870,2307,2210,2131,1653,557,563,97,0,0,0,0,0,0.5759581881533101,0.5759581881533101
+first_eligible,infeasible,receiver_rear,,738,0,738,406,377,269,206,171,332,29,0,0,0,0,0,0.2791327913279133,0.2791327913279133
