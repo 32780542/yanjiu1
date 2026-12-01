@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "bd09f9467f4a8b221261adc6e0d3dec662df29e74bbb7a65286e65f0cd0ebdfe",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "ad52c24369eac9befeb7c5591cb5595c8120b8115f218020f7d51d7fe9a967fc"
+  },
+  "flow": 2000,
+  "seed": 120301,
+  "target": {
+    "window": 60,
+    "t": 67.7,
+    "r": "v1_00239",
+    "e": "v2_00225"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 73.7,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 67.7,
+      "e": "v2_00225",
+      "r": "v1_00239",
+      "source": 2,
+      "target": 1,
+      "initial_dx": 14.625131777577053,
+      "brake": 0.5661745331932536,
+      "first_cap": 21.32787337405775,
+      "prior_speed": 20.884490827377075,
+      "safety_speed": 24.51060771117543,
+      "lowers_first_command": false,
+      "equivalence": {
+        "world_prefix_sha256": "401928e2e81c71a87b97cc8bd6cf5dea1556ed6471e7ff6ccf9233543142ffb7",
+        "trigger_state_sha256": "8d26b29414e69dd2200521794362ee8573866107e771abea60a83751c20b9ede",
+        "issued_prefix_sha256": "89247d844dd96824d5dac14876745c172ed5aacfd74b4087373a19330b025fb2",
+        "frames": 677,
+        "vehicle_frames": 33195,
+        "vehicle_count": 95,
+        "issued": 33463,
+        "driver_memories_sha256": "441f34d7c1b50defbdeb8122b79b0c5a09cbe9dd0d3f0b00234c667b39f93563",
+        "tracks_sha256": "396789e3ac16af5618c0fbefef8a76a7a6ee2bef83142b154ea50b949ef64685",
+        "pending_departed_arrived_sha256": "71bc07f1e620addc56fa0f26035c725eb760e8bbe8ae168afe8a8e8f67e23a7c",
+        "focal_input_sha256": "7a85821ff8367f51b68b3668e0da9f66a5bdc6542e208d6dcc838891262d59d7"
+      },
+      "window": 60,
+      "motion": 68.3,
+      "center": 69.3,
+      "ahead_at_center": true,
+      "min_rear": 12.323826999999937,
+      "min_other": 8.59722499999998,
+      "direct_throughout": true,
+      "r_occupies": true,
+      "all_clear": true,
+      "outcome": "strict",
+      "strict": true
+    }
+  ]
+}

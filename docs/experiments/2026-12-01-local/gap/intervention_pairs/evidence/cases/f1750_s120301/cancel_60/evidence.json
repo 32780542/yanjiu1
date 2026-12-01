@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "b0b7428fd931065f41ca19490b3b7259b566b08a07faffd6ee48985cd20d5871",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "0b5fae2f8a25731c212bf1c4499df22dd55f83c0ae09b58e246cb5944070b7bd"
+  },
+  "flow": 1750,
+  "seed": 120301,
+  "target": {
+    "window": 60,
+    "t": 65.2,
+    "r": "v0_00221",
+    "e": "v2_00209"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 71.2,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 65.2,
+      "e": "v2_00209",
+      "r": "v0_00221",
+      "source": 1,
+      "target": 0,
+      "initial_dx": 14.538946846405452,
+      "brake": 0.454409333422592,
+      "first_cap": 29.286599852767413,
+      "prior_speed": 28.832040786109673,
+      "safety_speed": 31.949067703577633,
+      "lowers_first_command": false,
+      "equivalence": {
+        "world_prefix_sha256": "3f2d7304e25c2795a3df8fbfb468ad251ad10063937fc9077c3fc822d7dc0002",
+        "trigger_state_sha256": "ca0b57b880019b4f91a50012d8b08c63406c6cd57ffde18d8132667f13cc1d0e",
+        "issued_prefix_sha256": "b74f96e5730eac755ed6406d20a90ba45545e88a59eb3cff9178ac34570b83b7",
+        "frames": 652,
+        "vehicle_frames": 27526,
+        "vehicle_count": 84,
+        "issued": 27758,
+        "driver_memories_sha256": "81c881b122cbed1e2367153d024f290b28305719f9a65880353bcd86e7acac1d",
+        "tracks_sha256": "f8ce2b053ff51708ca19f1b60795c0214063b6c4296120890ed487368083ef68",
+        "pending_departed_arrived_sha256": "f5fc36631f5449b716593f4d4fb74e74ac204460aae177307dcc47369466f6e8",
+        "focal_input_sha256": "6acad9219fb7f89f11e72c96b80cef95c9322c281d2cc2777275709c878ac793"
+      },
+      "window": 60,
+      "motion": 66.9,
+      "center": 67.9,
+      "ahead_at_center": true,
+      "min_rear": 10.741054000000076,
+      "min_other": 23.17267099999981,
+      "direct_throughout": true,
+      "r_occupies": true,
+      "all_clear": true,
+      "outcome": "strict",
+      "strict": true
+    }
+  ]
+}

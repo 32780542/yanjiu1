@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "129a8ef49ea81641c689265f1e3c683cb8c9683e2fe45bdc1c4e49197fdde88d",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "900f55179eb69d94710876e22492d31d77f996e87e8978ac0ed3230b54db2a0d"
+  },
+  "flow": 2000,
+  "seed": 120302,
+  "target": {
+    "window": 420,
+    "t": 422.0,
+    "r": "v2_03700",
+    "e": "v1_03699"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 428.0,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 422.0,
+      "e": "v1_03699",
+      "r": "v2_03700",
+      "source": 0,
+      "target": 1,
+      "initial_dx": 15.199531306027666,
+      "brake": 1.455170491817203,
+      "first_cap": 27.350318225440013,
+      "prior_speed": 26.995835274621733,
+      "safety_speed": 32.761321514947134,
+      "lowers_first_command": false,
+      "equivalence": {
+        "world_prefix_sha256": "699a41e5af71fbcd031974fb680ad221cd969e758e889f85d7d3bceb3d09eba7",
+        "trigger_state_sha256": "3d636341d4555750a7a69f7533b1c5f393a397b93ddba76f18e459584cf1d7ed",
+        "issued_prefix_sha256": "282b9e7430b99815e045aa727e497dd624b2802a9807435a7df14ad26c710042",
+        "frames": 4220,
+        "vehicle_frames": 746148,
+        "vehicle_count": 191,
+        "issued": 750559,
+        "driver_memories_sha256": "881fdee421caf78bc369c5ee6e2cb480ca1d2ff76e170622904d4a176af24f5a",
+        "tracks_sha256": "cf743a52e90966b814b86a5eeda68c0ab8d3a80d00e3d38248011bcb415e88cc",
+        "pending_departed_arrived_sha256": "b88cdf0903ad279c700a3c8c363e238322a8c3202ab48a52e21b17d34366a805",
+        "focal_input_sha256": "738f29099ff0841af207f49c49a4b9a85dc0c03018e99f2b4ac9ec983b1f8f48"
+      },
+      "window": 420,
+      "motion": 423.1,
+      "center": 424.1,
+      "ahead_at_center": true,
+      "min_rear": 12.421685999999909,
+      "min_other": 22.31873600000017,
+      "direct_throughout": true,
+      "r_occupies": true,
+      "all_clear": true,
+      "outcome": "strict",
+      "strict": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "37917ea1e8e6d4f3115f458048dc07b1a6551f789e8d54dc9be470999621a0b1",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "734a30d9262de0ce982e00393360dfffc3cc49cff0b6bd00db3613fc83813bbf"
+  },
+  "flow": 1500,
+  "seed": 120302,
+  "target": {
+    "window": 60,
+    "t": 108.2,
+    "r": "v1_00613",
+    "e": "v2_00630"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 114.2,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 108.2,
+      "e": "v2_00630",
+      "r": "v1_00613",
+      "source": 2,
+      "target": 1,
+      "initial_dx": 15.946784604685035,
+      "brake": 0.04774790923208153,
+      "first_cap": 19.82299307270736,
+      "prior_speed": 20.327767863630566,
+      "safety_speed": 23.896898662285633,
+      "lowers_first_command": true,
+      "equivalence": {
+        "world_prefix_sha256": "043fc04027f37395970033caf627261797199c0f142971fb161b377ada369285",
+        "trigger_state_sha256": "0dfba73a141af04494b17ccb044ce20ac7ef5563f5351fcc0c4ce4764975685d",
+        "issued_prefix_sha256": "917c4f845e2aab6189f282b86902623526b9a3066b99ba62db39830c3a2749e1",
+        "frames": 1082,
+        "vehicle_frames": 89015,
+        "vehicle_count": 153,
+        "issued": 89527,
+        "driver_memories_sha256": "8cb9b10140867bcfc8ee33625dfdb0b5493270d4120a08f6224b8feae14f81b2",
+        "tracks_sha256": "7a435db67c0ad4d0b41d52019a9fecdb779e0a69acfcb0bde96f89b2b0c762a6",
+        "pending_departed_arrived_sha256": "bd0e5769eab94b2274a1fc6bd0f0a7d61b016ee4b2858321da1cb90f9d877710",
+        "focal_input_sha256": "93cea9fdd46619ecdb647ce6420e5376f3f6b8b08081dafe60d646c9b8b49288"
+      },
+      "window": 60,
+      "motion": 108.5,
+      "center": 109.5,
+      "ahead_at_center": true,
+      "min_rear": 15.17500300000006,
+      "min_other": 18.863823999999795,
+      "direct_throughout": true,
+      "r_occupies": true,
+      "all_clear": true,
+      "outcome": "strict",
+      "strict": true
+    }
+  ]
+}

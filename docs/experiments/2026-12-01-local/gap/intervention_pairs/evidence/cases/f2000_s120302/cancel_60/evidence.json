@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "129a8ef49ea81641c689265f1e3c683cb8c9683e2fe45bdc1c4e49197fdde88d",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "900f55179eb69d94710876e22492d31d77f996e87e8978ac0ed3230b54db2a0d"
+  },
+  "flow": 2000,
+  "seed": 120302,
+  "target": {
+    "window": 60,
+    "t": 63.1,
+    "r": "v1_00144",
+    "e": "v1_00121"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 69.1,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 63.1,
+      "e": "v1_00121",
+      "r": "v1_00144",
+      "source": 0,
+      "target": 1,
+      "initial_dx": 9.472635011154807,
+      "brake": 0.7667939300515975,
+      "first_cap": 22.41473957042127,
+      "prior_speed": 22.99141896342643,
+      "safety_speed": 25.67973425744383,
+      "lowers_first_command": true,
+      "equivalence": {
+        "world_prefix_sha256": "bfbf551d0ec634fa2bf1408bacb9b9c45160c4595fa568ce4c66cdd3478885a2",
+        "trigger_state_sha256": "575a2eaebca32f992b0edc731ff1d7118aee1831d5da939506cc2caa170483d5",
+        "issued_prefix_sha256": "498226873e395ca3c9d83c81ec4d690b0bff75062d064b6966c802978d38ba6a",
+        "frames": 631,
+        "vehicle_frames": 37419,
+        "vehicle_count": 119,
+        "issued": 37783,
+        "driver_memories_sha256": "1620713c5e122e7e0d0b73213e5856fda1321dfc6c7c3245a580791c271dce2d",
+        "tracks_sha256": "29b9df82f56bc150d88f71a199ec868b509c1ba0fbd728a1ecb8b9cc4f06bd5b",
+        "pending_departed_arrived_sha256": "d65956ef395e1ee639c6fb55cd54d055bb89039c3245b650aa3660f9e2dc0c62",
+        "focal_input_sha256": "22cf33b76c05941e21772afab4d5659fcdc8de54e79a305b72615483ffe2d1a8"
+      },
+      "window": 60,
+      "motion": null,
+      "center": null,
+      "ahead_at_center": null,
+      "min_rear": null,
+      "min_other": null,
+      "direct_throughout": true,
+      "r_occupies": true,
+      "all_clear": true,
+      "outcome": "no_completion_by_6s",
+      "strict": false
+    }
+  ]
+}

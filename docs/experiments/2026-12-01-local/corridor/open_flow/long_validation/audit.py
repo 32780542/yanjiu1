@@ -80,6 +80,11 @@ def audit(data):
         assert index[str(flow),str(seed),MODES[0]]['hash'] in digests
         assert len(tape)==group['requested_each']
         tapes[str(flow),str(seed)]=tape
+    for seed in {seed for _,seed in tapes}:
+        by_flow=sorted((int(flow),tape) for (flow,s),tape in tapes.items() if s==seed)
+        for (_,low),(_,high) in zip(by_flow,by_flow[1:]):
+            low_ids={r['vehicle_id'] for r in low}
+            assert low==[r for r in high if r['vehicle_id'] in low_ids]
     sampled=hits=frames=0
     with ZipFile(data/'evidence.zip') as z:
         assert z.testzip() is None

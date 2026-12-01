@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "37917ea1e8e6d4f3115f458048dc07b1a6551f789e8d54dc9be470999621a0b1",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "734a30d9262de0ce982e00393360dfffc3cc49cff0b6bd00db3613fc83813bbf"
+  },
+  "flow": 1500,
+  "seed": 120302,
+  "target": {
+    "window": 240,
+    "t": 285.7,
+    "r": "v0_02402",
+    "e": "v1_02406"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 291.7,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 285.7,
+      "e": "v1_02406",
+      "r": "v0_02402",
+      "source": 1,
+      "target": 0,
+      "initial_dx": 0.029947170358582298,
+      "brake": 0.11668552325559271,
+      "first_cap": 19.160752778378974,
+      "prior_speed": 19.672421330704534,
+      "safety_speed": 26.409502442450126,
+      "lowers_first_command": true,
+      "equivalence": {
+        "world_prefix_sha256": "87a66935936763f6599564ce1f93228e438aec156c552535c344ef57940d682a",
+        "trigger_state_sha256": "8a182ad2e44c16eab6b150291caa167acbde2eae487da1cc59ba13d3aead93e7",
+        "issued_prefix_sha256": "42131b55d485dff5a6a805f57824456cddedec8394edc77763a30ed62b1a7166",
+        "frames": 2857,
+        "vehicle_frames": 354605,
+        "vehicle_count": 146,
+        "issued": 356396,
+        "driver_memories_sha256": "9db0f891e096f2742198fc14b6c07be04bcddd467a83d59a30776edab007cc66",
+        "tracks_sha256": "bdf91d5f4e11602b53b54f55c6ececba3bd85bebb0995dbe179e3640d94caeb6",
+        "pending_departed_arrived_sha256": "3d5cffefef7ff12ac8504f51f5b252211b4c166ed796d06aca3161148cfb344f",
+        "focal_input_sha256": "aba3359f322332d759e1261a245e3c1df4e9bcacb86177b3a7a4507a95c0644e"
+      },
+      "window": 240,
+      "motion": 287.5,
+      "center": 288.5,
+      "ahead_at_center": false,
+      "min_rear": -21.169515000000047,
+      "min_other": 16.021442999999863,
+      "direct_throughout": false,
+      "r_occupies": true,
+      "all_clear": false,
+      "outcome": "centered_but_not_strict",
+      "strict": false
+    }
+  ]
+}

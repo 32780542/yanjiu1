@@ -1,0 +1,58 @@
+{
+  "tape": {
+    "demand": "f548b346502fba4933edfac9779ac2f2cab1dda2bcc22fe6f68b826fedeb8939",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "083be8115b0d18648a4e56f8910e699de3329b636d332d87380a22f4d4b83a38"
+  },
+  "flow": 1500,
+  "seed": 120301,
+  "target": {
+    "window": 240,
+    "t": 251.8,
+    "r": "v0_02094",
+    "e": "v0_02068"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 257.8,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 251.8,
+      "e": "v0_02068",
+      "r": "v0_02094",
+      "source": 1,
+      "target": 0,
+      "initial_dx": 13.922214596249887,
+      "brake": 0.6093466794917844,
+      "first_cap": 28.23768273511028,
+      "prior_speed": 27.79861740305946,
+      "safety_speed": 30.567498395509702,
+      "lowers_first_command": false,
+      "equivalence": {
+        "world_prefix_sha256": "f10edff2c98feb6ee8a11dd40639da869976f8495949a0331dfcd0ce0df1ba87",
+        "trigger_state_sha256": "0344abc39df847bf2306e4d3f3239030f1aab2e18e775168779c62fd2e300319",
+        "issued_prefix_sha256": "4929c83196718b7ec735b1c08e92065e97f3481416c6b2053cbb14a4f5a3b4c1",
+        "frames": 2518,
+        "vehicle_frames": 241299,
+        "vehicle_count": 111,
+        "issued": 242433,
+        "driver_memories_sha256": "e2d826f920280815f3c2947f3b26e27cb8d4a3ba7e63e17a3e8836197625dc5d",
+        "tracks_sha256": "3139b5ffb20a31d1a62de1afbc096eddc842e3fcb8d3f40a81f6541a6c5b8ba6",
+        "pending_departed_arrived_sha256": "9b552e86c07be6f90d0cba2b799f42c8197c724d68a410af1a325f3cbc7d8051",
+        "focal_input_sha256": "82f93c1502d47f503ae38d1a19742942cefda571c0398c4a7d82affe8630d7fe"
+      },
+      "window": 240,
+      "motion": 253.4,
+      "center": 254.4,
+      "ahead_at_center": true,
+      "min_rear": 10.166075999999975,
+      "min_other": 22.27157699999998,
+      "direct_throughout": true,
+      "r_occupies": true,
+      "all_clear": true,
+      "outcome": "strict",
+      "strict": true
+    }
+  ]
+}

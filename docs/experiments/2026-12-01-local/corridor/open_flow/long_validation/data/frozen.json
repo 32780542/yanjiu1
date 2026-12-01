@@ -1,0 +1,43 @@
+{
+  "registered": "2026-12-01T10:59:31+08:00",
+  "seeds": [
+    120201,
+    120202,
+    120203,
+    120204,
+    120205,
+    120206,
+    120207,
+    120208
+  ],
+  "flows": [
+    1500,
+    1750,
+    2000
+  ],
+  "modes": [
+    "baseline",
+    "geometry",
+    "cropped",
+    "visible_slots"
+  ],
+  "duration_s": 600,
+  "horizon_s": 1000,
+  "deadline": "2026-12-01T17:30:00+08:00",
+  "sources": {
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\simulate.py": "e8b28b366b8ddffe97b57de742bc36ce1deafd8f04f5549dc5cdd97b75bbbdf3",
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\protocol.md": "eedf17f4f663c8b1b0d5fab4613b1aba8778f16317099127c1be15b88e8f0b3f",
+    "docs\\experiments\\2026-12-01-local\\corridor\\run.py": "b6b990baef0781c4ceeddc97efa0e06e31b94671736990c2c4d3e16bf6e32896",
+    "docs\\experiments\\2026-12-01-local\\corridor\\road.py": "b1151e66850fc88eb8ece0fa4da9e3618d59446de0e3c2ba356bc2dbf099fedd",
+    "docs\\experiments\\2026-12-01-local\\corridor\\measure.py": "5acc9cb73143c37306b64313a04d1bbabd70e744115b056cfce67c21c9cd3784",
+    "docs\\experiments\\2026-12-01-local\\corridor\\policy.py": "2d0592900704bde68ac42df21df722e7d4dcef5c01e1dc5b681393b64a614669",
+    "docs\\experiments\\2026-12-01-local\\corridor\\cropped\\crop_policy.py": "550dbc75e88db399a6daba9f455ede2a13218d92dd90d7b87d111b5bcd6fb4c9",
+    "docs\\experiments\\2026-12-01-local\\corridor\\visible_slots\\visible_policy.py": "55ca01b5b1e855008e7285a35b6e30c85b32d4851d6893525ef213c556eeacb7",
+    "docs\\experiments\\2026-12-01-local\\cuts\\lane_assignment.py": "2e53951f802381ccfc199f625766b4ee1bd470ad816c90a14fca9141b3a7759e",
+    "variants\\phase5g_pure_formation\\experiments\\native_sumo.py": "abb5fe4bb199ff36db9633f39338e2f19a30c668a792be7bdbafa184cfc6bb22",
+    "variants\\phase5g_pure_formation\\noa\\native_rules.py": "168d6795b283e11c07ee44a6b4fce8dbb39c11443699071bee807887b63ea349",
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\protocol.md": "2533f334c902435456b5140e614c1ed160497ad6740ed535cdd9a60036d6f75d",
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\long_runs.py": "4c92df0087bc6c5514ea076e788c51d235f150358c5d33803c78e97dc237c1ad",
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\evaluate.py": "04629599c68c9815a62835a229e0bd7d37f23c8613d80e76b56020ef010be18a"
+  }
+}
