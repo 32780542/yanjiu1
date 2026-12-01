@@ -1,0 +1,70 @@
+"""Summarize completed, first-frame-paired physical reconstructions."""
+import argparse
+import csv
+from itertools import product
+from pathlib import Path
+
+SIZES = (6, 12, 18, 24)
+MODES = ("baseline", "geometry", "preview", "cropped")
+LABEL = dict(zip(MODES, ("11.24", "逐阶段匹配", "提前分工", "视野截段匹配")))
+STAGES = ("form", "contract", "expand")
+
+
+def read(file):
+    with file.open(encoding="utf8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def all_stages(row):
+    return all(row[key] == "True" for key in STAGES)
+
+
+def summarize(file, cropped):
+    cases = {}
+    for r in read(file) + read(cropped):
+        key = tuple(int(r[k]) for k in ("size", "spacing", "seed"))
+        case = cases.setdefault(key, {})
+        assert r["mode"] not in case
+        case[r["mode"]] = r
+    pairs = {key: case for key, case in cases.items() if set(case) == set(MODES)}
+    for case in pairs.values():
+        assert len({r["first_frame"] for r in case.values()}) == 1
+        assert len({r["input_sha"] for r in case.values()}) == 1
+    totals = sum(len(group) for group in pairs.values())
+    failed = sum(int(r["arrived"]) != int(r["size"]) for group in pairs.values() for r in group.values())
+    late = sum(int(r["initial"]) != int(r["size"]) for group in pairs.values() for r in group.values())
+    collisions, teleports = [sum(int(r[k]) for g in pairs.values() for r in g.values())
+                             for k in ("collided", "teleported")]
+    unequal = sum(len(set(g["baseline"]["initial_lanes"].split("/"))) > 1 for g in pairs.values())
+    lines = ["# 初始车道人数随机的配对检验", "",
+             f"四种方法共有 {len(pairs)} 个完整配对初态，逐案核对了发车输入与真实首帧。其中 {unequal} 个初态的三个车道人数不全相同。共 {totals} 次仿真，首帧尚未全体入路 {late} 次，到结束仍未全体驶出 {failed} 次，碰撞记录 {collisions} 个、瞬移记录 {teleports} 个。",
+             "", "每一列表示在预定道路位置，原班车辆已经连续一秒满足人数均衡、实际横向居中、纵向距离和速度要求的案例数。最后一列要求同一个初态在三个位置都达标。", "",
+             "| 车数 | 方法 | 初态数 | 上游形成 | 缩为两道 | 恢复三道 | 同一次三段都成功 |",
+             "|---:|---|---:|---:|---:|---:|---:|"]
+    for size, mode in product(SIZES, MODES):
+        rows = [g[mode] for (n, _, _), g in pairs.items() if n == size]
+        passed = [sum(r[stage] == "True" for r in rows) for stage in STAGES]
+        lines.append(f"| {size} | {LABEL[mode]} | {len(rows)} | " + " | ".join(map(str, passed))
+                     + f" | {sum(map(all_stages, rows))} |")
+    lines.extend(["", "## 哪些初态发生了变化", "",
+        "以下只比较同一初态三段都成功的结局。两种方法都失去队形时，同样计入总数。",
+        "", "| 车数 | 对照方法 | 两种均成 | 仅对照成功 | 仅视野截段成功 | 两种均未三段完成 |",
+        "|---:|---|---:|---:|---:|---:|"])
+    for size, method in product(SIZES, MODES[:-1]):
+        outcomes = [(all_stages(g[method]), all_stages(g["cropped"]))
+                    for (n, _, _), g in pairs.items() if n == size]
+        counts = [outcomes.count(p) for p in ((True, True), (True, False), (False, True), (False, False))]
+        lines.append(f"| {size} | {LABEL[method]} | " + " | ".join(map(str, counts)) + " |")
+    lines.extend(["", "种子、发车带生成法、四种策略的冻结时间见[试验设计](protocol.md)。"
+                  "各阶段实测跨线及原版三个方法的下界见[逐案记录](prospective_cases.csv)，"
+                  "视野截段的三截面人数与实际跨线见[配对记录](cropped_cases.csv)。", ""])
+    return "\n".join(lines)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("reference", type=Path)
+    p.add_argument("cropped", type=Path)
+    p.add_argument("output", type=Path)
+    args = p.parse_args()
+    args.output.write_text(summarize(args.reference, args.cropped), encoding="utf8")

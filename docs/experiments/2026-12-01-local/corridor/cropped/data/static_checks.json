@@ -1,0 +1,22 @@
+{
+  "controller_checks": 10656,
+  "all_contiguous_subwindows": 2664,
+  "max_position_error_m": 1.1368683772161603e-13,
+  "max_cruise_speed_error_mps": 4.618527782440651e-14,
+  "frozen_24_examples": {
+    "2": {
+      "nonzero": 5,
+      "max_m": 14.990000000000066
+    },
+    "3": {
+      "nonzero": 2,
+      "max_m": 19.75954545454539
+    }
+  },
+  "interior_defects": {
+    "middle_slot": 1540.8006857142834,
+    "one_of_outer_pair": 1540.800685714285,
+    "entire_layer": 2696.4011999999975,
+    "duplicate_same_lane_coordinate": 838.8803733333334
+  }
+}
