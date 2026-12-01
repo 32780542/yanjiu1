@@ -58,7 +58,7 @@ def _check(gui, gui_delay_ms, output_fn, model):
 def main(argv=None, *, input_fn=input, output_fn=print) -> int:
     argv = sys.argv[1:] if argv is None else argv
     if argv[:1] == ["corridor"]:
-        demo = PROJECT_ROOT / "docs/experiments/2026-12-01-local/corridor/run.py"
+        demo = PROJECT_ROOT / "docs/experiments/2026-12-01-local/corridor/demo.py"
         return subprocess.call([sys.executable, "-B", str(demo), *argv[1:]])
     parser = argparse.ArgumentParser(description=__doc__,
                                      epilog="12 月 1 日连续三变二再变三实验：python runrun.py corridor --help")
