@@ -1,0 +1,28 @@
+{
+  "inputs": "prospective.tape_for",
+  "seeds": [
+    220101,
+    220132
+  ],
+  "modes": [
+    "baseline",
+    "geometry",
+    "preview",
+    "cropped",
+    "visible"
+  ],
+  "dependencies": {
+    "corridor/run.py": "b6b990baef0781c4ceeddc97efa0e06e31b94671736990c2c4d3e16bf6e32896",
+    "corridor/road.py": "b1151e66850fc88eb8ece0fa4da9e3618d59446de0e3c2ba356bc2dbf099fedd",
+    "corridor/policy.py": "2d0592900704bde68ac42df21df722e7d4dcef5c01e1dc5b681393b64a614669",
+    "corridor/measure.py": "5acc9cb73143c37306b64313a04d1bbabd70e744115b056cfce67c21c9cd3784",
+    "gap/local_gap.py": "12e2fca831c7c8a6b94087403ff393b8e0994572d94faefe07b4cbb0f4da891e",
+    "cuts/lane_assignment.py": "2e53951f802381ccfc199f625766b4ee1bd470ad816c90a14fca9141b3a7759e",
+    "cuts/history/history_policy.py": "c5a1794579c04ea758813748754da48674a3282a112d8e029b3cb9c99a31796a",
+    "cuts/history/preview.py": "760464417d51720f915b03d080432b4d6ab62fb633be57f458643e238b60e3d4",
+    "prospective.py": "eb063d8eaeaa7c80f7e50999902c70db63b1b2e215217f44002e9ceff16d70c5",
+    "corridor/cropped/crop_policy.py": "550dbc75e88db399a6daba9f455ede2a13218d92dd90d7b87d111b5bcd6fb4c9",
+    "corridor/visible_slots/visible_policy.py": "55ca01b5b1e855008e7285a35b6e30c85b32d4851d6893525ef213c556eeacb7"
+  },
+  "protocol_sha256": "803e41de083dd7c531f3b3b6f7fc0248cd9313b8ae1b6168223484e602060a3e"
+}

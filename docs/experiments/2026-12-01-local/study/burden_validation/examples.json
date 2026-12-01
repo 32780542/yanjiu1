@@ -1,0 +1,55 @@
+{
+  "same_C_B_different_repeaters": [
+    {
+      "seed": 220101,
+      "size": 6,
+      "spacing": 24,
+      "mode": "preview",
+      "strict": true,
+      "balanced": true,
+      "C": 6,
+      "B": 2,
+      "R": 1,
+      "contract_max": 1,
+      "expand_max": 1,
+      "within_either": 0,
+      "cross_stage": 1,
+      "cross_stage_only": 1,
+      "lane2_via1_back_to2": 1
+    },
+    {
+      "seed": 220101,
+      "size": 6,
+      "spacing": 24,
+      "mode": "geometry",
+      "strict": true,
+      "balanced": true,
+      "C": 6,
+      "B": 2,
+      "R": 3,
+      "contract_max": 1,
+      "expand_max": 1,
+      "within_either": 0,
+      "cross_stage": 3,
+      "cross_stage_only": 3,
+      "lane2_via1_back_to2": 2
+    }
+  ],
+  "optimal_total_bottleneck_exceeded": {
+    "seed": 220101,
+    "size": 6,
+    "spacing": 24,
+    "mode": "baseline",
+    "strict": true,
+    "balanced": true,
+    "C": 6,
+    "B": 3,
+    "R": 1,
+    "contract_max": 1,
+    "expand_max": 2,
+    "within_either": 1,
+    "cross_stage": 1,
+    "cross_stage_only": 0,
+    "lane2_via1_back_to2": 0
+  }
+}

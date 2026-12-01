@@ -1,0 +1,148 @@
+{
+  "input": "19801139430e5ca2786bac0a0d822e18a84d0be9532bc30dcd2ef9f03b95f3fe",
+  "first_frame": "19bd25d81096a7944c45b44f4c5abc858a92f1bbfde9df24779e977a02e3be12",
+  "trajectory": "2b1180d0bc293d0b9d3386d3c34216fd7a4572f8bca20aa2b8e109feb2a700b9",
+  "simultaneous": true,
+  "arrived": 12,
+  "collisions": 0,
+  "teleports": 0,
+  "stop": 102.8,
+  "snapshots": {
+    "up": {
+      "t": 29.6,
+      "counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.09334,
+      "speed_range": 0.03317,
+      "lateral_error": 0.0,
+      "stable": true
+    },
+    "neck": {
+      "t": 57.4,
+      "counts": [
+        4,
+        4,
+        4,
+        0
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.0,
+      "speed_range": 0.0,
+      "lateral_error": 0.0,
+      "stable": true
+    },
+    "out": {
+      "t": 95.6,
+      "counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.16541,
+      "speed_range": 0.05824,
+      "lateral_error": 0.0,
+      "stable": true
+    }
+  },
+  "ever": [
+    "neck",
+    "out",
+    "up"
+  ],
+  "burdens": {
+    "v0": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v1": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v10": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "v11": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "v2": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v3": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "v4": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v5": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v6": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "v7": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v8": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "v9": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "counts_target": true,
+  "strict": true,
+  "C": 12,
+  "B": 3,
+  "R": 4,
+  "m": 4,
+  "k": 12,
+  "spacing": 40,
+  "seed": 420101,
+  "kind": "uneven",
+  "mode": "baseline",
+  "original": false
+}

@@ -1,0 +1,145 @@
+{
+  "input": "336d59dc882a8fdba5a91a36b45630de445475962e7b729174ec747d31e168a7",
+  "first_frame": "6463942a7c62baba56e9e4f18df96b5a03f735028b06c4120ce216dd9e0b6969",
+  "trajectory": "a1759731322df932828b979f6d05210f6f1223fe03adae548b54b4e8e701f277",
+  "simultaneous": true,
+  "arrived": 12,
+  "collisions": 0,
+  "teleports": 0,
+  "stop": 102.7,
+  "snapshots": {
+    "up": {
+      "t": 28.3,
+      "counts": [
+        4,
+        4,
+        4
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.0,
+      "speed_range": 0.0,
+      "lateral_error": 0.0,
+      "stable": true
+    },
+    "neck": {
+      "t": 55.1,
+      "counts": [
+        6,
+        6,
+        0
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.0,
+      "speed_range": 0.0,
+      "lateral_error": 0.0,
+      "stable": true
+    },
+    "out": {
+      "t": 94.5,
+      "counts": [
+        4,
+        4,
+        4
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.0,
+      "speed_range": 0.0,
+      "lateral_error": 0.0,
+      "stable": true
+    }
+  },
+  "ever": [
+    "neck",
+    "out",
+    "up"
+  ],
+  "burdens": {
+    "v0": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v1": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v10": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v11": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v2": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v4": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v5": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v6": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v7": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "v8": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v9": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "counts_target": true,
+  "strict": true,
+  "C": 12,
+  "B": 2,
+  "R": 6,
+  "m": 3,
+  "k": 12,
+  "spacing": 24,
+  "seed": 420101,
+  "kind": "balanced",
+  "mode": "geometry",
+  "original": false
+}

@@ -1,0 +1,218 @@
+{
+  "input": "1e435cf79e0858fd2f18a2215417cb16946325738b45f1296eedbaa8dae567ee",
+  "first_frame": "3afcfba56cdc0f7063c18f8eb68c9bafe671b5dbe5da8b4cecab6298d8051f31",
+  "trajectory": "2f571601db88c1a41d04b8f32fb531f36023aaf73e4e9758be249574d4c194b4",
+  "simultaneous": true,
+  "arrived": 24,
+  "collisions": 0,
+  "teleports": 0,
+  "stop": 106.4,
+  "snapshots": {
+    "up": {
+      "t": 29.6,
+      "counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 0.25916,
+      "speed_range": 0.06329,
+      "lateral_error": 0.0,
+      "stable": true
+    },
+    "neck": {
+      "t": 57.1,
+      "counts": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 19.86401,
+      "speed_range": 2e-05,
+      "lateral_error": 0.0,
+      "stable": false
+    },
+    "out": {
+      "t": 95.7,
+      "counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "all_on_edge": true,
+      "balanced": true,
+      "max_fit": 5.64838,
+      "speed_range": 1.21729,
+      "lateral_error": 0.0,
+      "stable": false
+    }
+  },
+  "ever": [
+    "up"
+  ],
+  "burdens": {
+    "v0": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v1": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v10": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "v11": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "v12": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v13": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "v14": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "v15": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v16": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "v17": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v18": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v19": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v2": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v20": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v21": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "v22": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "v23": [
+      0,
+      4,
+      4,
+      0
+    ],
+    "v3": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v4": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v5": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "v6": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "v7": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "v8": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "v9": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "counts_target": true,
+  "strict": false,
+  "C": 32,
+  "B": 8,
+  "R": 7,
+  "m": 4,
+  "k": 24,
+  "spacing": 40,
+  "seed": 420102,
+  "kind": "balanced",
+  "mode": "baseline",
+  "original": false
+}

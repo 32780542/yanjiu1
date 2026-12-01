@@ -46,6 +46,20 @@ def summarize(file, cropped, visible):
         passed = [sum(r[stage] == "True" for r in rows) for stage in STAGES]
         lines.append(f"| {size} | {LABEL[mode]} | {len(rows)} | " + " | ".join(map(str, passed))
                      + f" | {sum(map(all_stages, rows))} |")
+    lines += ["", "## 排齐队形时是否也达到了最少换道", "",
+              "各规模都能在三道和两道均分。上游、中段、末段均排齐时，从上游到中段和从中段到末段各自的最少跨线数都是车数的一半。下表保留全部配对初态为分母。单车重复出动的情况由逐车轨迹另行检验。", "",
+              "| 车数 | 方法 | 初态数 | 三段都排齐 | 排齐且缩道达到下界 | 排齐且扩道达到下界 | 排齐且两段都达下界 |",
+              "|---:|---|---:|---:|---:|---:|---:|"]
+    for size, mode in product(SIZES, MODES):
+        rows = [g[mode] for (n, _, _), g in pairs.items() if n == size]
+        formed = [r for r in rows if all_stages(r)]
+        at_min = [(int(r["contract_moves"]) == size // 2, int(r["expand_moves"]) == size // 2)
+                  for r in formed]
+        assert all(int(r[k]) >= size // 2 for r in formed for k in ("contract_moves", "expand_moves"))
+        n1 = sum(c for c, e in at_min)
+        n2 = sum(e for c, e in at_min)
+        both = sum(c and e for c, e in at_min)
+        lines.append(f"| {size} | {LABEL[mode]} | {len(rows)} | {len(formed)} | {n1} | {n2} | {both} |")
     lines.extend(["", "## 哪些初态发生了变化", "",
         "以下只比较同一初态三段都成功的结局。两种方法都失去队形时，同样计入总数。",
         "", "| 车数 | 对照方法 | 两种均成 | 仅对照成功 | 仅端点可见性成功 | 两种均未三段完成 |",
