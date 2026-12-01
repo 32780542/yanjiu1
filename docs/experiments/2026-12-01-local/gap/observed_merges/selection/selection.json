@@ -1,0 +1,57 @@
+{
+  "windows": {
+    "960": {
+      "raw": 818928,
+      "duplicates": 345356,
+      "conflicts": 0,
+      "frames": 3000,
+      "switch_candidates": 328,
+      "qualified": 76,
+      "retained": 38,
+      "exclusive_reasons": {
+        "entrant_not_observable_at_3s": 4,
+        "nonpassenger_entrant": 38,
+        "required_receiver_playback_or_history_missing": 2,
+        "receiver_track_missing": 2,
+        "lane_not_stable_1s_each_side": 11,
+        "direct_receiver_changed_or_not_in_target_lane": 15,
+        "nonpassenger_receiver": 7,
+        "ready": 38,
+        "entrant_changed_again_within_3s": 4,
+        "prior_selected_driver_overlap": 38,
+        "event_stability_track_missing": 6,
+        "not_adjacent_mainline": 151,
+        "nonpassenger_visible_follower": 3,
+        "required_leader_playback_or_history_missing": 5,
+        "required_follower_playback_or_history_missing": 1,
+        "required_entrant_playback_or_history_missing": 3
+      }
+    },
+    "1860": {
+      "raw": 495379,
+      "conflicts": 0,
+      "frames": 3000,
+      "switch_candidates": 317,
+      "qualified": 80,
+      "retained": 44,
+      "exclusive_reasons": {
+        "entrant_not_observable_at_3s": 6,
+        "nonpassenger_entrant": 30,
+        "not_adjacent_mainline": 166,
+        "ready": 44,
+        "receiver_track_missing": 2,
+        "required_leader_playback_or_history_missing": 2,
+        "prior_selected_driver_overlap": 36,
+        "nonpassenger_visible_leader": 3,
+        "required_entrant_playback_or_history_missing": 3,
+        "direct_receiver_changed_or_not_in_target_lane": 6,
+        "nonpassenger_receiver": 10,
+        "nonpassenger_visible_follower": 4,
+        "lane_not_stable_1s_each_side": 1,
+        "entrant_changed_again_within_3s": 2,
+        "required_receiver_playback_or_history_missing": 2
+      }
+    }
+  },
+  "protocol_sha256": "291f764158b71286606f5b863dca3ec3074e7cefbbcbe586d9fe61a1684d6d9b"
+}

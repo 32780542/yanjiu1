@@ -1,0 +1,29 @@
+{
+  "version": [
+    22,
+    "SUMO 1.27.1"
+  ],
+  "options": [
+    "-n",
+    "D:\\yanjiu1\\keyan1-dec01\\variants\\phase5g_pure_formation\\scenarios\\formation\\straight_2.net.xml",
+    "-r",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\observed_merges\\replay-results\\case.rou.xml",
+    "--step-length",
+    ".1",
+    "--lanechange.duration",
+    "1",
+    "--collision.action",
+    "warn",
+    "--collision.mingap-factor",
+    "0",
+    "--time-to-teleport",
+    "-1",
+    "--seed",
+    "271",
+    "--no-step-log",
+    "true",
+    "--duration-log.disable",
+    "true"
+  ],
+  "selected_sha256": "c27abcd13d5b2e089e04be0b7dad2057332615c1d38d52b91dd296704ef5b05b"
+}

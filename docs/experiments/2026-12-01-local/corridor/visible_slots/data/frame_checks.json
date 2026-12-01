@@ -1,0 +1,65 @@
+{
+  "old_9_8_7_frame": {
+    "t": 95.3,
+    "observers": {
+      "v13": {
+        "front_limit": 3187.1749092626137,
+        "old_count_compatible": 0,
+        "new_count_compatible": 0,
+        "predicted_first_x": []
+      },
+      "v15": {
+        "front_limit": 3172.2578300424684,
+        "old_count_compatible": 0,
+        "new_count_compatible": 0,
+        "predicted_first_x": []
+      },
+      "v19": {
+        "front_limit": 3122.534189192318,
+        "old_count_compatible": 1,
+        "new_count_compatible": 1,
+        "predicted_first_x": [
+          3131.201605496913
+        ]
+      },
+      "v20": {
+        "front_limit": 3137.4512772935527,
+        "old_count_compatible": 1,
+        "new_count_compatible": 0,
+        "predicted_first_x": [
+          3131.201605496913
+        ]
+      }
+    }
+  },
+  "new_failure": {
+    "upstream": {
+      "time_s": 30.4,
+      "counts": [
+        8,
+        8,
+        8
+      ],
+      "fit_max_m": 19.8356,
+      "rear_offsets_m": [
+        230.265,
+        225.222,
+        210.264
+      ]
+    },
+    "expanded": {
+      "time_s": 97.1,
+      "counts": [
+        9,
+        7,
+        8
+      ],
+      "fit_max_m": 30.5762,
+      "rear_offsets_m": [
+        230.218,
+        225.366,
+        200.17
+      ]
+    }
+  }
+}

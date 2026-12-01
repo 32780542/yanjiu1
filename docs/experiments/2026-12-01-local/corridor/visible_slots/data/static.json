@@ -1,0 +1,10 @@
+{
+  "ego_checks": 10656,
+  "max_ego_position_error": 1.1368683772161603e-13,
+  "max_cruise_error": 4.618527782440651e-14,
+  "physical_x_windows_at_zero_tolerance": 3120,
+  "max_window_squared_error": 1.6624454716627603e-25,
+  "head_rejection": true,
+  "tail_censor_vs_legal_termination": true,
+  "sole_change_to_decide": "one template filter"
+}
