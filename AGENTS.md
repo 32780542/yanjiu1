@@ -1,6 +1,6 @@
 # 研究工作区与断流恢复
 
-本项目研究工作目录为 `D:\yanjiu1\keyan1`。从 `docs/phase5_checkpoint.md` 恢复阶段5，不重复已经有固定通过证据的前置整套检查。每个单元结束后更新检查点，明确实现、测试、失败和下一入口。
+12 月 1 日的研究位于 `research/20261201-local-reconfiguration` 分支，本机检出在 `D:\yanjiu1\keyan1-dec01`，从 `docs/experiments/2026-12-01-local/README.md` 继续。此前的拍摄工作区在 `D:\yanjiu1\keyan1`。其他机器使用当前分支的仓库根目录。从 `docs/phase5_checkpoint.md` 可查历次阶段5进展。每个单元结束后更新检查点，明确实现、测试、失败和下一入口；已有固定验收证据的前置检查按需查阅。
 
 一次处理一个可独立验收的单元。先用 `rg` 定位，再读必要片段；不递归展开 results 源码快照、SUMO依赖或全部文档。工具返回默认控制在约1500 tokens；完整命令输出落盘，返回路径、退出码和摘要。
 

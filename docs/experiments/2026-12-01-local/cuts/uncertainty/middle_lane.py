@@ -1,5 +1,6 @@
 """Exact lane-count information required by a middle-lane observer in a 3-to-2 drop."""
 from collections import Counter, defaultdict
+import argparse
 import csv
 import gzip
 from itertools import groupby
@@ -74,7 +75,11 @@ def evaluate():
         size_counts[k]["middle_views"] += 1
         size_counts[k]["common_"+str(len(actions))] += 1
 
-    for folder in sorted(HELDOUT.glob("*_geometry")):
+    folders = [HELDOUT / run for run in sorted({r["run"] for r in snapshots})]
+    missing = [p for p in folders if not (p / "samples.csv.gz").is_file()]
+    if missing:
+        raise FileNotFoundError(f"Generate the holdout traces first; {len(missing)} missing, including {missing[0]}")
+    for folder in folders:
         result = json.loads((folder / "result.json").read_bytes())
         n = len(result["entered"])
         observers = defaultdict(list)
@@ -110,5 +115,9 @@ def evaluate():
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--formulas-only", action="store_true")
+    args = cli.parse_args()
     print("Full-action and hidden-completion checks:", verify_formulas())
-    print("Closure observations:", evaluate())
+    if not args.formulas_only:
+        print("Closure observations:", evaluate())

@@ -1,0 +1,19 @@
+{
+  "calls": {
+    "": 61240,
+    "gap_coast": 626,
+    "gap_start": 69,
+    "gap_hold": 2604,
+    "gap_entrant_front": 1385,
+    "gap_comfort_or_speed": 219,
+    "gap_receiver_rear": 399,
+    "gap_yield": 2
+  },
+  "outcomes": {
+    "strict": 44,
+    "no_completion_by_6s": 13,
+    "centered_but_not_strict": 7,
+    "already_moving": 5
+  },
+  "first_command_lower": 10
+}
