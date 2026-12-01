@@ -72,6 +72,10 @@ def summarize(file, cropped, visible):
     lines.extend(["", "种子、发车带生成法、五种策略的冻结时间见[试验设计](protocol.md)。"
                   "各阶段实测跨线及原版三个方法的下界见[逐案记录](prospective_cases.csv)，"
                   "新的两种方法分别见[视野截段记录](cropped_cases.csv)和[端点可见性记录](visible_cases.csv)。", ""])
+    lines.extend(["使用[生成器](prospective.py)及[两种截段控制器的重跑入口](cropped_validation.py)"
+                  "可以重新生成数据。[冻结指纹](prospective_fingerprints.json)记录了执行版本。"
+                  "首个种子的完整轨迹可以从世界横向坐标独立复算跨线，归档内的 audit.json 给出各例核验数。"
+                  "[轨迹归档](prospective_evidence.zip) · [归档与复核脚本](archive_samples.py)", ""])
     return "\n".join(lines)
 
 
