@@ -1,10 +1,10 @@
-"""Compare six matched arrival tapes and the same upstream six-car groups."""
+"""Compare paired arrival tapes and the same upstream six-car groups."""
 
+import argparse
 import csv
 import gzip
 import json
 from pathlib import Path
-import sys
 
 HERE = Path(__file__).resolve().parent
 FIXED = HERE.parent / "open_flow_reception/checkpoint/cases"
@@ -24,6 +24,13 @@ def measure(folder):
               for r in cohorts if r["kind"] == "natural_upstream"}
     entry = {r["id"]: (r["entered_s"], r["actual_lane"], r["actual_x"], r["actual_speed"])
              for r in vehicles}
+    assert len(entry) == len(vehicles) == case["requested"]
+    assert sum(bool(r["arrived_s"]) for r in vehicles) == case["arrived"]
+    assert all(len(ids) == 6 for ids in groups)
+    stage_counts = ("up_crossings", "neck_crossings", "out_crossings", "after_crossings")
+    assert sum(int(r[k]) for r in vehicles for k in stage_counts) == case["all_crossings"]
+    calls = json.loads((folder / "trigger_counts.json").read_bytes())["calls"]
+    assert calls.get("gap_start", 0) == len(starts)
     return case, entry, groups, {
         "requested": case["requested"], "entered": case["entered"], "arrived": case["arrived"],
         "collisions": case["collision"], "teleports": case["teleports"],
@@ -34,9 +41,9 @@ def measure(folder):
     }
 
 
-def report(root, out):
+def report(root, out, seeds):
     rows = []
-    for seed in (120201, 120202):
+    for seed in seeds:
         for flow in (1500, 1750, 2000):
             name = f"f{flow}_s{seed}_geometry_gap"
             a, cars_a, old, fixed = measure(FIXED / name)
@@ -60,5 +67,11 @@ def report(root, out):
 
 
 if __name__ == "__main__":
-    data = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "flow_timing_results"
-    report(data, Path(sys.argv[2]) if len(sys.argv)>2 else HERE / "data/flow_timing.csv")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("root", type=Path, nargs="?", default=HERE / "flow_timing_results")
+    parser.add_argument("out", type=Path, nargs="?")
+    parser.add_argument("--remaining", action="store_true", help="Score the independent 18 arrival tapes")
+    args = parser.parse_args()
+    seeds = range(120203, 120209) if args.remaining else (120201, 120202)
+    default_name = "flow_validation.csv" if args.remaining else "flow_timing.csv"
+    report(args.root, args.out or HERE / "data" / default_name, seeds)
