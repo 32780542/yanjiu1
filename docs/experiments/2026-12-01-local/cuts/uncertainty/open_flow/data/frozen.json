@@ -1,0 +1,29 @@
+{
+  "registered": "2026-12-01T13:35:23+08:00",
+  "seeds": [
+    120201,
+    120202,
+    120203,
+    120204,
+    120205,
+    120206,
+    120207,
+    120208
+  ],
+  "flows": [
+    1500,
+    1750,
+    2000
+  ],
+  "mode": "geometry",
+  "deadline": "2026-12-01T17:30:00+08:00",
+  "sources": {
+    "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\protocol.md": "5aee61fbaacfb98097ee917842f00f7119da34113c47357b677d8736877288cf",
+    "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\recording_note.md": "cdcca4146a6d595b0e2e4556e29a7ad00526f2f0cb09df8199d142651ba2915d",
+    "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\study.py": "3f669055017abc070ddf82663974ef881d91c9cbeb8e85ecbfcecce611e67fcf",
+    "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\observation.py": "74aa74ad7657b465d287d0a3e9b1776823ead858c5277bee902d82ff583b6f90",
+    "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\middle_lane.py": "394b2650110df6dc364c3e4d0f2d3f88f4f7c81605b45643ade2e8d9c495d3ce",
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\frozen.json": "216a6157f0d8e649376da41485be9595c0700baf2a7e1a5bfe20fc5b14c14514",
+    "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\evidence.zip": "6c1b5e1231dcd08ca437a8d6f8975e0cd4d2d4c98e3376c5dc657501c0a5b53d"
+  }
+}

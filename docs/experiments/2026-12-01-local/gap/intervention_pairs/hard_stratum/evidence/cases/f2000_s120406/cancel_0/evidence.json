@@ -1,0 +1,72 @@
+{
+  "tape": {
+    "demand": "bb158146b687c8081ee8ffed6c82437dd7e0a44315414df6b84fb828a9f72655",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "aa71b6a60f07cedf006c69064f2272b597f8ae01b52cb03bdfedae71120930c2"
+  },
+  "flow": 2000,
+  "seed": 120406,
+  "target": {
+    "window": 0,
+    "t": 98.3,
+    "r": "v1_00511",
+    "e": "v2_00528"
+  },
+  "version": "SUMO 1.27.1",
+  "stop_s": 104.3,
+  "collisions": [],
+  "teleports": [],
+  "events": [
+    {
+      "t": 98.3,
+      "e": "v2_00528",
+      "r": "v1_00511",
+      "source": 2,
+      "target": 1,
+      "initial_dx": 2.8210892994238748,
+      "brake": 1.3971311216644706,
+      "first_cap": 25.87004280384429,
+      "prior_speed": 26.461742608042155,
+      "safety_speed": 27.449017974528548,
+      "lowers_first_command": true,
+      "equivalence": {
+        "world_prefix_sha256": "de1bea46e923e5fc1b86f8589c2731fccd18618080b3c88b2f88edc156f78e5d",
+        "trigger_state_sha256": "3999b30349230165493beb1e204efdd3e7edc0832305e3247996867dcc453f0b",
+        "issued_prefix_sha256": "9b2eee4be22db799a134520a8207f6791a84f41b482c8296131131fe3ac3f136",
+        "frames": 983,
+        "vehicle_frames": 76894,
+        "vehicle_count": 162,
+        "issued": 77457,
+        "driver_memories_sha256": "28dddd864ca584a6848f213da99c1b35ef31c4dae1e2f1e1a0d410619ec6ed98",
+        "tracks_sha256": "d979f1fab1c041e894d5775ceb5ef01f923f03e795926d0bf1ae0f0f026561be",
+        "pending_departed_arrived_sha256": "73663c5431b0bd07acb1463434c33a0e6085c1bf1f75883de0ff105ec6ff5070",
+        "focal_input_sha256": "5928a183c89bc270357e2bd0a6cd6a2fc374daa0656baff5b9ed4fd9057d8d10"
+      },
+      "qualifies": true,
+      "initial_e_offset": 0.0,
+      "initial_e_vy": 0.0,
+      "b": "v2_00529",
+      "b_visible": true,
+      "initial_rear_gap": 15.154369718673934,
+      "window": 0,
+      "motion": 100.2,
+      "center": 101.2,
+      "ahead_at_center": true,
+      "min_rear": 5.198791999999912,
+      "min_other": 14.435429999999997,
+      "direct_throughout": true,
+      "r_occupies": false,
+      "all_clear": false,
+      "outcome": "centered_but_not_strict",
+      "strict": false
+    }
+  ],
+  "screened": {
+    "0": {
+      "examined": 12,
+      "still": 11,
+      "narrow_and_still": 4,
+      "eligible": 1
+    }
+  }
+}

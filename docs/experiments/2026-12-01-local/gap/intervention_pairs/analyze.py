@@ -133,7 +133,7 @@ def analyze(root,out,final=False):
                 compare(rows,root,flow,seed,lo,hi)
     if final:
         progress=json.loads((root/'progress.json').read_bytes())
-        assert progress['status'] in ('complete','deadline') and not any((root/'work').iterdir())
+        assert progress['status'] in ('complete','deadline') and not any((root/'work').glob('*'))
         assert json.loads((root/'frozen.json').read_bytes())['sources']==fingerprints()
         if progress['status']=='complete':
             assert not any(r['category'].endswith('_pending') for r in rows)

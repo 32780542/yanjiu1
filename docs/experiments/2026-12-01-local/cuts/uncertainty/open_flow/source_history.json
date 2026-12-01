@@ -1,0 +1,173 @@
+{
+  "manifests": [
+    {
+      "registered": "2026-12-01T13:26:40+08:00",
+      "seeds": [
+        120201,
+        120202,
+        120203,
+        120204,
+        120205,
+        120206,
+        120207,
+        120208
+      ],
+      "flows": [
+        1500,
+        1750,
+        2000
+      ],
+      "mode": "geometry",
+      "deadline": "2026-12-01T17:30:00+08:00",
+      "sources": {
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\protocol.md": "5aee61fbaacfb98097ee917842f00f7119da34113c47357b677d8736877288cf",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\study.py": "f8338a761f518f8ceda1f6354e7d6d20b1000a84549bba53463fd76c9daf6ca4",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\observation.py": "e2fe1471048ba28f44dd1b62e8ddbb29817e9df325d09925ea10c1b901cfb569",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\middle_lane.py": "41830fcd037ef247f5f2f5ae5a7bb7acae6c5c33c84b0bfe7ce5f1bf5ca5345c",
+        "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\frozen.json": "216a6157f0d8e649376da41485be9595c0700baf2a7e1a5bfe20fc5b14c14514",
+        "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\evidence.zip": "6c1b5e1231dcd08ca437a8d6f8975e0cd4d2d4c98e3376c5dc657501c0a5b53d"
+      }
+    },
+    {
+      "registered": "2026-12-01T13:31:13+08:00",
+      "seeds": [
+        120201,
+        120202,
+        120203,
+        120204,
+        120205,
+        120206,
+        120207,
+        120208
+      ],
+      "flows": [
+        1500,
+        1750,
+        2000
+      ],
+      "mode": "geometry",
+      "deadline": "2026-12-01T17:30:00+08:00",
+      "sources": {
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\protocol.md": "5aee61fbaacfb98097ee917842f00f7119da34113c47357b677d8736877288cf",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\study.py": "f8338a761f518f8ceda1f6354e7d6d20b1000a84549bba53463fd76c9daf6ca4",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\observation.py": "e2fe1471048ba28f44dd1b62e8ddbb29817e9df325d09925ea10c1b901cfb569",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\middle_lane.py": "394b2650110df6dc364c3e4d0f2d3f88f4f7c81605b45643ade2e8d9c495d3ce",
+        "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\frozen.json": "216a6157f0d8e649376da41485be9595c0700baf2a7e1a5bfe20fc5b14c14514",
+        "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\evidence.zip": "6c1b5e1231dcd08ca437a8d6f8975e0cd4d2d4c98e3376c5dc657501c0a5b53d"
+      }
+    },
+    {
+      "registered": "2026-12-01T13:35:23+08:00",
+      "seeds": [
+        120201,
+        120202,
+        120203,
+        120204,
+        120205,
+        120206,
+        120207,
+        120208
+      ],
+      "flows": [
+        1500,
+        1750,
+        2000
+      ],
+      "mode": "geometry",
+      "deadline": "2026-12-01T17:30:00+08:00",
+      "sources": {
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\protocol.md": "5aee61fbaacfb98097ee917842f00f7119da34113c47357b677d8736877288cf",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\recording_note.md": "cdcca4146a6d595b0e2e4556e29a7ad00526f2f0cb09df8199d142651ba2915d",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\study.py": "3f669055017abc070ddf82663974ef881d91c9cbeb8e85ecbfcecce611e67fcf",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\open_flow\\observation.py": "74aa74ad7657b465d287d0a3e9b1776823ead858c5277bee902d82ff583b6f90",
+        "docs\\experiments\\2026-12-01-local\\cuts\\uncertainty\\middle_lane.py": "394b2650110df6dc364c3e4d0f2d3f88f4f7c81605b45643ade2e8d9c495d3ce",
+        "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\frozen.json": "216a6157f0d8e649376da41485be9595c0700baf2a7e1a5bfe20fc5b14c14514",
+        "docs\\experiments\\2026-12-01-local\\corridor\\open_flow\\long_validation\\data\\evidence.zip": "6c1b5e1231dcd08ca437a8d6f8975e0cd4d2d4c98e3376c5dc657501c0a5b53d"
+      }
+    }
+  ],
+  "identical_math_function_hashes": {
+    "possible": "0762d7b24062953c274af44570467b09d677824006cd44de930310cd95febe06",
+    "common": "06f9ccddb4ea2d0ad4d19ed37f27043d41323987762ae2302e1d30dbc638adb9"
+  },
+  "replayed_pairs": [
+    {
+      "flow": 1500,
+      "seed": 120201,
+      "observations": 753,
+      "projected_columns": [
+        "actual",
+        "coverage",
+        "ego_lane",
+        "ego_physical_lane",
+        "ego_x",
+        "eligible",
+        "fixed_actual",
+        "fixed_common",
+        "fixed_q",
+        "flow",
+        "front_blank_m",
+        "full_front_x",
+        "full_rear_x",
+        "hidden",
+        "hidden_ahead",
+        "hidden_behind",
+        "id",
+        "in_full_lane_index_vs_world",
+        "k",
+        "mirror_actual",
+        "mirror_common",
+        "mirror_q",
+        "n_local",
+        "n_visible",
+        "rear_blank_m",
+        "road_stage",
+        "seed",
+        "seen",
+        "t_s",
+        "visible_counts"
+      ],
+      "identical_common_columns_sha": "4991df9cb6ca2935e4b7d741f0352f0073c8450bd627878ce1d099f7f7892b1d",
+      "identical_frame_sha": "e20151475a628cc4c2b48c5a5da8cd080ce89f1a5aef95df75edba41f8658426"
+    },
+    {
+      "flow": 1750,
+      "seed": 120201,
+      "observations": 886,
+      "projected_columns": [
+        "actual",
+        "coverage",
+        "ego_lane",
+        "ego_physical_lane",
+        "ego_x",
+        "eligible",
+        "fixed_actual",
+        "fixed_common",
+        "fixed_q",
+        "flow",
+        "front_blank_m",
+        "full_front_x",
+        "full_rear_x",
+        "hidden",
+        "hidden_ahead",
+        "hidden_behind",
+        "id",
+        "in_full_lane_index_vs_world",
+        "k",
+        "mirror_actual",
+        "mirror_common",
+        "mirror_q",
+        "n_local",
+        "n_visible",
+        "rear_blank_m",
+        "road_stage",
+        "seed",
+        "seen",
+        "t_s",
+        "visible_counts"
+      ],
+      "identical_common_columns_sha": "ade24b876625011dee4bb0850d612837a75b1219b9708bd65c308160b3a00f5f",
+      "identical_frame_sha": "91ce2ab92e6270b6671060f250a6044afc932fbec655dc2aef4dca56af26dbf2"
+    }
+  ]
+}

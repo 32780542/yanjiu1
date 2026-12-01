@@ -1,0 +1,27 @@
+{
+  "tape": {
+    "demand": "31928126ffc9e0a1e80772d9cb85abc50dc97c471e3844e098770584e054d99e",
+    "net.xml": "3af1f24fd87d5514b7c618d6d7afc9735224493a79b275c2c3f733ac12811b3f",
+    "rou.xml": "8431419ea8a91aaa8e4571dbe33376d7c765b36dc6191e82ac0b38dd4cfc657e"
+  },
+  "flow": 1500,
+  "seed": 120406,
+  "target": null,
+  "version": "SUMO 1.27.1",
+  "stop_s": 606.0,
+  "collisions": [],
+  "teleports": [],
+  "events": [],
+  "screened": {
+    "0": {
+      "examined": 18,
+      "still": 17,
+      "narrow_and_still": 1
+    },
+    "300": {
+      "examined": 26,
+      "still": 26,
+      "narrow_and_still": 3
+    }
+  }
+}
