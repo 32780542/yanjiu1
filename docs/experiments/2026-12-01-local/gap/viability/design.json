@@ -1,0 +1,16 @@
+{
+  "time_s": {"prepare":3, "lateral":1, "mesh":[0.5,0.25]},
+  "bounds": {"max_deceleration_mps2":2, "max_speed_loss_mps":4.5, "speed_floor_mps":0, "lateral_gap_m":8, "own_lane_gap_m":5.5},
+  "neighbors_abs_accel_mps2":[0,0.5],
+  "existing":"28 initial geometries from ../main-results/manifest.json, with the two future disturbance labels excluded from the planner",
+  "grid":{"speed":[8,18],"entrant_dx":[-0.435,0,3,5],"follower_dx":[null,-11,-15],"leader_dx":null,"all_relative_speeds":0},
+  "edge_cases":[
+    {"name":"just_outside_absolute_cap","speed":18,"entrant_dx":-0.44},
+    {"name":"blocked_by_rear","speed":18,"entrant_dx":2,"follower_dx":-12},
+    {"name":"closing_front","speed":18,"entrant_dx":6,"leader_dx":20,"leader_dv":-2},
+    {"name":"approaching_follower","speed":18,"entrant_dx":3,"follower_dx":-20,"follower_dv":2},
+    {"name":"front_and_rear","speed":18,"entrant_dx":4,"leader_dx":16,"follower_dx":-13},
+    {"name":"natural_opening","speed":18,"entrant_dx":3,"entrant_dv":2,"leader_dx":24,"follower_dx":-13}
+  ],
+  "physical_validation":"All nominal variable-braking witnesses of the original 28 receive their own measured SUMO run. With no certified plan the receiver coasts under the native safety controller. Report open-loop analytical predictions and actual position separately."
+}

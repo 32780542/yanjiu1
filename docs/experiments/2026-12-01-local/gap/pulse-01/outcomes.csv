@@ -1,0 +1,4 @@
+case,mode,speed,initial_dx,present,expected,status,feasible,reason,terminal_feasible,terminal_brake,requested_brake,min_observed_slot,realized_slot,min_own_frontrear,min_receiver_acc,first_request,centered,physical_merge,first_motion,min_measured_moving_slot,request_states,collisions,teleports
+grid_v8_d0,pulse,8,0,2,2,observed,False,comfort_or_speed,True,1.066667,2.0,8.66,True,,-2.0,2.9,4.0,True,3.0,8.66,right|TraCI|urgent,0,0
+grid_v18_d0,pulse,18,0,2,2,observed,False,comfort_or_speed,True,1.066667,2.0,8.66,True,,-2.0,2.9,4.0,True,3.0,8.66,right|TraCI|urgent,0,0
+grid_v28.8_d0,pulse,28.8,0,2,2,observed,False,comfort_or_speed,True,1.066667,2.0,8.66,True,,-2.0,2.9,4.0,True,3.0,8.66,right|TraCI|urgent,0,0

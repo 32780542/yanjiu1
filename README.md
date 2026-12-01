@@ -1,5 +1,7 @@
 # 局部感知的时距交错编队与车道收缩
 
+**12 月 1 日研究分支**从 GitHub 的 `11.24版` 建立。可用 `python runrun.py corridor --mode geometry --case 222 --gui` 观察同一车队通过连续的三变二、二变三。该研究比较最少换道的数学下界、车身实际跨线，以及目标道后车主动打开间隙的条件。[两项尝试的结论、数据和复现入口](docs/experiments/2026-12-01-local/README.md)
+
 在根目录的 `runrun.py` 顶部设置 `MODEL` 和 `LANE_COUNT`，保存后点运行即可打开 SUMO 窗口。`MODEL` 可选 `"hdv"`（普通车，IDM 时距 0.85 秒）、`"noa"`（纯 NOA）或 `"formation"`（交错编队形成与变换）。`LANE_COUNT` 填 `3` 看三变二，填 `4` 看四变三。命令行参数可覆盖这次运行的设置，例如 `python runrun.py --model hdv --lanes 4`。
 
 每辆车根据前方 200 米和后方 100 米的实车位置，独立形成交错队形并在看到缩道后变换。三道形成时，末层优先补两侧。三变二时，每六个可见位置内优先让终止道车辆并入最近的存续道，保留两道交替。四变三时，每三辆按横向位置重排为一层。两道和三道重排均使用时距间距 $D(v)=5.5+0.85v$ 米。[当前规则与两种缩道的实测结果](docs/experiments/2026-11-20-lane-drop/README.md) · [控制器源码](variants/phase5g_pure_formation/noa/native_rules.py)

@@ -1,0 +1,577 @@
+case,mode,speed,initial_dx,present,expected,status,feasible,reason,terminal_feasible,terminal_brake,requested_brake,min_observed_slot,realized_slot,min_own_frontrear,min_receiver_acc,first_request,centered,physical_merge,first_motion,min_measured_moving_slot,request_states,collisions,teleports,intended,strict_merge,disturbance
+8_open_coast_0,safety_only,8.0,7.821,2,2,observed,True,coast,True,0.0,0.0,10.032,True,,0.0,0.3,1.4,True,0.4,8.1158,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_0,active,8.0,7.821,2,2,observed,True,coast,True,0.0,0.0,10.032,True,,0.0,0.3,1.4,True,0.4,8.1158,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_1,safety_only,8.0,6.246,2,2,observed,True,coast,True,0.0,0.0,12.261,True,,0.0,0.9,2.0,True,1.0,8.251,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_1,active,8.0,6.246,2,2,observed,True,coast,True,0.0,0.0,12.261,True,,0.0,0.9,2.0,True,1.0,8.251,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_2,safety_only,8.0,1.561,2,2,observed,True,yield,True,0.882533,0.0,1.381,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_coast_2,active,8.0,1.561,2,2,observed,True,yield,True,0.882533,1.460889,8.21913,True,,-1.46089,3.0,4.1,True,3.1,8.6529,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_3,safety_only,8.0,-1.954,2,2,observed,False,comfort_or_speed,True,0.958133,0.0,0.122,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_coast_3,active,8.0,-1.954,2,2,observed,False,comfort_or_speed,True,0.958133,0.0,0.122,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_coast_4,safety_only,8.0,4.847,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-4.801,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_coast_4,active,8.0,4.847,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-4.801,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_coast_5,safety_only,8.0,11.128,2,2,observed,True,coast,True,0.0,0.0,11.515,True,,0.0,0.0,1.1,True,0.1,11.1409,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_5,active,8.0,11.128,2,2,observed,True,coast,True,0.0,0.0,11.515,True,,0.0,0.0,1.1,True,0.1,11.1409,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_6,safety_only,8.0,6.673,2,2,observed,True,coast,True,0.0,0.0,10.261,True,,0.0,1.2,2.3,True,1.3,8.2278,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_6,active,8.0,6.673,2,2,observed,True,coast,True,0.0,0.0,10.261,True,,0.0,1.2,2.3,True,1.3,8.2278,right|TraCI|urgent,0,0,True,True,coast
+8_open_coast_7,safety_only,8.0,2.289,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-5.435,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_coast_7,active,8.0,2.289,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-5.435,False,,0.0,,,False,,,,0,0,False,False,coast
+8_open_accelerate_0,safety_only,8.0,0.192,2,2,observed,True,yield,True,0.0,0.0,17.195,True,,0.0,1.9,3.0,True,2.0,8.754,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_0,active,8.0,0.192,2,2,observed,True,yield,True,0.0,0.161111,17.94417,True,,-0.16111,1.9,3.0,True,2.0,9.09233,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_1,safety_only,8.0,9.892,2,2,observed,True,coast,True,0.0,0.0,24.168,True,,0.0,0.0,1.1,True,0.1,10.0372,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_1,active,8.0,9.892,2,2,observed,True,coast,True,0.0,0.0,24.168,True,,0.0,0.0,1.1,True,0.1,10.0372,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_2,safety_only,8.0,-0.079,2,2,observed,False,comfort_or_speed,False,0.0,0.0,5.041,False,,0.0,,,False,,,,0,0,False,False,accelerate
+8_open_accelerate_2,active,8.0,-0.079,2,2,observed,False,comfort_or_speed,False,0.0,0.0,5.041,False,,0.0,,,False,,,,0,0,False,False,accelerate
+8_open_accelerate_3,safety_only,8.0,7.2,2,2,observed,True,coast,True,0.0,0.0,21.311,True,,0.0,0.6,1.7,True,0.7,8.2739,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_3,active,8.0,7.2,2,2,observed,True,coast,True,0.0,0.0,21.311,True,,0.0,0.6,1.7,True,0.7,8.2739,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_4,safety_only,8.0,7.661,2,2,observed,True,coast,True,0.0,0.0,20.491,True,,0.0,0.4,1.5,True,0.5,8.146,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_4,active,8.0,7.661,2,2,observed,True,coast,True,0.0,0.0,20.491,True,,0.0,0.4,1.5,True,0.5,8.146,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_5,safety_only,8.0,2.413,2,2,observed,True,yield,True,0.8692,0.0,11.634,True,,0.0,2.5,3.6,True,2.6,9.1672,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_5,active,8.0,2.413,2,2,observed,True,yield,True,0.8692,1.396889,18.12953,True,,-1.39689,2.0,3.1,True,2.1,9.50251,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_6,safety_only,8.0,2.609,2,2,observed,False,comfort_or_speed,True,1.232933,0.0,9.637,True,,0.0,2.7,3.8,True,2.8,8.5498,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_6,active,8.0,2.609,2,2,observed,False,comfort_or_speed,True,1.232933,0.0,9.637,True,,0.0,2.7,3.8,True,2.8,8.5498,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_7,safety_only,8.0,8.819,2,2,observed,True,coast,True,0.0,0.0,25.9,True,,0.0,0.0,1.1,True,0.1,9.0577,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_accelerate_7,active,8.0,8.819,2,2,observed,True,coast,True,0.0,0.0,25.9,True,,0.0,0.0,1.1,True,0.1,9.0577,right|TraCI|urgent,0,0,True,True,accelerate
+8_open_brake_0,safety_only,8.0,-1.186,2,2,observed,False,comfort_or_speed,True,1.1368,0.0,-10.726,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_0,active,8.0,-1.186,2,2,observed,False,comfort_or_speed,True,1.1368,0.0,-10.726,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_1,safety_only,8.0,8.372,2,2,observed,True,coast,True,0.0,0.0,6.34848,False,,-3.65939,0.0,1.1,True,0.1,8.47,right|TraCI|urgent,0,0,True,True,brake
+8_open_brake_1,active,8.0,8.372,2,2,observed,True,coast,True,0.0,0.0,6.34848,False,,-3.65939,0.0,1.1,True,0.1,8.47,right|TraCI|urgent,0,0,True,True,brake
+8_open_brake_2,safety_only,8.0,3.551,2,2,observed,True,coast,True,0.0,0.0,0.507,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_2,active,8.0,3.551,2,2,observed,True,coast,True,0.0,0.0,0.507,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_3,safety_only,8.0,2.449,2,2,observed,True,yield,True,0.6068,0.0,-6.751,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_3,active,8.0,2.449,2,2,observed,True,yield,True,0.6068,1.066889,1.4107,False,,-1.06689,,,False,,,,0,0,False,False,brake
+8_open_brake_4,safety_only,8.0,11.314,2,2,observed,True,coast,True,0.0,0.0,6.3006,False,,-3.04672,0.0,1.1,True,0.1,11.3812,right|TraCI|urgent,0,0,True,True,brake
+8_open_brake_4,active,8.0,11.314,2,2,observed,True,coast,True,0.0,0.0,6.3006,False,,-3.04672,0.0,1.1,True,0.1,11.3812,right|TraCI|urgent,0,0,True,True,brake
+8_open_brake_5,safety_only,8.0,7.463,2,2,observed,True,yield,True,0.576133,0.0,-6.521,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_5,active,8.0,7.463,2,2,observed,True,yield,True,0.576133,0.75,-0.7835,False,,-0.75,,,False,,,,0,0,False,False,brake
+8_open_brake_6,safety_only,8.0,6.037,2,2,observed,True,yield,True,0.182267,0.0,-3.567,False,,0.0,,,False,,,,0,0,False,False,brake
+8_open_brake_6,active,8.0,6.037,2,2,observed,True,yield,True,0.182267,0.336889,-0.9898,False,,-0.33689,,,False,,,,0,0,False,False,brake
+8_open_brake_7,safety_only,8.0,11.979,2,2,observed,True,coast,True,0.0,0.0,8.00886,True,,-0.58558,0.0,1.1,True,0.1,12.1346,right|TraCI|urgent,0,0,True,True,brake
+8_open_brake_7,active,8.0,11.979,2,2,observed,True,coast,True,0.0,0.0,8.00886,True,,-0.58558,0.0,1.1,True,0.1,12.1346,right|TraCI|urgent,0,0,True,True,brake
+8_leader_coast_0,safety_only,8.0,12.509,3,3,observed,True,coast,True,0.0,0.0,11.107,True,23.403,0.0,0.0,1.1,True,0.1,10.9475,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_0,active,8.0,12.509,3,3,observed,True,coast,True,0.0,0.0,11.107,True,23.403,0.0,0.0,1.1,True,0.1,10.9475,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_1,safety_only,8.0,12.836,3,3,observed,True,coast,True,0.0,0.0,10.625,True,27.249,0.0,0.0,1.1,True,0.1,12.9307,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_1,active,8.0,12.836,3,3,observed,True,coast,True,0.0,0.0,10.625,True,27.249,0.0,0.0,1.1,True,0.1,12.9307,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_2,safety_only,8.0,11.351,3,3,observed,True,coast,True,0.0,0.0,8.20575,True,27.883,0.0,0.0,1.1,True,0.1,11.5627,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_2,active,8.0,11.351,3,3,observed,True,coast,True,0.0,0.0,8.20575,True,27.883,0.0,0.0,1.1,True,0.1,11.5627,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_3,safety_only,8.0,8.172,3,3,observed,False,entrant_front,False,0.0,0.0,7.17371,False,18.21,0.0,0.0,1.1,True,0.1,8.08981,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_3,active,8.0,8.172,3,3,observed,False,entrant_front,False,0.0,0.0,7.17371,False,18.21,0.0,0.0,1.1,True,0.1,8.08981,right|TraCI|urgent,0,0,True,True,coast
+8_leader_coast_4,safety_only,8.0,9.199,3,3,observed,False,entrant_front,False,0.0,0.0,-5.046,False,11.297,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_4,active,8.0,9.199,3,3,observed,False,entrant_front,False,0.0,0.0,-5.046,False,11.297,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_5,safety_only,8.0,3.098,3,3,observed,False,comfort_or_speed,True,1.0824,0.0,-0.118,False,21.906,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_5,active,8.0,3.098,3,3,observed,False,comfort_or_speed,True,1.0824,0.0,-0.118,False,21.906,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_6,safety_only,8.0,-1.508,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-8.388,False,14.554,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_6,active,8.0,-1.508,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-8.388,False,14.554,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_7,safety_only,8.0,9.958,3,3,observed,True,yield,True,0.342667,0.0,5.43,False,13.432,0.0,,,False,,,,0,0,False,False,coast
+8_leader_coast_7,active,8.0,9.958,3,3,observed,True,yield,True,0.342667,0.342667,8.0514,True,13.432,-0.34267,2.8,3.9,True,2.9,8.0618,right|TraCI|urgent,0,0,True,True,coast
+8_leader_accelerate_0,safety_only,8.0,5.376,3,3,observed,True,yield,True,0.626133,0.0,7.8053,False,18.823,0.0,2.0,3.1,True,2.1,8.6402,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_0,active,8.0,5.376,3,3,observed,True,yield,True,0.626133,0.928444,7.8219,False,18.823,-0.92844,1.7,2.8,True,1.8,8.94324,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_1,safety_only,8.0,11.411,3,3,observed,True,coast,True,0.0,0.0,7.24219,False,27.232,0.0,0.0,1.1,True,0.1,11.3565,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_1,active,8.0,11.411,3,3,observed,True,coast,True,0.0,0.0,7.24219,False,27.232,0.0,0.0,1.1,True,0.1,11.3565,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_2,safety_only,8.0,2.31,3,3,observed,False,comfort_or_speed,True,1.118133,0.0,10.208,True,31.57,0.0,2.7,3.8,True,2.8,9.0628,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_2,active,8.0,2.31,3,3,observed,False,comfort_or_speed,True,1.118133,0.0,10.208,True,31.57,0.0,2.7,3.8,True,2.8,9.0628,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_3,safety_only,8.0,7.576,3,3,observed,True,yield,True,0.642133,0.0,7.08791,False,19.824,0.0,1.7,2.8,True,1.8,8.3882,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_3,active,8.0,7.576,3,3,observed,True,yield,True,0.642133,0.826222,7.09506,False,20.20666,-0.82622,1.3,2.4,True,1.4,8.34633,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_4,safety_only,8.0,1.538,3,3,observed,True,yield,True,0.0,0.0,9.00817,True,30.678,0.0,1.9,3.0,True,2.0,8.93,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_4,active,8.0,1.538,3,3,observed,True,yield,True,0.0,0.252,9.00934,True,31.2338,-0.252,1.8,2.9,True,1.9,8.7512,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_5,safety_only,8.0,3.33,3,3,observed,True,yield,True,0.8632,0.0,10.45676,True,24.862,0.0,2.4,3.5,True,2.5,8.9225,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_5,active,8.0,3.33,3,3,observed,True,yield,True,0.8632,1.338444,10.45854,True,24.862,-1.33844,1.9,3.0,True,2.0,9.07873,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_6,safety_only,8.0,2.329,3,3,observed,False,comfort_or_speed,True,1.444667,0.0,8.376,True,22.731,0.0,3.0,4.1,True,3.1,8.8869,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_6,active,8.0,2.329,3,3,observed,False,comfort_or_speed,True,1.444667,0.0,8.376,True,22.731,0.0,3.0,4.1,True,3.1,8.8869,right|TraCI|urgent,0,0,True,True,accelerate
+8_leader_accelerate_7,safety_only,8.0,11.863,3,3,observed,False,entrant_front,False,0.0,0.0,-18.057,False,17.478,0.0,2.8,3.9,True,2.9,-17.2269,right|TraCI|urgent,0,0,False,False,accelerate
+8_leader_accelerate_7,active,8.0,11.863,3,3,observed,False,entrant_front,False,0.0,0.0,-18.057,False,17.478,0.0,2.8,3.9,True,2.9,-17.2269,right|TraCI|urgent,0,0,False,False,accelerate
+8_leader_brake_0,safety_only,8.0,6.234,3,3,observed,True,coast,True,0.0,0.0,-1.118,False,22.034,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_0,active,8.0,6.234,3,3,observed,True,coast,True,0.0,0.0,-1.118,False,22.034,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_1,safety_only,8.0,12.854,3,3,observed,True,coast,True,0.0,0.0,10.078,True,24.813,0.0,0.0,1.1,True,0.1,11.4918,right|TraCI|urgent,0,0,True,True,brake
+8_leader_brake_1,active,8.0,12.854,3,3,observed,True,coast,True,0.0,0.0,10.078,True,24.813,0.0,0.0,1.1,True,0.1,11.4918,right|TraCI|urgent,0,0,True,True,brake
+8_leader_brake_2,safety_only,8.0,10.539,3,3,observed,True,yield,True,0.416133,0.0,-5.321,False,16.281,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_2,active,8.0,10.539,3,3,observed,True,yield,True,0.416133,0.416133,-2.13758,False,16.281,-0.41613,,,False,,,,0,0,False,False,brake
+8_leader_brake_3,safety_only,8.0,8.412,3,3,observed,True,yield,True,0.6528,0.0,-7.096,False,28.192,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_3,active,8.0,8.412,3,3,observed,True,yield,True,0.6528,0.793111,-1.0287,False,31.59663,-0.79311,,,False,,,,0,0,False,False,brake
+8_leader_brake_4,safety_only,8.0,6.537,3,3,observed,True,coast,True,0.0,0.0,-1.067,False,22.764,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_4,active,8.0,6.537,3,3,observed,True,coast,True,0.0,0.0,-1.067,False,22.764,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_5,safety_only,8.0,4.386,3,3,observed,True,yield,True,0.6616,0.0,-7.162,False,22.186,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_5,active,8.0,4.386,3,3,observed,True,yield,True,0.6616,1.027778,0.7005,False,22.186,-1.02778,,,False,,,,0,0,False,False,brake
+8_leader_brake_6,safety_only,8.0,3.076,3,3,observed,False,comfort_or_speed,True,1.2768,0.0,-11.776,False,27.283,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_6,active,8.0,3.076,3,3,observed,False,comfort_or_speed,True,1.2768,0.0,-11.776,False,27.283,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_7,safety_only,8.0,6.586,3,3,observed,True,yield,True,0.681333,0.0,-7.31,False,14.341,0.0,,,False,,,,0,0,False,False,brake
+8_leader_brake_7,active,8.0,6.586,3,3,observed,True,yield,True,0.681333,0.930222,-0.1938,False,14.341,-0.93022,,,False,,,,0,0,False,False,brake
+8_follower_coast_0,safety_only,8.0,-0.819,3,3,observed,False,comfort_or_speed,True,1.466,0.0,-2.995,False,21.791,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_0,active,8.0,-0.819,3,3,observed,False,comfort_or_speed,True,1.466,0.0,-2.995,False,21.791,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_1,safety_only,8.0,10.113,3,3,observed,True,yield,True,0.9284,0.0,1.037,False,14.792,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_1,active,8.0,10.113,3,3,observed,True,yield,True,0.9284,1.043111,8.15647,True,11.0442,-1.04311,2.9,4.0,True,3.0,8.15647,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_2,safety_only,8.0,0.34,3,3,observed,True,yield,True,0.448,0.0,3.565,False,18.035,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_2,active,8.0,0.34,3,3,observed,True,yield,True,0.448,0.985556,8.14783,True,12.6835,-0.98556,3.0,4.1,True,3.1,8.551,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_3,safety_only,8.0,1.509,3,3,observed,False,receiver_rear,True,1.055867,0.0,0.081,False,14.618,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_3,active,8.0,1.509,3,3,observed,False,receiver_rear,True,1.055867,0.0,0.081,False,14.618,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_4,safety_only,8.0,11.282,3,3,observed,True,coast,True,0.0,0.0,17.549,True,12.193,0.0,0.0,1.1,True,0.1,11.4909,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_4,active,8.0,11.282,3,3,observed,True,coast,True,0.0,0.0,17.549,True,12.193,0.0,0.0,1.1,True,0.1,11.4909,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_5,safety_only,8.0,3.692,3,3,observed,True,yield,True,0.229867,0.0,5.63,False,12.582,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_5,active,8.0,3.692,3,3,observed,True,yield,True,0.229867,0.526667,8.079,True,8.553,-0.52667,3.0,4.1,True,3.1,8.3016,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_6,safety_only,8.0,10.976,3,3,observed,True,yield,True,0.486933,0.0,6.70306,False,30.01248,-1.4661,0.0,1.1,True,0.1,9.1533,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_6,active,8.0,10.976,3,3,observed,True,yield,True,0.486933,0.486933,8.07304,True,28.66296,-0.48693,0.0,1.1,True,0.1,9.47468,right|TraCI|urgent,0,0,True,True,coast
+8_follower_coast_7,safety_only,8.0,-1.197,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-9.229,False,29.644,0.0,,,False,,,,0,0,False,False,coast
+8_follower_coast_7,active,8.0,-1.197,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-9.229,False,29.644,0.0,,,False,,,,0,0,False,False,coast
+8_follower_accelerate_0,safety_only,8.0,0.078,3,3,observed,False,comfort_or_speed,True,0.9752,0.0,10.454,True,30.909,0.0,2.7,3.8,True,2.8,9.1436,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_0,active,8.0,0.078,3,3,observed,False,comfort_or_speed,True,0.9752,0.0,10.454,True,30.909,0.0,2.7,3.8,True,2.8,9.1436,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_1,safety_only,8.0,2.34,3,3,observed,False,comfort_or_speed,True,0.9808,0.0,10.988,True,29.544,0.0,2.5,3.6,True,2.6,8.5976,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_1,active,8.0,2.34,3,3,observed,False,comfort_or_speed,True,0.9808,0.0,10.988,True,29.544,0.0,2.5,3.6,True,2.6,8.5976,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_2,safety_only,8.0,4.909,3,3,observed,True,coast,True,0.0,0.0,20.256,True,21.955,0.0,1.3,2.4,True,1.4,8.8816,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_2,active,8.0,4.909,3,3,observed,True,coast,True,0.0,0.0,20.256,True,21.955,0.0,1.3,2.4,True,1.4,8.8816,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_3,safety_only,8.0,0.881,3,3,observed,True,yield,True,0.349733,0.0,14.173,True,28.676,0.0,2.2,3.3,True,2.3,8.9382,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_3,active,8.0,0.881,3,3,observed,True,yield,True,0.349733,0.832667,18.0449,True,25.3301,-0.83267,2.0,3.1,True,2.1,9.51686,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_4,safety_only,8.0,12.446,3,3,observed,True,coast,True,0.0,0.0,25.645,True,32.194,0.0,0.0,1.1,True,0.1,12.5553,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_4,active,8.0,12.446,3,3,observed,True,coast,True,0.0,0.0,25.645,True,32.194,0.0,0.0,1.1,True,0.1,12.5553,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_5,safety_only,8.0,3.073,3,3,observed,False,comfort_or_speed,False,0.0,0.0,7.236,False,23.507,0.0,,,False,,,,0,0,False,False,accelerate
+8_follower_accelerate_5,active,8.0,3.073,3,3,observed,False,comfort_or_speed,False,0.0,0.0,7.236,False,23.507,0.0,,,False,,,,0,0,False,False,accelerate
+8_follower_accelerate_6,safety_only,8.0,11.981,3,3,observed,True,yield,True,0.295867,0.0,17.251,True,12.508,0.0,0.0,1.1,True,0.1,10.906,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_6,active,8.0,11.981,3,3,observed,True,yield,True,0.295867,0.295867,18.62678,True,10.73662,-0.29587,0.0,1.1,True,0.1,11.03914,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_7,safety_only,8.0,10.51,3,3,observed,True,yield,True,0.7576,0.0,14.286,True,14.276,0.0,0.0,1.1,True,0.1,8.9292,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_accelerate_7,active,8.0,10.51,3,3,observed,True,yield,True,0.7576,0.807556,18.04113,True,13.1422,-0.80756,0.0,1.1,True,0.1,9.3502,right|TraCI|urgent,0,0,True,True,accelerate
+8_follower_brake_0,safety_only,8.0,11.702,3,3,observed,True,yield,True,0.354933,0.0,5.74612,False,5.64653,-5.22447,0.0,1.1,True,0.1,9.5319,right|TraCI|urgent,0,0,True,True,brake
+8_follower_brake_0,active,8.0,11.702,3,3,observed,True,yield,True,0.354933,0.354933,5.73223,False,5.63661,-5.21919,0.0,1.1,True,0.1,9.76616,right|TraCI|urgent,0,0,True,True,brake
+8_follower_brake_1,safety_only,8.0,3.015,3,3,observed,True,coast,True,0.0,0.0,2.747,False,21.686,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_1,active,8.0,3.015,3,3,observed,True,coast,True,0.0,0.0,2.747,False,21.686,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_2,safety_only,8.0,1.334,3,3,observed,True,yield,True,0.0,0.0,-1.634,False,31.913,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_2,active,8.0,1.334,3,3,observed,True,yield,True,0.0,0.276,0.4774,False,31.913,-0.276,,,False,,,,0,0,False,False,brake
+8_follower_brake_3,safety_only,8.0,12.647,3,3,observed,True,coast,True,0.0,0.0,6.89755,False,9.00945,-2.72829,0.0,1.1,True,0.1,12.747,right|TraCI|urgent,0,0,True,True,brake
+8_follower_brake_3,active,8.0,12.647,3,3,observed,True,coast,True,0.0,0.0,6.89755,False,9.00945,-2.72829,0.0,1.1,True,0.1,12.747,right|TraCI|urgent,0,0,True,True,brake
+8_follower_brake_4,safety_only,8.0,-0.258,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-19.798,False,12.318,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_4,active,8.0,-0.258,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-19.798,False,12.318,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_5,safety_only,8.0,3.779,3,3,observed,True,yield,True,0.175067,0.0,-3.513,False,20.334,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_5,active,8.0,3.779,3,3,observed,True,yield,True,0.175067,0.453333,-0.045,False,16.866,-0.45333,,,False,,,,0,0,False,False,brake
+8_follower_brake_6,safety_only,8.0,2.482,3,3,observed,False,comfort_or_speed,True,1.013067,0.0,-9.798,False,21.213,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_6,active,8.0,2.482,3,3,observed,False,comfort_or_speed,True,1.013067,0.0,-9.798,False,21.213,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_7,safety_only,8.0,5.967,3,3,observed,True,yield,True,1.014533,0.0,-9.809,False,31.125,0.0,,,False,,,,0,0,False,False,brake
+8_follower_brake_7,active,8.0,5.967,3,3,observed,True,yield,True,1.014533,1.381111,0.7565,False,22.4995,-1.38111,,,False,,,,0,0,False,False,brake
+8_both_coast_0,safety_only,8.0,3.906,4,4,observed,True,coast,True,0.0,0.0,8.325,True,19.077,0.0,2.8,3.9,True,2.9,8.1777,right|TraCI|urgent,0,0,True,True,coast
+8_both_coast_0,active,8.0,3.906,4,4,observed,True,coast,True,0.0,0.0,8.325,True,19.077,0.0,2.8,3.9,True,2.9,8.1777,right|TraCI|urgent,0,0,True,True,coast
+8_both_coast_1,safety_only,8.0,2.05,4,4,observed,False,comfort_or_speed,False,0.0,0.0,-6.654,False,28.334,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_1,active,8.0,2.05,4,4,observed,False,comfort_or_speed,False,0.0,0.0,-6.654,False,28.334,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_2,safety_only,8.0,11.647,4,4,observed,True,coast,True,0.0,0.0,11.869,True,15.617,0.0,0.0,1.1,True,0.1,11.6544,right|TraCI|urgent,0,0,True,True,coast
+8_both_coast_2,active,8.0,11.647,4,4,observed,True,coast,True,0.0,0.0,11.869,True,15.617,0.0,0.0,1.1,True,0.1,11.6544,right|TraCI|urgent,0,0,True,True,coast
+8_both_coast_3,safety_only,8.0,6.84,4,4,observed,True,coast,True,0.0,0.0,8.466,True,32.45,0.0,2.2,3.3,True,2.3,8.0866,right|TraCI|urgent,0,0,True,True,coast
+8_both_coast_3,active,8.0,6.84,4,4,observed,True,coast,True,0.0,0.0,8.466,True,32.45,0.0,2.2,3.3,True,2.3,8.0866,right|TraCI|urgent,0,0,True,True,coast
+8_both_coast_4,safety_only,8.0,9.345,4,4,observed,False,receiver_rear,False,0.0,0.0,1.733,False,9.982,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_4,active,8.0,9.345,4,4,observed,False,receiver_rear,False,0.0,0.0,1.733,False,9.982,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_5,safety_only,8.0,6.657,4,4,observed,False,comfort_or_speed,True,1.442533,0.0,-2.819,False,17.528,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_5,active,8.0,6.657,4,4,observed,False,comfort_or_speed,True,1.442533,0.0,-2.819,False,17.528,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_6,safety_only,8.0,-1.512,4,4,observed,False,comfort_or_speed,True,1.191467,0.0,-1.08,False,13.539,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_6,active,8.0,-1.512,4,4,observed,False,comfort_or_speed,True,1.191467,0.0,-1.08,False,13.539,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_7,safety_only,8.0,3.008,4,4,observed,True,yield,True,0.0,0.0,7.163,False,10.684,0.0,,,False,,,,0,0,False,False,coast
+8_both_coast_7,active,8.0,3.008,4,4,observed,True,yield,True,0.0,0.186,8.0279,True,9.2611,-0.186,3.0,4.1,True,3.1,8.2222,right|TraCI|urgent,0,0,True,True,coast
+8_both_accelerate_0,safety_only,8.0,3.919,4,4,observed,True,yield,True,0.0,0.0,12.43602,True,14.499,0.0,1.6,2.7,True,1.7,8.5468,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_0,active,8.0,3.919,4,4,observed,True,yield,True,0.0,0.070889,12.43602,True,13.9567,-0.07089,1.6,2.7,True,1.7,8.65526,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_1,safety_only,8.0,12.535,4,4,observed,False,entrant_front,False,0.0,0.0,-9.329,False,15.89,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_1,active,8.0,12.535,4,4,observed,False,entrant_front,False,0.0,0.0,-9.329,False,15.89,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_2,safety_only,8.0,10.089,4,4,observed,False,entrant_front,False,0.0,0.0,-10.737,False,13.114,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_2,active,8.0,10.089,4,4,observed,False,entrant_front,False,0.0,0.0,-10.737,False,13.114,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_3,safety_only,8.0,9.122,4,4,observed,True,yield,True,0.0392,0.0,7.07263,False,21.256,0.0,0.0,1.1,True,0.1,8.9416,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_3,active,8.0,9.122,4,4,observed,True,yield,True,0.0392,0.0392,7.07263,False,20.95612,-0.0392,0.0,1.1,True,0.1,8.94983,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_4,safety_only,8.0,0.896,4,4,observed,True,yield,True,0.0,0.0,-6.597,False,16.379,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_4,active,8.0,0.896,4,4,observed,True,yield,True,0.0,0.141333,-6.597,False,16.379,-0.14133,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_5,safety_only,8.0,-0.524,4,4,observed,False,entrant_front,False,0.0,0.0,-11.011,False,9.677,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_5,active,8.0,-0.524,4,4,observed,False,entrant_front,False,0.0,0.0,-11.011,False,9.677,0.0,,,False,,,,0,0,False,False,accelerate
+8_both_accelerate_6,safety_only,8.0,12.858,4,4,observed,True,yield,True,0.004,0.0,7.29447,False,18.191,0.0,0.0,1.1,True,0.1,8.7501,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_6,active,8.0,12.858,4,4,observed,True,yield,True,0.004,0.004,7.29447,False,18.191,-0.004,0.0,1.1,True,0.1,8.7501,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_7,safety_only,8.0,8.574,4,4,observed,True,yield,True,1.084533,0.0,11.963,True,26.461,0.0,2.0,3.1,True,2.1,8.3543,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_accelerate_7,active,8.0,8.574,4,4,observed,True,yield,True,1.084533,1.323778,16.332,True,16.3341,-1.32378,1.3,2.4,True,1.4,8.35617,right|TraCI|urgent,0,0,True,True,accelerate
+8_both_brake_0,safety_only,8.0,8.808,4,4,observed,True,yield,True,0.180267,0.0,6.00058,False,11.83434,-3.55355,0.0,1.1,True,0.1,7.79425,right|TraCI|urgent,0,0,True,False,brake
+8_both_brake_0,active,8.0,8.808,4,4,observed,True,yield,True,0.180267,0.180444,5.99427,False,11.83576,-3.578,0.0,1.1,True,0.1,7.91309,right|TraCI|urgent,0,0,True,False,brake
+8_both_brake_1,safety_only,8.0,9.444,4,4,observed,False,entrant_front,False,0.0,0.0,6.32002,False,10.91838,-3.42837,0.0,1.1,True,0.1,8.6418,right|TraCI|urgent,0,0,True,True,brake
+8_both_brake_1,active,8.0,9.444,4,4,observed,False,entrant_front,False,0.0,0.0,6.32002,False,10.91838,-3.42837,0.0,1.1,True,0.1,8.6418,right|TraCI|urgent,0,0,True,True,brake
+8_both_brake_2,safety_only,8.0,9.148,4,4,observed,True,yield,True,0.869333,0.0,-8.72,False,27.639,0.0,,,False,,,,0,0,False,False,brake
+8_both_brake_2,active,8.0,9.148,4,4,observed,True,yield,True,0.869333,1.022889,-0.8949,False,19.8139,-1.02289,,,False,,,,0,0,False,False,brake
+8_both_brake_3,safety_only,8.0,7.491,4,4,observed,True,coast,True,0.0,0.0,-0.661,False,25.056,0.0,,,False,,,,0,0,False,False,brake
+8_both_brake_3,active,8.0,7.491,4,4,observed,True,coast,True,0.0,0.0,-0.661,False,25.056,0.0,,,False,,,,0,0,False,False,brake
+8_both_brake_4,safety_only,8.0,2.741,4,4,observed,True,coast,True,0.0,0.0,1.329,False,21.929,0.0,,,False,,,,0,0,False,False,brake
+8_both_brake_4,active,8.0,2.741,4,4,observed,True,coast,True,0.0,0.0,1.329,False,21.929,0.0,,,False,,,,0,0,False,False,brake
+8_both_brake_5,safety_only,8.0,11.365,4,4,observed,True,coast,True,0.0,0.0,9.425,True,19.182,0.0,0.0,1.1,True,0.1,11.5715,right|TraCI|urgent,0,0,True,True,brake
+8_both_brake_5,active,8.0,11.365,4,4,observed,True,coast,True,0.0,0.0,9.425,True,19.182,0.0,0.0,1.1,True,0.1,11.5715,right|TraCI|urgent,0,0,True,True,brake
+8_both_brake_6,safety_only,8.0,11.351,4,4,observed,True,coast,True,0.0,0.0,6.06391,False,16.705,-4.87299,1.3,2.4,True,1.4,7.18525,right|TraCI|urgent,0,0,True,False,brake
+8_both_brake_6,active,8.0,11.351,4,4,observed,True,coast,True,0.0,0.0,6.06391,False,16.705,-4.87299,1.3,2.4,True,1.4,7.18525,right|TraCI|urgent,0,0,True,False,brake
+8_both_brake_7,safety_only,8.0,-0.307,4,4,observed,False,receiver_rear,False,0.0,0.0,-9.571,False,11.615,0.0,,,False,,,,0,0,False,False,brake
+8_both_brake_7,active,8.0,-0.307,4,4,observed,False,receiver_rear,False,0.0,0.0,-9.571,False,11.615,0.0,,,False,,,,0,0,False,False,brake
+18_open_coast_0,safety_only,18.0,10.9,2,2,observed,True,coast,True,0.0,0.0,18.391,True,,0.0,0.0,1.1,True,0.1,11.1497,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_0,active,18.0,10.9,2,2,observed,True,coast,True,0.0,0.0,18.391,True,,0.0,0.0,1.1,True,0.1,11.1497,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_1,safety_only,18.0,-1.787,2,2,observed,False,comfort_or_speed,True,1.1748,0.0,-1.055,False,,0.0,,,False,,,,0,0,False,False,coast
+18_open_coast_1,active,18.0,-1.787,2,2,observed,False,comfort_or_speed,True,1.1748,0.0,-1.055,False,,0.0,,,False,,,,0,0,False,False,coast
+18_open_coast_2,safety_only,18.0,7.706,2,2,observed,True,coast,True,0.0,0.0,11.066,True,,0.0,0.3,1.4,True,0.4,8.154,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_2,active,18.0,7.706,2,2,observed,True,coast,True,0.0,0.0,11.066,True,,0.0,0.3,1.4,True,0.4,8.154,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_3,safety_only,18.0,3.788,2,2,observed,True,yield,True,0.510933,0.0,4.073,False,,0.0,,,False,,,,0,0,False,False,coast
+18_open_coast_3,active,18.0,3.788,2,2,observed,True,yield,True,0.510933,0.872667,8.1309,True,,-0.87267,3.0,4.1,True,3.1,8.4022,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_4,safety_only,18.0,-1.276,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-10.504,False,,0.0,3.0,4.1,True,3.1,-10.7347,right|TraCI|urgent,0,0,False,False,coast
+18_open_coast_4,active,18.0,-1.276,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-10.504,False,,0.0,3.0,4.1,True,3.1,-10.7347,right|TraCI|urgent,0,0,False,False,coast
+18_open_coast_5,safety_only,18.0,2.625,2,2,observed,True,yield,True,0.156667,0.0,5.775,False,,0.0,,,False,,,,0,0,False,False,coast
+18_open_coast_5,active,18.0,2.625,2,2,observed,True,yield,True,0.156667,0.494444,8.07417,True,,-0.49444,3.0,4.1,True,3.1,8.3275,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_6,safety_only,18.0,2.197,2,2,observed,True,yield,True,0.231333,0.0,5.248,False,,0.0,,,False,,,,0,0,False,False,coast
+18_open_coast_6,active,18.0,2.197,2,2,observed,True,yield,True,0.231333,0.611556,8.09173,True,,-0.61156,3.0,4.1,True,3.1,8.3769,right|TraCI|urgent,0,0,True,True,coast
+18_open_coast_7,safety_only,18.0,5.003,2,2,observed,True,yield,True,0.935067,0.0,0.987,False,,0.0,,,False,,,,0,0,False,False,coast
+18_open_coast_7,active,18.0,5.003,2,2,observed,True,yield,True,0.935067,1.335333,8.2003,True,,-1.33533,3.0,4.1,True,3.1,8.5005,right|TraCI|urgent,0,0,True,True,coast
+18_open_accelerate_0,safety_only,18.0,9.208,2,2,observed,True,coast,True,0.0,0.0,23.757,True,,0.0,0.0,1.1,True,0.1,9.3623,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_0,active,18.0,9.208,2,2,observed,True,coast,True,0.0,0.0,23.757,True,,0.0,0.0,1.1,True,0.1,9.3623,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_1,safety_only,18.0,-0.685,2,2,observed,False,comfort_or_speed,False,0.0,0.0,2.95,False,,0.0,,,False,,,,0,0,False,False,accelerate
+18_open_accelerate_1,active,18.0,-0.685,2,2,observed,False,comfort_or_speed,False,0.0,0.0,2.95,False,,0.0,,,False,,,,0,0,False,False,accelerate
+18_open_accelerate_2,safety_only,18.0,3.511,2,2,observed,True,coast,True,0.0,0.0,20.0586,True,,0.0,1.4,2.5,True,1.5,8.586,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_2,active,18.0,3.511,2,2,observed,True,coast,True,0.0,0.0,20.0586,True,,0.0,1.4,2.5,True,1.5,8.586,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_3,safety_only,18.0,9.709,2,2,observed,True,yield,True,0.971067,0.0,12.885,True,,0.0,1.4,2.5,True,1.5,8.097,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_3,active,18.0,9.709,2,2,observed,True,yield,True,0.971067,1.118889,18.08783,True,,-1.11889,0.8,2.0,True,1.0,8.55639,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+18_open_accelerate_4,safety_only,18.0,7.557,2,2,observed,True,yield,True,0.212133,0.0,16.616,True,,0.0,1.2,2.3,True,1.3,8.3359,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_4,active,18.0,7.557,2,2,observed,True,yield,True,0.212133,0.289778,17.96347,True,,-0.28978,1.1,2.2,True,1.2,8.33463,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_5,safety_only,18.0,4.952,2,2,observed,True,yield,True,0.8352,0.0,12.46,True,,0.0,2.2,3.3,True,2.3,8.5748,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_5,active,18.0,4.952,2,2,observed,True,yield,True,0.8352,1.213333,18.102,True,,-1.21333,1.8,2.9,True,1.9,9.08973,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_6,safety_only,18.0,3.387,2,2,observed,True,coast,True,0.0,0.0,19.1953,True,,0.0,1.5,2.6,True,1.6,8.6398,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_6,active,18.0,3.387,2,2,observed,True,coast,True,0.0,0.0,19.1953,True,,0.0,1.5,2.6,True,1.6,8.6398,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_7,safety_only,18.0,8.35,2,2,observed,True,yield,True,1.001333,0.0,12.375,True,,0.0,2.0,3.1,True,2.1,8.5755,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_accelerate_7,active,18.0,8.35,2,2,observed,True,yield,True,1.001333,1.232222,18.10483,True,,-1.23222,1.3,2.4,True,1.4,8.33283,right|TraCI|urgent,0,0,True,True,accelerate
+18_open_brake_0,safety_only,18.0,4.141,2,2,observed,True,yield,True,0.908133,0.0,-9.011,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_0,active,18.0,4.141,2,2,observed,True,yield,True,0.908133,1.349556,1.3131,False,,-1.34956,,,False,,,,0,0,False,False,brake
+18_open_brake_1,safety_only,18.0,-0.56,2,2,observed,False,comfort_or_speed,True,1.4608,0.0,-13.156,False,,0.0,2.9,4.0,True,3.0,-13.156,right|TraCI|urgent,0,0,False,False,brake
+18_open_brake_1,active,18.0,-0.56,2,2,observed,False,comfort_or_speed,True,1.4608,0.0,-13.156,False,,0.0,2.9,4.0,True,3.0,-13.156,right|TraCI|urgent,0,0,False,False,brake
+18_open_brake_2,safety_only,18.0,3.102,2,2,observed,False,comfort_or_speed,True,1.479733,0.0,-13.298,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_2,active,18.0,3.102,2,2,observed,False,comfort_or_speed,True,1.479733,0.0,-13.298,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_3,safety_only,18.0,1.873,2,2,observed,True,yield,True,0.892667,0.0,-8.895,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_3,active,18.0,1.873,2,2,observed,True,yield,True,0.892667,1.456222,2.01843,False,,-1.45622,,,False,,,,0,0,False,False,brake
+18_open_brake_4,safety_only,18.0,-1.85,2,2,observed,False,comfort_or_speed,True,0.8936,0.0,-8.902,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_4,active,18.0,-1.85,2,2,observed,False,comfort_or_speed,True,0.8936,0.0,-8.902,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_5,safety_only,18.0,5.263,2,2,observed,True,coast,True,0.0,0.0,-0.573,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_5,active,18.0,5.263,2,2,observed,True,coast,True,0.0,0.0,-0.573,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_6,safety_only,18.0,4.697,2,2,observed,True,yield,True,0.455867,0.0,-5.619,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_6,active,18.0,4.697,2,2,observed,True,yield,True,0.455867,0.753333,0.144,False,,-0.75333,,,False,,,,0,0,False,False,brake
+18_open_brake_7,safety_only,18.0,-1.138,2,2,observed,False,comfort_or_speed,True,1.178933,0.0,-11.042,False,,0.0,,,False,,,,0,0,False,False,brake
+18_open_brake_7,active,18.0,-1.138,2,2,observed,False,comfort_or_speed,True,1.178933,0.0,-11.042,False,,0.0,,,False,,,,0,0,False,False,brake
+18_leader_coast_0,safety_only,18.0,5.341,3,3,observed,False,comfort_or_speed,True,1.487333,0.0,-3.155,False,24.154,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_0,active,18.0,5.341,3,3,observed,False,comfort_or_speed,True,1.487333,0.0,-3.155,False,24.154,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_1,safety_only,18.0,12.464,3,3,observed,False,entrant_front,False,0.0,0.0,2.79,False,14.228,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_1,active,18.0,12.464,3,3,observed,False,entrant_front,False,0.0,0.0,2.79,False,14.228,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_2,safety_only,18.0,12.475,3,3,observed,True,coast,True,0.0,0.0,12.37053,True,28.561,0.0,0.0,1.1,True,0.1,12.5679,right|TraCI|urgent,0,0,True,True,coast
+18_leader_coast_2,active,18.0,12.475,3,3,observed,True,coast,True,0.0,0.0,12.37053,True,28.561,0.0,0.0,1.1,True,0.1,12.5679,right|TraCI|urgent,0,0,True,True,coast
+18_leader_coast_3,safety_only,18.0,10.843,3,3,observed,True,yield,True,0.462533,0.0,4.531,False,22.346,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+18_leader_coast_3,active,18.0,10.843,3,3,observed,True,yield,True,0.462533,0.462533,8.06938,True,22.346,-0.46253,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+18_leader_coast_4,safety_only,18.0,12.881,3,3,observed,True,yield,True,0.565733,0.0,3.757,False,16.003,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_4,active,18.0,12.881,3,3,observed,True,yield,True,0.565733,0.565733,8.08486,True,17.3492,-0.56573,1.8,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+18_leader_coast_5,safety_only,18.0,5.249,3,3,observed,True,coast,True,0.0,0.0,10.3401,True,23.052,0.0,1.2,2.3,True,1.3,8.369,right|TraCI|urgent,0,0,True,True,coast
+18_leader_coast_5,active,18.0,5.249,3,3,observed,True,coast,True,0.0,0.0,10.3401,True,23.052,0.0,1.2,2.3,True,1.3,8.369,right|TraCI|urgent,0,0,True,True,coast
+18_leader_coast_6,safety_only,18.0,12.975,3,3,observed,False,entrant_front,False,0.0,0.0,4.558,False,18.825,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_6,active,18.0,12.975,3,3,observed,False,entrant_front,False,0.0,0.0,4.558,False,18.825,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_7,safety_only,18.0,-1.332,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-9.764,False,13.386,0.0,,,False,,,,0,0,False,False,coast
+18_leader_coast_7,active,18.0,-1.332,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-9.764,False,13.386,0.0,,,False,,,,0,0,False,False,coast
+18_leader_accelerate_0,safety_only,18.0,8.486,3,3,observed,False,entrant_front,False,0.0,0.0,-15.326,False,13.216,0.0,,,False,,,,0,0,False,False,accelerate
+18_leader_accelerate_0,active,18.0,8.486,3,3,observed,False,entrant_front,False,0.0,0.0,-15.326,False,13.216,0.0,,,False,,,,0,0,False,False,accelerate
+18_leader_accelerate_1,safety_only,18.0,3.816,3,3,observed,True,yield,True,0.576,0.0,7.15,False,26.202,0.0,2.1,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_1,active,18.0,3.816,3,3,observed,True,yield,True,0.576,0.952444,12.18484,True,26.202,-0.95244,1.8,2.9,True,1.9,8.92104,right|TraCI|urgent,0,0,True,True,accelerate
+18_leader_accelerate_2,safety_only,18.0,9.422,3,3,observed,True,coast,True,0.0,0.0,10.93636,True,28.153,0.0,0.0,1.1,True,0.1,9.4388,right|TraCI|urgent,0,0,True,True,accelerate
+18_leader_accelerate_2,active,18.0,9.422,3,3,observed,True,coast,True,0.0,0.0,10.93636,True,28.153,0.0,0.0,1.1,True,0.1,9.4388,right|TraCI|urgent,0,0,True,True,accelerate
+18_leader_accelerate_3,safety_only,18.0,1.547,3,3,observed,True,yield,True,0.3324,0.0,1.951,False,21.882,0.0,2.2,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_3,active,18.0,1.547,3,3,observed,True,yield,True,0.3324,0.774,1.951,False,21.882,-0.774,1.9,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_4,safety_only,18.0,3.66,3,3,observed,False,comfort_or_speed,True,1.068267,0.0,5.803,False,22.111,0.0,2.5,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_4,active,18.0,3.66,3,3,observed,False,comfort_or_speed,True,1.068267,0.0,5.803,False,22.111,0.0,2.5,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_5,safety_only,18.0,1.002,3,3,observed,False,comfort_or_speed,True,0.944267,0.0,10.78956,True,27.746,0.0,2.6,3.7,True,2.7,8.9453,right|TraCI|urgent,0,0,True,True,accelerate
+18_leader_accelerate_5,active,18.0,1.002,3,3,observed,False,comfort_or_speed,True,0.944267,0.0,10.78956,True,27.746,0.0,2.6,3.7,True,2.7,8.9453,right|TraCI|urgent,0,0,True,True,accelerate
+18_leader_accelerate_6,safety_only,18.0,10.418,3,3,observed,False,entrant_front,False,0.0,0.0,-12.44431,False,23.215,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_6,active,18.0,10.418,3,3,observed,False,entrant_front,False,0.0,0.0,-12.44431,False,23.215,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+18_leader_accelerate_7,safety_only,18.0,9.415,3,3,observed,True,yield,True,0.3916,0.0,13.33441,True,27.187,0.0,0.0,2.0,True,1.0,8.807,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+18_leader_accelerate_7,active,18.0,9.415,3,3,observed,True,yield,True,0.3916,0.410889,13.33441,True,27.187,-0.41089,0.0,1.8,True,0.8,8.88452,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+18_leader_brake_0,safety_only,18.0,3.335,3,3,observed,True,yield,True,0.832133,0.0,-8.441,False,30.806,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_0,active,18.0,3.335,3,3,observed,True,yield,True,0.832133,1.299333,1.4989,False,30.806,-1.29933,,,False,,,,0,0,False,False,brake
+18_leader_brake_1,safety_only,18.0,1.928,3,3,observed,False,comfort_or_speed,True,1.174933,0.0,-11.012,False,24.882,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_1,active,18.0,1.928,3,3,observed,False,comfort_or_speed,True,1.174933,0.0,-11.012,False,24.882,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_2,safety_only,18.0,8.868,3,3,observed,True,coast,True,0.0,0.0,8.22272,True,32.45581,-2.04466,0.0,1.1,True,0.1,8.9055,right|TraCI|urgent,0,0,True,True,brake
+18_leader_brake_2,active,18.0,8.868,3,3,observed,True,coast,True,0.0,0.0,8.22272,True,32.45581,-2.04466,0.0,1.1,True,0.1,8.9055,right|TraCI|urgent,0,0,True,True,brake
+18_leader_brake_3,safety_only,18.0,7.871,3,3,observed,True,yield,True,0.811867,0.0,-8.289,False,29.592,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_3,active,18.0,7.871,3,3,observed,True,yield,True,0.811867,1.022,-0.4707,False,29.592,-1.022,,,False,,,,0,0,False,False,brake
+18_leader_brake_4,safety_only,18.0,5.252,3,3,observed,True,yield,True,0.6656,0.0,-7.192,False,20.415,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_4,active,18.0,5.252,3,3,observed,True,yield,True,0.6656,0.984667,0.3407,False,22.98091,-0.98467,,,False,,,,0,0,False,False,brake
+18_leader_brake_5,safety_only,18.0,4.793,3,3,observed,True,coast,True,0.0,0.0,3.477,False,26.328,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_5,active,18.0,4.793,3,3,observed,True,coast,True,0.0,0.0,3.477,False,26.328,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_6,safety_only,18.0,3.949,3,3,observed,False,comfort_or_speed,True,1.333733,0.0,-12.203,False,33.171,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_6,active,18.0,3.949,3,3,observed,False,comfort_or_speed,True,1.333733,0.0,-12.203,False,33.171,0.0,,,False,,,,0,0,False,False,brake
+18_leader_brake_7,safety_only,18.0,6.975,3,3,observed,False,entrant_front,False,0.0,0.0,3.54006,False,10.08006,-0.502,,,False,,,,0,0,False,False,brake
+18_leader_brake_7,active,18.0,6.975,3,3,observed,False,entrant_front,False,0.0,0.0,3.54006,False,10.08006,-0.502,,,False,,,,0,0,False,False,brake
+18_follower_coast_0,safety_only,18.0,-1.562,3,3,observed,False,receiver_rear,False,0.0,0.0,2.269,False,9.72747,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_0,active,18.0,-1.562,3,3,observed,False,receiver_rear,False,0.0,0.0,2.269,False,9.72747,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_1,safety_only,18.0,-1.85,3,3,observed,True,yield,True,0.016267,0.0,5.446,False,23.306,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_1,active,18.0,-1.85,3,3,observed,True,yield,True,0.016267,0.567556,8.08513,True,23.306,-0.56756,3.0,4.1,True,3.1,8.4986,right|TraCI|urgent,0,0,True,True,coast
+18_follower_coast_2,safety_only,18.0,0.434,3,3,observed,True,yield,True,0.0,0.0,6.929,False,27.593,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_2,active,18.0,0.434,3,3,observed,True,yield,True,0.0,0.238,8.0357,True,25.7723,-0.238,3.0,4.1,True,3.1,8.3236,right|TraCI|urgent,0,0,True,True,coast
+18_follower_coast_3,safety_only,18.0,0.547,3,3,observed,True,yield,True,0.040667,0.0,5.908,False,14.398,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_3,active,18.0,0.547,3,3,observed,True,yield,True,0.040667,0.464889,8.06973,True,10.92718,-0.46489,3.0,4.1,True,3.1,8.3879,right|TraCI|urgent,0,0,True,True,coast
+18_follower_coast_4,safety_only,18.0,5.918,3,3,observed,False,receiver_rear,True,0.3912,0.0,5.066,False,9.85846,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_4,active,18.0,5.918,3,3,observed,False,receiver_rear,True,0.3912,0.0,5.066,False,9.85846,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_5,safety_only,18.0,6.513,3,3,observed,True,yield,True,0.567333,0.0,3.745,False,21.692,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_5,active,18.0,6.513,3,3,observed,True,yield,True,0.567333,0.791778,8.11877,True,19.7309,-0.79178,3.0,4.1,True,3.1,8.2871,right|TraCI|urgent,0,0,True,True,coast
+18_follower_coast_6,safety_only,18.0,-0.99,3,3,observed,True,yield,True,0.756,0.0,1.5,False,24.09,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_6,active,18.0,-0.99,3,3,observed,True,yield,True,0.756,1.444444,8.21667,True,13.24842,-1.44444,3.0,4.1,True,3.1,8.733,right|TraCI|urgent,0,0,True,True,coast
+18_follower_coast_7,safety_only,18.0,-0.422,3,3,observed,True,yield,True,0.0,0.0,6.649,False,26.029,0.0,,,False,,,,0,0,False,False,coast
+18_follower_coast_7,active,18.0,-0.422,3,3,observed,True,yield,True,0.0,0.300222,8.04503,True,23.7323,-0.30022,3.0,4.1,True,3.1,8.3708,right|TraCI|urgent,0,0,True,True,coast
+18_follower_accelerate_0,safety_only,18.0,11.066,3,3,observed,True,yield,True,0.169333,0.0,17.74474,True,32.094,-0.29768,0.0,1.1,True,0.1,10.40154,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_0,active,18.0,11.066,3,3,observed,True,yield,True,0.169333,0.169333,18.5214,True,32.094,-0.16933,0.0,1.1,True,0.1,10.45061,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_1,safety_only,18.0,7.598,3,3,observed,True,yield,True,1.1288,0.0,11.47,True,32.898,0.0,2.2,3.3,True,2.3,8.4332,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_1,active,18.0,7.598,3,3,observed,True,yield,True,1.1288,1.433333,18.135,True,26.137,-1.43333,1.5,2.6,True,1.6,8.43373,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_2,safety_only,18.0,6.098,3,3,observed,True,yield,True,0.14,0.0,16.657,True,24.867,0.0,1.5,2.6,True,1.6,8.5508,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_2,active,18.0,6.098,3,3,observed,True,yield,True,0.14,0.280667,17.9621,True,22.7199,-0.28067,1.4,2.5,True,1.5,8.5143,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_3,safety_only,18.0,11.444,3,3,observed,True,coast,True,0.0,0.0,28.77734,True,19.107,0.0,0.0,1.1,True,0.1,11.6913,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_3,active,18.0,11.444,3,3,observed,True,coast,True,0.0,0.0,28.77734,True,19.107,0.0,0.0,1.1,True,0.1,11.6913,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_4,safety_only,18.0,2.881,3,3,observed,False,comfort_or_speed,False,0.0,0.0,6.237,False,34.195,0.0,,,False,,,,0,0,False,False,accelerate
+18_follower_accelerate_4,active,18.0,2.881,3,3,observed,False,comfort_or_speed,False,0.0,0.0,6.237,False,34.195,0.0,,,False,,,,0,0,False,False,accelerate
+18_follower_accelerate_5,safety_only,18.0,2.694,3,3,observed,False,comfort_or_speed,True,1.224267,0.0,9.707,True,31.134,0.0,2.7,3.8,True,2.8,8.6208,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_5,active,18.0,2.694,3,3,observed,False,comfort_or_speed,True,1.224267,0.0,9.707,True,31.134,0.0,2.7,3.8,True,2.8,8.6208,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_6,safety_only,18.0,7.446,3,3,observed,True,yield,True,0.480267,0.0,15.08,True,32.623,0.0,1.5,2.6,True,1.6,8.3388,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_6,active,18.0,7.446,3,3,observed,True,yield,True,0.480267,0.631111,18.01467,True,32.623,-0.63111,1.3,2.4,True,1.4,8.48187,right|TraCI|urgent,0,0,True,True,accelerate
+18_follower_accelerate_7,safety_only,18.0,10.263,3,3,observed,True,yield,True,0.261467,0.0,17.015,True,31.045,0.0,0.0,1.8,True,0.8,9.6102,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+18_follower_accelerate_7,active,18.0,10.263,3,3,observed,True,yield,True,0.261467,0.261467,18.23082,True,31.045,-0.26147,0.0,1.7,True,0.7,9.69301,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+18_follower_brake_0,safety_only,18.0,7.754,3,3,observed,True,coast,True,0.0,0.0,8.50216,True,17.19354,-2.02291,0.2,1.3,True,0.3,8.2217,right|TraCI|urgent,0,0,True,True,brake
+18_follower_brake_0,active,18.0,7.754,3,3,observed,True,coast,True,0.0,0.0,8.50216,True,17.19354,-2.02291,0.2,1.3,True,0.3,8.2217,right|TraCI|urgent,0,0,True,True,brake
+18_follower_brake_1,safety_only,18.0,-1.858,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-21.338,False,33.191,0.0,1.9,3.0,True,2.0,-15.018,right|TraCI|urgent,0,0,False,False,brake
+18_follower_brake_1,active,18.0,-1.858,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-21.338,False,33.191,0.0,1.9,3.0,True,2.0,-15.018,right|TraCI|urgent,0,0,False,False,brake
+18_follower_brake_2,safety_only,18.0,9.98,3,3,observed,True,yield,True,0.424533,0.0,-5.384,False,19.344,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_2,active,18.0,9.98,3,3,observed,True,yield,True,0.424533,0.424533,-2.13632,False,16.50032,-0.42453,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_3,safety_only,18.0,7.695,3,3,observed,True,coast,True,0.0,0.0,0.647,False,12.922,0.0,0.4,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_3,active,18.0,7.695,3,3,observed,True,coast,True,0.0,0.0,0.647,False,12.922,0.0,0.4,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_4,safety_only,18.0,10.315,3,3,observed,True,yield,True,0.672667,0.0,-7.245,False,23.284,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_4,active,18.0,10.315,3,3,observed,True,yield,True,0.672667,0.712222,-1.7965,False,17.8355,-0.71222,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_5,safety_only,18.0,7.105,3,3,observed,True,yield,True,0.898,0.0,-8.935,False,25.196,0.0,,,False,,,,0,0,False,False,brake
+18_follower_brake_5,active,18.0,7.105,3,3,observed,True,yield,True,0.898,1.172222,0.0325,False,16.2285,-1.17222,,,False,,,,0,0,False,False,brake
+18_follower_brake_6,safety_only,18.0,11.251,3,3,observed,True,yield,True,0.678533,0.0,-7.289,False,33.799,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_6,active,18.0,11.251,3,3,observed,True,yield,True,0.678533,0.678533,-2.09822,False,28.60822,-0.67853,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+18_follower_brake_7,safety_only,18.0,0.322,3,3,observed,False,comfort_or_speed,True,1.406133,0.0,-12.746,False,30.924,0.0,3.0,4.1,True,3.1,-13.2177,right|TraCI|urgent,0,0,False,False,brake
+18_follower_brake_7,active,18.0,0.322,3,3,observed,False,comfort_or_speed,True,1.406133,0.0,-12.746,False,30.924,0.0,3.0,4.1,True,3.1,-13.2177,right|TraCI|urgent,0,0,False,False,brake
+18_both_coast_0,safety_only,18.0,1.794,4,4,observed,True,yield,True,0.702133,0.0,2.499,False,13.157,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_0,active,18.0,1.794,4,4,observed,True,yield,True,0.702133,1.222444,8.18337,True,15.24844,-1.22244,3.0,4.1,True,3.1,8.5736,right|TraCI|urgent,0,0,True,True,coast
+18_both_coast_1,safety_only,18.0,6.422,4,4,observed,False,comfort_or_speed,True,1.305867,0.0,-1.794,False,20.179,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_1,active,18.0,6.422,4,4,observed,False,comfort_or_speed,True,1.305867,0.0,-1.794,False,20.179,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_2,safety_only,18.0,7.547,4,4,observed,False,entrant_front,False,0.0,0.0,7.695,False,14.927,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_2,active,18.0,7.547,4,4,observed,False,entrant_front,False,0.0,0.0,7.695,False,14.927,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_3,safety_only,18.0,12.888,4,4,observed,True,yield,True,0.075733,0.0,9.18277,True,18.02123,-0.64932,0.0,1.1,True,0.1,11.3876,right|TraCI|urgent,0,0,True,True,coast
+18_both_coast_3,active,18.0,12.888,4,4,observed,True,yield,True,0.075733,0.075733,9.20379,True,18.00021,-0.59705,0.0,1.1,True,0.1,11.43758,right|TraCI|urgent,0,0,True,True,coast
+18_both_coast_4,safety_only,18.0,11.75,4,4,observed,True,coast,True,0.0,0.0,9.35937,True,18.037,-0.35115,0.0,1.1,True,0.1,10.9404,right|TraCI|urgent,0,0,True,True,coast
+18_both_coast_4,active,18.0,11.75,4,4,observed,True,coast,True,0.0,0.0,9.35937,True,18.037,-0.35115,0.0,1.1,True,0.1,10.9404,right|TraCI|urgent,0,0,True,True,coast
+18_both_coast_5,safety_only,18.0,2.069,4,4,observed,True,yield,True,0.0,0.0,7.028,False,21.779,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_5,active,18.0,2.069,4,4,observed,True,yield,True,0.0,0.216,8.0324,True,21.3626,-0.216,3.0,4.1,True,3.1,8.2625,right|TraCI|urgent,0,0,True,True,coast
+18_both_coast_6,safety_only,18.0,11.118,4,4,observed,True,yield,True,0.731467,0.0,2.514,False,14.653,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+18_both_coast_6,active,18.0,11.118,4,4,observed,True,yield,True,0.731467,0.741111,8.11117,True,10.19521,-0.74111,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+18_both_coast_7,safety_only,18.0,4.491,4,4,observed,False,receiver_rear,False,0.0,0.0,-0.665,False,13.153,0.0,,,False,,,,0,0,False,False,coast
+18_both_coast_7,active,18.0,4.491,4,4,observed,False,receiver_rear,False,0.0,0.0,-0.665,False,13.153,0.0,,,False,,,,0,0,False,False,coast
+18_both_accelerate_0,safety_only,18.0,3.918,4,4,observed,False,receiver_rear,False,0.0,0.0,7.973,False,10.45,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_0,active,18.0,3.918,4,4,observed,False,receiver_rear,False,0.0,0.0,7.973,False,10.45,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_1,safety_only,18.0,0.145,4,4,observed,False,comfort_or_speed,False,0.0,0.0,3.345,False,21.193,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_1,active,18.0,0.145,4,4,observed,False,comfort_or_speed,False,0.0,0.0,3.345,False,21.193,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_2,safety_only,18.0,5.783,4,4,observed,True,yield,True,0.8316,0.0,12.59185,True,26.331,0.0,2.1,3.2,True,2.2,8.468,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_2,active,18.0,5.783,4,4,observed,True,yield,True,0.8316,1.162667,16.8468,True,17.4366,-1.16267,1.7,2.8,True,1.8,8.87416,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_3,safety_only,18.0,0.834,4,4,observed,True,yield,True,0.6536,0.0,-2.918,False,16.5,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_3,active,18.0,0.834,4,4,observed,True,yield,True,0.6536,1.215111,-2.918,False,21.49247,-1.21511,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_4,safety_only,18.0,10.066,4,4,observed,False,entrant_front,False,0.0,0.0,-11.257,False,13.997,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_4,active,18.0,10.066,4,4,observed,False,entrant_front,False,0.0,0.0,-11.257,False,13.997,0.0,,,False,,,,0,0,False,False,accelerate
+18_both_accelerate_5,safety_only,18.0,10.691,4,4,observed,True,coast,True,0.0,0.0,9.47252,True,12.68,0.0,0.0,1.1,True,0.1,10.18374,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_5,active,18.0,10.691,4,4,observed,True,coast,True,0.0,0.0,9.47252,True,12.68,0.0,0.0,1.1,True,0.1,10.18374,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_6,safety_only,18.0,1.734,4,4,observed,True,yield,True,0.068,0.0,12.74591,True,19.466,0.0,2.0,3.1,True,2.1,9.1079,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_6,active,18.0,1.734,4,4,observed,True,yield,True,0.068,0.433111,12.86269,True,18.4567,-0.43311,1.9,3.0,True,2.0,9.36153,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_7,safety_only,18.0,4.205,4,4,observed,False,comfort_or_speed,False,0.0,0.0,8.263,True,23.591,0.0,3.0,4.1,True,3.1,8.7076,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_accelerate_7,active,18.0,4.205,4,4,observed,False,comfort_or_speed,False,0.0,0.0,8.263,True,23.591,0.0,3.0,4.1,True,3.1,8.7076,right|TraCI|urgent,0,0,True,True,accelerate
+18_both_brake_0,safety_only,18.0,3.604,4,4,observed,True,coast,True,0.0,0.0,3.248,False,21.661,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_0,active,18.0,3.604,4,4,observed,True,coast,True,0.0,0.0,3.248,False,21.661,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_1,safety_only,18.0,6.449,4,4,observed,True,yield,True,0.558267,0.0,-6.387,False,23.611,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_1,active,18.0,6.449,4,4,observed,True,yield,True,0.558267,0.784,-0.3894,False,20.9814,-0.784,,,False,,,,0,0,False,False,brake
+18_both_brake_2,safety_only,18.0,3.587,4,4,observed,True,yield,True,0.0,0.0,-2.181,False,13.83,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_2,active,18.0,3.587,4,4,observed,True,yield,True,0.0,0.242,-0.3297,False,12.9307,-0.242,,,False,,,,0,0,False,False,brake
+18_both_brake_3,safety_only,18.0,1.956,4,4,observed,True,yield,True,0.350933,0.0,-4.832,False,12.325,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_3,active,18.0,1.956,4,4,observed,True,yield,True,0.350933,0.774444,1.0925,False,11.6685,-0.77444,,,False,,,,0,0,False,False,brake
+18_both_brake_4,safety_only,18.0,0.275,4,4,observed,False,receiver_rear,False,0.0,0.0,-15.985,False,16.533,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_4,active,18.0,0.275,4,4,observed,False,receiver_rear,False,0.0,0.0,-15.985,False,16.533,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_5,safety_only,18.0,11.831,4,4,observed,True,yield,True,0.6652,0.0,-7.189,False,17.269,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_5,active,18.0,11.831,4,4,observed,True,yield,True,0.6652,0.6652,-2.10022,False,17.269,-0.6652,,,False,,,,0,0,False,False,brake
+18_both_brake_6,safety_only,18.0,2.591,4,4,observed,False,comfort_or_speed,True,1.460933,0.0,-13.157,False,31.008,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_6,active,18.0,2.591,4,4,observed,False,comfort_or_speed,True,1.460933,0.0,-13.157,False,31.008,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_7,safety_only,18.0,1.84,4,4,observed,False,comfort_or_speed,True,0.986667,0.0,-9.6,False,26.892,0.0,,,False,,,,0,0,False,False,brake
+18_both_brake_7,active,18.0,1.84,4,4,observed,False,comfort_or_speed,True,0.986667,0.0,-9.6,False,26.892,0.0,,,False,,,,0,0,False,False,brake
+28.8_open_coast_0,safety_only,28.8,8.86,2,2,observed,True,yield,True,0.0352,0.0,7.736,False,,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_open_coast_0,active,28.8,8.86,2,2,observed,True,yield,True,0.0352,0.0352,8.00528,True,,-0.0352,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_open_coast_1,safety_only,28.8,1.414,2,2,observed,False,comfort_or_speed,True,1.154933,0.0,-0.662,False,,0.0,,,False,,,,0,0,False,False,coast
+28.8_open_coast_1,active,28.8,1.414,2,2,observed,False,comfort_or_speed,True,1.154933,0.0,-0.662,False,,0.0,,,False,,,,0,0,False,False,coast
+28.8_open_coast_2,safety_only,28.8,8.371,2,2,observed,True,coast,True,0.0,0.0,8.003,True,,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_open_coast_2,active,28.8,8.371,2,2,observed,True,coast,True,0.0,0.0,8.003,True,,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_open_coast_3,safety_only,28.8,9.361,2,2,observed,True,yield,True,0.8644,0.0,1.517,False,,0.0,,,False,,,,0,0,False,False,coast
+28.8_open_coast_3,active,28.8,9.361,2,2,observed,True,yield,True,0.8644,1.004889,8.15073,True,,-1.69975,2.9,4.6,True,3.6,8.78293,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,coast
+28.8_open_coast_4,safety_only,28.8,4.781,2,2,observed,True,yield,True,0.338,0.0,5.294,False,,0.0,,,False,,,,0,0,False,False,coast
+28.8_open_coast_4,active,28.8,4.781,2,2,observed,True,yield,True,0.338,0.601333,8.0902,True,,-0.60133,3.0,4.1,True,3.1,8.2877,right|TraCI|urgent,0,0,True,True,coast
+28.8_open_coast_5,safety_only,28.8,12.034,2,2,observed,True,coast,True,0.0,0.0,16.111,True,,0.0,0.0,1.1,True,0.1,12.1699,right|TraCI|urgent,0,0,True,True,coast
+28.8_open_coast_5,active,28.8,12.034,2,2,observed,True,coast,True,0.0,0.0,16.111,True,,0.0,0.0,1.1,True,0.1,12.1699,right|TraCI|urgent,0,0,True,True,coast
+28.8_open_coast_6,safety_only,28.8,6.628,2,2,observed,True,coast,True,0.0,0.0,11.818,True,,-1.89631,0.9,2.0,True,1.0,8.287,right|TraCI|urgent,0,0,True,True,coast
+28.8_open_coast_6,active,28.8,6.628,2,2,observed,True,coast,True,0.0,0.0,11.818,True,,-1.89631,0.9,2.0,True,1.0,8.287,right|TraCI|urgent,0,0,True,True,coast
+28.8_open_coast_7,safety_only,28.8,0.716,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-4.7,False,,0.0,,,False,,,,0,0,False,False,coast
+28.8_open_coast_7,active,28.8,0.716,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-4.7,False,,0.0,,,False,,,,0,0,False,False,coast
+28.8_open_accelerate_0,safety_only,28.8,-0.503,2,2,observed,True,yield,True,0.746,0.0,6.10428,False,,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_open_accelerate_0,active,28.8,-0.503,2,2,observed,True,yield,True,0.746,1.404889,12.63702,True,,-1.40489,2.4,3.5,True,2.5,8.94337,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_1,safety_only,28.8,11.787,2,2,observed,True,coast,True,0.0,0.0,17.41695,True,,-2.20759,0.0,1.1,True,0.1,11.7845,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_1,active,28.8,11.787,2,2,observed,True,coast,True,0.0,0.0,17.41695,True,,-2.20759,0.0,1.1,True,0.1,11.7845,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_2,safety_only,28.8,0.24,2,2,observed,True,yield,True,0.317867,0.0,8.02429,True,,0.0,3.0,4.1,True,3.1,8.403,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_2,active,28.8,0.24,2,2,observed,True,yield,True,0.317867,0.828444,11.87656,True,,-0.82844,2.4,3.5,True,2.5,8.89453,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_3,safety_only,28.8,6.46,2,2,observed,True,yield,True,0.999467,0.0,8.67382,True,,0.0,2.8,3.9,True,2.9,8.38418,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_3,active,28.8,6.46,2,2,observed,True,yield,True,0.999467,1.334889,14.88106,True,,-1.33489,1.8,2.9,True,1.9,8.63472,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_4,safety_only,28.8,2.989,2,2,observed,True,yield,True,0.7844,0.0,7.75473,False,,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_open_accelerate_4,active,28.8,2.989,2,2,observed,True,yield,True,0.7844,1.258889,13.60856,True,,-1.25889,2.2,3.3,True,2.3,9.08743,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_5,safety_only,28.8,5.604,2,2,observed,False,comfort_or_speed,True,1.309333,0.0,7.06479,False,,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_open_accelerate_5,active,28.8,5.604,2,2,observed,False,comfort_or_speed,True,1.309333,0.0,7.06479,False,,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_open_accelerate_6,safety_only,28.8,7.223,2,2,observed,True,yield,True,0.462533,0.0,11.08565,True,,-0.05174,1.9,3.0,True,2.0,8.34478,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_6,active,28.8,7.223,2,2,observed,True,yield,True,0.462533,0.621333,13.97433,True,,-0.62133,1.5,2.6,True,1.6,8.41999,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_7,safety_only,28.8,9.595,2,2,observed,True,yield,True,1.067333,0.0,10.0424,True,,-2.69282,2.1,3.2,True,2.2,8.20242,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_open_accelerate_7,active,28.8,9.595,2,2,observed,True,yield,True,1.067333,1.245556,15.72066,True,,-1.51263,0.9,2.3,True,1.3,8.62002,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_open_brake_0,safety_only,28.8,-0.063,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-20.171,False,,0.0,2.2,3.3,True,2.3,-15.6371,right|TraCI|urgent,0,0,False,False,brake
+28.8_open_brake_0,active,28.8,-0.063,2,2,observed,False,comfort_or_speed,False,0.0,0.0,-20.171,False,,0.0,2.2,3.3,True,2.3,-15.6371,right|TraCI|urgent,0,0,False,False,brake
+28.8_open_brake_1,safety_only,28.8,9.479,2,2,observed,True,coast,True,0.0,0.0,10.98707,True,,-2.73559,0.0,1.2,True,0.2,9.6414,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,brake
+28.8_open_brake_1,active,28.8,9.479,2,2,observed,True,coast,True,0.0,0.0,10.98707,True,,-2.73559,0.0,1.2,True,0.2,9.6414,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,brake
+28.8_open_brake_2,safety_only,28.8,7.065,2,2,observed,True,coast,True,0.0,0.0,10.68956,True,,-1.44747,0.5,1.6,True,0.6,8.3254,right|TraCI|urgent,0,0,True,True,brake
+28.8_open_brake_2,active,28.8,7.065,2,2,observed,True,coast,True,0.0,0.0,10.68956,True,,-1.44747,0.5,1.6,True,0.6,8.3254,right|TraCI|urgent,0,0,True,True,brake
+28.8_open_brake_3,safety_only,28.8,10.353,2,2,observed,True,coast,True,0.0,0.0,11.32021,True,,-1.6968,0.0,1.1,True,0.1,10.4385,right|TraCI|urgent,0,0,True,True,brake
+28.8_open_brake_3,active,28.8,10.353,2,2,observed,True,coast,True,0.0,0.0,11.32021,True,,-1.6968,0.0,1.1,True,0.1,10.4385,right|TraCI|urgent,0,0,True,True,brake
+28.8_open_brake_4,safety_only,28.8,4.914,2,2,observed,True,yield,True,0.0,0.0,-2.066,False,,0.0,,,False,,,,0,0,False,False,brake
+28.8_open_brake_4,active,28.8,4.914,2,2,observed,True,yield,True,0.0,0.149111,-0.9253,False,,-0.14911,,,False,,,,0,0,False,False,brake
+28.8_open_brake_5,safety_only,28.8,4.81,2,2,observed,True,coast,True,0.0,0.0,2.634,False,,0.0,,,False,,,,0,0,False,False,brake
+28.8_open_brake_5,active,28.8,4.81,2,2,observed,True,coast,True,0.0,0.0,2.634,False,,0.0,,,False,,,,0,0,False,False,brake
+28.8_open_brake_6,safety_only,28.8,6.734,2,2,observed,True,coast,True,0.0,0.0,4.194,False,,0.0,0.7,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_open_brake_6,active,28.8,6.734,2,2,observed,True,coast,True,0.0,0.0,4.194,False,,0.0,0.7,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_open_brake_7,safety_only,28.8,8.374,2,2,observed,True,coast,True,0.0,0.0,10.83497,True,,-2.71304,0.0,1.2,True,0.2,8.6356,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,brake
+28.8_open_brake_7,active,28.8,8.374,2,2,observed,True,coast,True,0.0,0.0,10.83497,True,,-2.71304,0.0,1.2,True,0.2,8.6356,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,brake
+28.8_leader_coast_0,safety_only,28.8,11.686,3,3,observed,True,yield,True,0.289867,0.0,5.826,False,19.95,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_leader_coast_0,active,28.8,11.686,3,3,observed,True,yield,True,0.289867,0.289867,8.04348,True,19.95,-0.28987,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_leader_coast_1,safety_only,28.8,6.157,3,3,observed,False,entrant_front,False,0.0,0.0,3.129,False,15.66744,-0.18464,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_1,active,28.8,6.157,3,3,observed,False,entrant_front,False,0.0,0.0,3.129,False,15.66744,-0.18464,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_2,safety_only,28.8,3.705,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-3.763,False,30.038,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_2,active,28.8,3.705,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-3.763,False,30.038,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_3,safety_only,28.8,4.104,3,3,observed,True,coast,True,0.0,0.0,10.527,True,23.787,0.0,1.8,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_leader_coast_3,active,28.8,4.104,3,3,observed,True,coast,True,0.0,0.0,10.527,True,23.787,0.0,1.8,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_leader_coast_4,safety_only,28.8,3.619,3,3,observed,True,yield,True,0.0,0.0,7.582,False,24.868,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_4,active,28.8,3.619,3,3,observed,True,yield,True,0.0,0.092889,8.01393,True,24.868,-2.23268,3.0,4.1,True,3.1,8.1739,right|TraCI|urgent,0,0,True,True,coast
+28.8_leader_coast_5,safety_only,28.8,0.906,3,3,observed,False,comfort_or_speed,True,1.055733,0.0,0.082,False,19.687,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_5,active,28.8,0.906,3,3,observed,False,comfort_or_speed,True,1.055733,0.0,0.082,False,19.687,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_6,safety_only,28.8,12.139,3,3,observed,False,entrant_front,False,0.0,0.0,6.165,False,22.464,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_leader_coast_6,active,28.8,12.139,3,3,observed,False,entrant_front,False,0.0,0.0,6.165,False,22.464,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_leader_coast_7,safety_only,28.8,-1.417,3,3,observed,False,comfort_or_speed,True,1.072667,0.0,-0.388,False,20.851,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_coast_7,active,28.8,-1.417,3,3,observed,False,comfort_or_speed,True,1.072667,0.0,-0.388,False,20.851,0.0,,,False,,,,0,0,False,False,coast
+28.8_leader_accelerate_0,safety_only,28.8,6.558,3,3,observed,True,yield,True,0.265867,0.0,10.61987,True,30.613,0.0,1.8,2.9,True,1.9,8.28988,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_0,active,28.8,6.558,3,3,observed,True,yield,True,0.265867,0.412444,12.35992,True,30.613,-0.41244,1.6,2.7,True,1.7,8.47583,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_1,safety_only,28.8,5.03,3,3,observed,True,yield,True,0.74,0.0,8.90654,True,33.055,0.0,2.7,3.8,True,2.8,8.32261,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_1,active,28.8,5.03,3,3,observed,True,yield,True,0.74,1.09,13.57205,True,33.055,-1.09,1.9,3.0,True,2.0,8.48552,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_2,safety_only,28.8,12.901,3,3,observed,True,yield,True,0.164133,0.0,2.07724,False,20.41,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower;right|TraCI|urgent|blocked by right leader;right|TraCI|urgent|blocked by right leader|blocked by right follower,0,0,False,False,accelerate
+28.8_leader_accelerate_2,active,28.8,12.901,3,3,observed,True,yield,True,0.164133,0.164133,2.07724,False,21.66562,-0.16413,0.0,,False,,,right|TraCI|urgent|blocked by right follower;right|TraCI|urgent|blocked by right leader;right|TraCI|urgent|blocked by right leader|blocked by right follower,0,0,False,False,accelerate
+28.8_leader_accelerate_3,safety_only,28.8,12.886,3,3,observed,True,coast,True,0.0,0.0,1.79061,False,23.046,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+28.8_leader_accelerate_3,active,28.8,12.886,3,3,observed,True,coast,True,0.0,0.0,1.79061,False,23.046,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+28.8_leader_accelerate_4,safety_only,28.8,2.276,3,3,observed,True,yield,True,0.0,0.0,10.72569,True,32.608,0.0,2.2,3.3,True,2.3,8.45249,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_4,active,28.8,2.276,3,3,observed,True,yield,True,0.0,0.012,10.78149,True,32.608,-0.012,2.2,3.3,True,2.3,8.48561,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_5,safety_only,28.8,12.967,3,3,observed,True,coast,True,0.0,0.0,15.89387,True,32.786,-1.64649,0.0,1.1,True,0.1,12.92626,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_5,active,28.8,12.967,3,3,observed,True,coast,True,0.0,0.0,15.89387,True,32.786,-1.64649,0.0,1.1,True,0.1,12.92626,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_leader_accelerate_6,safety_only,28.8,2.958,3,3,observed,False,entrant_front,False,0.0,0.0,3.74749,False,20.732,0.0,1.8,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+28.8_leader_accelerate_6,active,28.8,2.958,3,3,observed,False,entrant_front,False,0.0,0.0,3.74749,False,20.732,0.0,1.8,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+28.8_leader_accelerate_7,safety_only,28.8,5.152,3,3,observed,False,comfort_or_speed,True,1.408533,0.0,6.46213,False,25.662,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_leader_accelerate_7,active,28.8,5.152,3,3,observed,False,comfort_or_speed,True,1.408533,0.0,6.46213,False,25.662,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_leader_brake_0,safety_only,28.8,6.497,3,3,observed,True,yield,True,1.1284,0.0,-10.663,False,22.847,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_0,active,28.8,6.497,3,3,observed,True,yield,True,1.1284,1.494,0.7661,False,22.847,-1.494,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_1,safety_only,28.8,10.331,3,3,observed,False,entrant_front,False,0.0,0.0,12.44132,True,26.017,-1.61124,0.0,2.0,True,1.0,12.322,right|TraCI|urgent;right|TraCI|urgent|blocked by right leader,0,0,True,True,brake
+28.8_leader_brake_1,active,28.8,10.331,3,3,observed,False,entrant_front,False,0.0,0.0,12.44132,True,26.017,-1.61124,0.0,2.0,True,1.0,12.322,right|TraCI|urgent;right|TraCI|urgent|blocked by right leader,0,0,True,True,brake
+28.8_leader_brake_2,safety_only,28.8,8.812,3,3,observed,False,entrant_front,False,0.0,0.0,5.244,False,13.969,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_2,active,28.8,8.812,3,3,observed,False,entrant_front,False,0.0,0.0,5.244,False,13.969,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_3,safety_only,28.8,5.317,3,3,observed,False,comfort_or_speed,True,1.258,0.0,-11.635,False,23.119,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_3,active,28.8,5.317,3,3,observed,False,comfort_or_speed,True,1.258,0.0,-11.635,False,23.119,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_4,safety_only,28.8,2.451,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-15.641,False,28.917,0.0,2.8,3.9,True,2.9,-15.0437,right|TraCI|urgent,0,0,False,False,brake
+28.8_leader_brake_4,active,28.8,2.451,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-15.641,False,28.917,0.0,2.8,3.9,True,2.9,-15.0437,right|TraCI|urgent,0,0,False,False,brake
+28.8_leader_brake_5,safety_only,28.8,9.791,3,3,observed,True,yield,True,0.922267,0.0,-9.117,False,18.061,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_5,active,28.8,9.791,3,3,observed,True,yield,True,0.922267,1.053333,-1.059,False,21.4924,-1.05333,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_6,safety_only,28.8,12.879,3,3,observed,True,yield,True,0.123333,0.0,-3.125,False,30.812,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_leader_brake_6,active,28.8,12.879,3,3,observed,True,yield,True,0.123333,0.123333,-2.1815,False,30.812,-0.12333,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_leader_brake_7,safety_only,28.8,3.867,3,3,observed,True,yield,True,0.980933,0.0,-9.557,False,20.571,0.0,,,False,,,,0,0,False,False,brake
+28.8_leader_brake_7,active,28.8,3.867,3,3,observed,True,yield,True,0.980933,1.455778,1.5797,False,24.30391,-1.45578,,,False,,,,0,0,False,False,brake
+28.8_follower_coast_0,safety_only,28.8,11.416,3,3,observed,True,coast,True,0.0,0.0,13.21734,True,27.97025,-2.64301,0.0,1.1,True,0.1,11.4141,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_0,active,28.8,11.416,3,3,observed,True,coast,True,0.0,0.0,13.21734,True,27.97025,-2.64301,0.0,1.1,True,0.1,11.4141,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_1,safety_only,28.8,9.971,3,3,observed,True,yield,True,0.427333,0.0,4.795,False,23.649,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_follower_coast_1,active,28.8,9.971,3,3,observed,True,yield,True,0.427333,0.427333,8.0641,True,20.57143,-0.42733,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_follower_coast_2,safety_only,28.8,1.028,3,3,observed,True,yield,True,0.133867,0.0,5.504,False,18.44,0.0,,,False,,,,0,0,False,False,coast
+28.8_follower_coast_2,active,28.8,1.028,3,3,observed,True,yield,True,0.133867,0.554667,8.0832,True,15.32345,-0.55467,3.0,4.1,True,3.1,8.3988,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_3,safety_only,28.8,2.691,3,3,observed,True,coast,True,0.0,0.0,8.75123,True,32.805,-0.43722,2.7,3.8,True,2.8,8.3386,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_3,active,28.8,2.691,3,3,observed,True,coast,True,0.0,0.0,8.75123,True,32.805,-0.43722,2.7,3.8,True,2.8,8.3386,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_4,safety_only,28.8,-0.49,3,3,observed,True,yield,True,0.6344,0.0,2.309,False,27.383,0.0,,,False,,,,0,0,False,False,coast
+28.8_follower_coast_4,active,28.8,-0.49,3,3,observed,True,yield,True,0.6344,1.264667,8.1897,True,22.6003,-1.26467,3.0,4.1,True,3.1,8.6624,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_5,safety_only,28.8,4.901,3,3,observed,True,coast,True,0.0,0.0,12.359,True,15.52629,0.0,1.3,2.4,True,1.4,8.3814,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_5,active,28.8,4.901,3,3,observed,True,coast,True,0.0,0.0,12.359,True,15.52629,0.0,1.3,2.4,True,1.4,8.3814,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_6,safety_only,28.8,-1.491,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-5.099,False,19.27349,0.0,,,False,,,,0,0,False,False,coast
+28.8_follower_coast_6,active,28.8,-1.491,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-5.099,False,19.27349,0.0,,,False,,,,0,0,False,False,coast
+28.8_follower_coast_7,safety_only,28.8,6.945,3,3,observed,True,coast,True,0.0,0.0,12.56813,True,25.422,-1.22051,0.6,1.7,True,0.7,8.2358,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_coast_7,active,28.8,6.945,3,3,observed,True,coast,True,0.0,0.0,12.56813,True,25.422,-1.22051,0.6,1.7,True,0.7,8.2358,right|TraCI|urgent,0,0,True,True,coast
+28.8_follower_accelerate_0,safety_only,28.8,4.604,3,3,observed,True,yield,True,0.9568,0.0,7.92067,False,25.486,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_follower_accelerate_0,active,28.8,4.604,3,3,observed,True,yield,True,0.9568,1.384667,14.35937,True,20.08134,-1.38467,2.0,3.1,True,2.1,8.70093,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_1,safety_only,28.8,6.529,3,3,observed,False,receiver_rear,False,0.0,0.0,8.24504,True,12.356,0.0,3.0,4.1,True,3.1,8.53596,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_1,active,28.8,6.529,3,3,observed,False,receiver_rear,False,0.0,0.0,8.24504,True,12.356,0.0,3.0,4.1,True,3.1,8.53596,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_2,safety_only,28.8,1.352,3,3,observed,True,yield,True,0.234667,0.0,8.90514,True,19.343,0.0,2.8,3.9,True,2.9,8.53412,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_2,active,28.8,1.352,3,3,observed,True,yield,True,0.234667,0.662667,11.98654,True,17.28637,-0.66267,2.3,3.4,True,2.4,8.7457,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_3,safety_only,28.8,4.666,3,3,observed,False,receiver_rear,True,1.0568,0.0,7.573,False,15.3586,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_follower_accelerate_3,active,28.8,4.666,3,3,observed,False,receiver_rear,True,1.0568,0.0,7.573,False,15.3586,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_follower_accelerate_4,safety_only,28.8,9.457,3,3,observed,True,coast,True,0.0,0.0,15.70006,True,16.06,-2.21381,0.0,1.7,True,0.7,9.84701,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_follower_accelerate_4,active,28.8,9.457,3,3,observed,True,coast,True,0.0,0.0,15.70006,True,16.06,-2.21381,0.0,1.7,True,0.7,9.84701,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_follower_accelerate_5,safety_only,28.8,8.107,3,3,observed,True,coast,True,0.0,0.0,16.78062,True,20.797,-1.49305,0.0,1.1,True,0.1,8.2827,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_5,active,28.8,8.107,3,3,observed,True,coast,True,0.0,0.0,16.78062,True,20.797,-1.49305,0.0,1.1,True,0.1,8.2827,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_follower_accelerate_6,safety_only,28.8,0.825,3,3,observed,False,receiver_rear,False,0.0,0.0,5.50581,False,15.39878,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_follower_accelerate_6,active,28.8,0.825,3,3,observed,False,receiver_rear,False,0.0,0.0,5.50581,False,15.39878,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_follower_accelerate_7,safety_only,28.8,10.713,3,3,observed,True,yield,True,0.564667,0.0,12.58025,True,31.231,-2.62081,0.0,2.6,True,1.6,9.59406,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_follower_accelerate_7,active,28.8,10.713,3,3,observed,True,yield,True,0.564667,0.564667,15.09302,True,28.99874,-2.34332,0.0,2.2,True,1.2,9.80691,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_follower_brake_0,safety_only,28.8,2.591,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-15.677,False,27.212,0.0,2.8,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_follower_brake_0,active,28.8,2.591,3,3,observed,False,comfort_or_speed,False,0.0,0.0,-15.677,False,27.212,0.0,2.8,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_follower_brake_1,safety_only,28.8,3.683,3,3,observed,True,yield,True,0.7564,0.0,-7.873,False,22.956,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_1,active,28.8,3.683,3,3,observed,True,yield,True,0.7564,1.185333,1.1948,False,17.41658,-1.18533,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_2,safety_only,28.8,-0.671,3,3,observed,False,comfort_or_speed,True,1.023867,0.0,-9.879,False,21.206,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_2,active,28.8,-0.671,3,3,observed,False,comfort_or_speed,True,1.023867,0.0,-9.879,False,21.206,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_3,safety_only,28.8,3.804,3,3,observed,True,yield,True,0.824533,0.0,-8.384,False,15.93835,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_3,active,28.8,3.804,3,3,observed,True,yield,True,0.824533,1.263778,1.2839,False,12.95503,-1.26378,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_4,safety_only,28.8,3.833,3,3,observed,True,coast,True,0.0,0.0,2.093,False,25.093,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_4,active,28.8,3.833,3,3,observed,True,coast,True,0.0,0.0,2.093,False,25.093,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_5,safety_only,28.8,3.126,3,3,observed,False,comfort_or_speed,True,1.484,0.0,-13.33,False,25.686,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_5,active,28.8,3.126,3,3,observed,False,comfort_or_speed,True,1.484,0.0,-13.33,False,25.686,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_6,safety_only,28.8,5.472,3,3,observed,True,coast,True,0.0,0.0,4.528,False,27.973,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_6,active,28.8,5.472,3,3,observed,True,coast,True,0.0,0.0,4.528,False,27.973,0.0,,,False,,,,0,0,False,False,brake
+28.8_follower_brake_7,safety_only,28.8,10.797,3,3,observed,True,yield,True,0.1876,0.0,-3.607,False,24.411,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_follower_brake_7,active,28.8,10.797,3,3,observed,True,yield,True,0.1876,0.1876,-2.17186,False,22.97586,-0.1876,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_both_coast_0,safety_only,28.8,12.232,4,4,observed,False,entrant_front,False,0.0,0.0,6.561,False,22.837,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_both_coast_0,active,28.8,12.232,4,4,observed,False,entrant_front,False,0.0,0.0,6.561,False,22.837,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_both_coast_1,safety_only,28.8,11.483,4,4,observed,True,yield,True,0.734,0.0,2.495,False,18.65,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_both_coast_1,active,28.8,11.483,4,4,observed,True,yield,True,0.734,0.734,8.1101,True,15.339,-0.734,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_both_coast_2,safety_only,28.8,2.39,4,4,observed,True,yield,True,0.0,0.0,7.505,False,23.534,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_2,active,28.8,2.39,4,4,observed,True,yield,True,0.0,0.11,8.0165,True,24.3755,-0.11,3.0,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,coast
+28.8_both_coast_3,safety_only,28.8,2.845,4,4,observed,False,receiver_rear,True,1.147067,0.0,-0.603,False,16.09298,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_3,active,28.8,2.845,4,4,observed,False,receiver_rear,True,1.147067,0.0,-0.603,False,16.09298,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_4,safety_only,28.8,-1.794,4,4,observed,False,comfort_or_speed,False,0.0,0.0,-7.226,False,21.951,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_4,active,28.8,-1.794,4,4,observed,False,comfort_or_speed,False,0.0,0.0,-7.226,False,21.951,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_5,safety_only,28.8,6.492,4,4,observed,True,yield,True,0.0,0.0,7.935,False,23.459,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_5,active,28.8,6.492,4,4,observed,True,yield,True,0.0,0.014444,8.00217,True,23.459,-0.01444,3.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,coast
+28.8_both_coast_6,safety_only,28.8,5.882,4,4,observed,False,comfort_or_speed,True,1.378933,0.0,-2.342,False,29.82,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_6,active,28.8,5.882,4,4,observed,False,comfort_or_speed,True,1.378933,0.0,-2.342,False,29.82,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_7,safety_only,28.8,2.888,4,4,observed,True,yield,True,0.0,0.0,7.382,False,16.70664,0.0,,,False,,,,0,0,False,False,coast
+28.8_both_coast_7,active,28.8,2.888,4,4,observed,True,yield,True,0.0,0.137333,8.0206,True,16.2683,-0.79217,3.0,4.1,True,3.1,8.2116,right|TraCI|urgent,0,0,True,True,coast
+28.8_both_accelerate_0,safety_only,28.8,2.212,4,4,observed,False,comfort_or_speed,True,1.377067,0.0,5.1453,False,19.342,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_0,active,28.8,2.212,4,4,observed,False,comfort_or_speed,True,1.377067,0.0,5.1453,False,19.342,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_1,safety_only,28.8,10.976,4,4,observed,True,coast,True,0.0,0.0,12.45478,True,18.7047,-2.76981,0.0,1.9,True,0.9,10.65697,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_both_accelerate_1,active,28.8,10.976,4,4,observed,True,coast,True,0.0,0.0,12.45478,True,18.7047,-2.76981,0.0,1.9,True,0.9,10.65697,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_both_accelerate_2,safety_only,28.8,11.892,4,4,observed,True,yield,True,0.069867,0.0,-0.49478,False,14.05,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_2,active,28.8,11.892,4,4,observed,True,yield,True,0.069867,0.069867,-0.49478,False,14.05,-0.06987,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_3,safety_only,28.8,2.718,4,4,observed,True,yield,True,0.424267,0.0,8.9356,True,14.06736,0.0,2.8,,False,,,right|TraCI|urgent|blocked by right leader,0,0,False,False,accelerate
+28.8_both_accelerate_3,active,28.8,2.718,4,4,observed,True,yield,True,0.424267,0.823778,11.81739,True,12.80024,-0.82378,2.2,3.3,True,2.3,8.8863,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_both_accelerate_4,safety_only,28.8,7.551,4,4,observed,False,entrant_front,False,0.0,0.0,-3.12326,False,13.526,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_4,active,28.8,7.551,4,4,observed,False,entrant_front,False,0.0,0.0,-3.12326,False,13.526,0.0,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_5,safety_only,28.8,12.701,4,4,observed,True,coast,True,0.0,0.0,13.62142,True,29.325,-2.43541,0.0,1.7,True,0.7,12.20891,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_both_accelerate_5,active,28.8,12.701,4,4,observed,True,coast,True,0.0,0.0,13.62142,True,29.325,-2.43541,0.0,1.7,True,0.7,12.20891,right|TraCI|urgent;right|TraCI|urgent|blocked by right follower,0,0,True,True,accelerate
+28.8_both_accelerate_6,safety_only,28.8,10.015,4,4,observed,True,coast,True,0.0,0.0,12.91518,True,20.8139,-2.37408,0.0,1.1,True,0.1,10.0856,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_both_accelerate_6,active,28.8,10.015,4,4,observed,True,coast,True,0.0,0.0,12.91518,True,20.8139,-2.37408,0.0,1.1,True,0.1,10.0856,right|TraCI|urgent,0,0,True,True,accelerate
+28.8_both_accelerate_7,safety_only,28.8,6.865,4,4,observed,False,entrant_front,False,0.0,0.0,-3.80047,False,15.71478,-0.07389,,,False,,,,0,0,False,False,accelerate
+28.8_both_accelerate_7,active,28.8,6.865,4,4,observed,False,entrant_front,False,0.0,0.0,-3.80047,False,15.71478,-0.07389,,,False,,,,0,0,False,False,accelerate
+28.8_both_brake_0,safety_only,28.8,-0.085,4,4,observed,False,comfort_or_speed,True,1.073733,0.0,-10.253,False,17.7,0.0,,,False,,,,0,0,False,False,brake
+28.8_both_brake_0,active,28.8,-0.085,4,4,observed,False,comfort_or_speed,True,1.073733,0.0,-10.253,False,17.7,0.0,,,False,,,,0,0,False,False,brake
+28.8_both_brake_1,safety_only,28.8,7.795,4,4,observed,True,coast,True,0.0,0.0,0.835,False,21.104,0.0,0.3,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_both_brake_1,active,28.8,7.795,4,4,observed,True,coast,True,0.0,0.0,0.835,False,21.104,0.0,0.3,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_both_brake_2,safety_only,28.8,-0.792,4,4,observed,False,comfort_or_speed,True,1.409067,0.0,-12.768,False,25.592,0.0,3.0,4.1,True,3.1,-13.2124,right|TraCI|urgent,0,0,False,False,brake
+28.8_both_brake_2,active,28.8,-0.792,4,4,observed,False,comfort_or_speed,True,1.409067,0.0,-12.768,False,25.592,0.0,3.0,4.1,True,3.1,-13.2124,right|TraCI|urgent,0,0,False,False,brake
+28.8_both_brake_3,safety_only,28.8,5.022,4,4,observed,False,entrant_front,False,0.0,0.0,0.942,False,13.676,0.0,,,False,,,,0,0,False,False,brake
+28.8_both_brake_3,active,28.8,5.022,4,4,observed,False,entrant_front,False,0.0,0.0,0.942,False,13.676,0.0,,,False,,,,0,0,False,False,brake
+28.8_both_brake_4,safety_only,28.8,4.911,4,4,observed,False,entrant_front,False,0.0,0.0,4.43801,False,13.55501,-2.54824,,,False,,,,0,0,False,False,brake
+28.8_both_brake_4,active,28.8,4.911,4,4,observed,False,entrant_front,False,0.0,0.0,4.43801,False,13.55501,-2.54824,,,False,,,,0,0,False,False,brake
+28.8_both_brake_5,safety_only,28.8,2.913,4,4,observed,False,receiver_rear,True,0.955067,0.0,-9.06136,False,13.026,-0.18352,,,False,,,,0,0,False,False,brake
+28.8_both_brake_5,active,28.8,2.913,4,4,observed,False,receiver_rear,True,0.955067,0.0,-9.06136,False,13.026,-0.18352,,,False,,,,0,0,False,False,brake
+28.8_both_brake_6,safety_only,28.8,1.427,4,4,observed,True,yield,True,0.500933,0.0,-5.957,False,17.997,0.0,,,False,,,,0,0,False,False,brake
+28.8_both_brake_6,active,28.8,1.427,4,4,observed,True,yield,True,0.500933,0.991333,1.6267,False,17.997,-0.99133,,,False,,,,0,0,False,False,brake
+28.8_both_brake_7,safety_only,28.8,12.927,4,4,observed,True,yield,True,0.667333,0.0,-7.205,False,24.045,0.0,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake
+28.8_both_brake_7,active,28.8,12.927,4,4,observed,True,yield,True,0.667333,0.667333,-2.0999,False,20.19081,-0.66733,0.0,,False,,,right|TraCI|urgent|blocked by right follower,0,0,False,False,brake

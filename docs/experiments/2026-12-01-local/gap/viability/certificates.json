@@ -1,0 +1,2229 @@
+{
+  "original/grid_v8_d0/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d0/0.5": {
+    "step": "1/2",
+    "proof_gap": "29/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/grid_v8_d2/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "8/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d2/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2/3",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d5/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d5/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d7/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "8/11",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d7/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "10/13",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "4",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d10/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "2",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v8_d10/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "16/15",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "4",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d0/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d0/0.5": {
+    "step": "1/2",
+    "proof_gap": "29/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/grid_v18_d2/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "8/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d2/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2/3",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d5/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d5/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d7/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "8/11",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d7/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "10/13",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "4",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d10/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "2",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v18_d10/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "16/15",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "4",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d0/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d0/0.5": {
+    "step": "1/2",
+    "proof_gap": "29/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/grid_v28.8_d2/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "8/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d2/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2/3",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d5/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d5/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d7/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "8/11",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d7/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "10/13",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "4",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d10/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "2",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/grid_v28.8_d10/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "16/15",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "4",
+    "constraint": "entrant_rear"
+  },
+  "original/speed_floor/0.0": {
+    "step": "1/2",
+    "proof_gap": "1/2",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/speed_floor/0.5": {
+    "step": "1/2",
+    "proof_gap": "2",
+    "weights": [
+      [
+        45,
+        "entrant_rear",
+        "1"
+      ]
+    ]
+  },
+  "original/too_far_even_early_brake/0.0": {
+    "step": "1/2",
+    "proof_gap": "41/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/too_far_even_early_brake/0.5": {
+    "step": "1/2",
+    "proof_gap": "77/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/ahead_faster/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/ahead_faster/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "18/11",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/ahead_slower/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "6/5",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/ahead_slower/0.5": {
+    "step": "1/2",
+    "proof_gap": "21/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/same_lane_front_free/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/same_lane_front_free/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "4/5",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/entire_slot_short_slow/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/entire_slot_short_slow/0.5": {
+    "step": "1/2",
+    "proof_gap": "6",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "original/entire_slot_short_mid/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/entire_slot_short_mid/0.5": {
+    "step": "1/2",
+    "proof_gap": "6",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "original/same_lane_front_tight/0.0": {
+    "step": "1/2",
+    "proof_gap": "4",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "original/same_lane_front_tight/0.5": {
+    "step": "1/2",
+    "proof_gap": "12",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "original/same_lane_rear_free/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/same_lane_rear_free/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "4/5",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/same_lane_rear_tight/0.0": {
+    "step": "1/2",
+    "proof_gap": "1/6",
+    "weights": [
+      [
+        14,
+        "absolute_distance_cap",
+        "1/18"
+      ],
+      [
+        19,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        22,
+        "monotone_speed_loss",
+        "1/36"
+      ],
+      [
+        25,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        28,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/12"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "1/6"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "original/same_lane_rear_tight/0.5": {
+    "step": "1/2",
+    "proof_gap": "15/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/unseen_entrant_brake/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/unseen_entrant_brake/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/unseen_entrant_accel/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/unseen_entrant_accel/0.5": {
+    "step": "1/2",
+    "proof_gap": "29/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "original/entry_native_headway/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "original/entry_native_headway/0.5": {
+    "step": "1/2",
+    "proof_gap": "13/2",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "grid/v8_x-0.435_bNone/0.0": {
+    "step": "1/4",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "348/175",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x-0.435_bNone/0.5": {
+    "step": "1/2",
+    "proof_gap": "899/800",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x-0.435_b-11/0.0": {
+    "step": "1/2",
+    "proof_gap": "587/400",
+    "weights": [
+      [
+        46,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        47,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x-0.435_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "2187/400",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x-0.435_b-15/0.0": {
+    "step": "1/2",
+    "proof_gap": "337/900",
+    "weights": [
+      [
+        26,
+        "absolute_distance_cap",
+        "1/9"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "2/9"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "grid/v8_x-0.435_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "1387/400",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x0_bNone/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x0_bNone/0.5": {
+    "step": "1/2",
+    "proof_gap": "29/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x0_b-11/0.0": {
+    "step": "1/2",
+    "proof_gap": "5/4",
+    "weights": [
+      [
+        46,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        47,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x0_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "21/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x0_b-15/0.0": {
+    "step": "1/2",
+    "proof_gap": "5/18",
+    "weights": [
+      [
+        26,
+        "absolute_distance_cap",
+        "1/9"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "2/9"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "grid/v8_x0_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "13/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x3_bNone/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x3_bNone/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "4/5",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x3_b-11/0.0": {
+    "step": "1/2",
+    "proof_gap": "1/6",
+    "weights": [
+      [
+        14,
+        "absolute_distance_cap",
+        "1/18"
+      ],
+      [
+        19,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        22,
+        "monotone_speed_loss",
+        "1/36"
+      ],
+      [
+        25,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        28,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/12"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "1/6"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "grid/v8_x3_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "15/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x3_b-15/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x3_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "7/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x5_bNone/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x5_bNone/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x5_b-11/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x5_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "11/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v8_x5_b-15/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v8_x5_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "3/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x-0.435_bNone/0.0": {
+    "step": "1/4",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "348/175",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x-0.435_bNone/0.5": {
+    "step": "1/2",
+    "proof_gap": "899/800",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x-0.435_b-11/0.0": {
+    "step": "1/2",
+    "proof_gap": "587/400",
+    "weights": [
+      [
+        46,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        47,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x-0.435_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "2187/400",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x-0.435_b-15/0.0": {
+    "step": "1/2",
+    "proof_gap": "337/900",
+    "weights": [
+      [
+        26,
+        "absolute_distance_cap",
+        "1/9"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "2/9"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "grid/v18_x-0.435_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "1387/400",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x0_bNone/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x0_bNone/0.5": {
+    "step": "1/2",
+    "proof_gap": "29/32",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x0_b-11/0.0": {
+    "step": "1/2",
+    "proof_gap": "5/4",
+    "weights": [
+      [
+        46,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        47,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x0_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "21/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x0_b-15/0.0": {
+    "step": "1/2",
+    "proof_gap": "5/18",
+    "weights": [
+      [
+        26,
+        "absolute_distance_cap",
+        "1/9"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/9"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "2/9"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "grid/v18_x0_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "13/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x3_bNone/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x3_bNone/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2",
+      "4/5",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x3_b-11/0.0": {
+    "step": "1/2",
+    "proof_gap": "1/6",
+    "weights": [
+      [
+        14,
+        "absolute_distance_cap",
+        "1/18"
+      ],
+      [
+        19,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        22,
+        "monotone_speed_loss",
+        "1/36"
+      ],
+      [
+        25,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        28,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/12"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "1/6"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "grid/v18_x3_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "15/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x3_b-15/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x3_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "7/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x5_bNone/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x5_bNone/0.5": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2",
+      "2/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x5_b-11/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x5_b-11/0.5": {
+    "step": "1/2",
+    "proof_gap": "11/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "grid/v18_x5_b-15/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "2/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "grid/v18_x5_b-15/0.5": {
+    "step": "1/2",
+    "proof_gap": "3/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "edge/just_outside_absolute_cap/0.0": {
+    "step": "1/2",
+    "proof_gap": "1/800",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "edge/just_outside_absolute_cap/0.5": {
+    "step": "1/2",
+    "proof_gap": "901/800",
+    "weights": [
+      [
+        32,
+        "absolute_distance_cap",
+        "1/2"
+      ],
+      [
+        33,
+        "entrant_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "edge/blocked_by_rear/0.0": {
+    "step": "1/2",
+    "proof_gap": "12/53",
+    "weights": [
+      [
+        20,
+        "absolute_distance_cap",
+        "4/53"
+      ],
+      [
+        25,
+        "upper_integral",
+        "4/53"
+      ],
+      [
+        28,
+        "monotone_speed_loss",
+        "2/53"
+      ],
+      [
+        31,
+        "upper_integral",
+        "4/53"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "4/53"
+      ],
+      [
+        37,
+        "upper_integral",
+        "4/53"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "10/53"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "3/53"
+      ],
+      [
+        43,
+        "lower_integral",
+        "6/53"
+      ],
+      [
+        50,
+        "lower_integral",
+        "6/53"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "6/53"
+      ]
+    ]
+  },
+  "edge/blocked_by_rear/0.5": {
+    "step": "1/2",
+    "proof_gap": "15/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "edge/closing_front/0.0": {
+    "step": "1/2",
+    "proof_gap": "2",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "edge/closing_front/0.5": {
+    "step": "1/2",
+    "proof_gap": "10",
+    "weights": [
+      [
+        57,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "edge/approaching_follower/0.0": {
+    "step": "1/2",
+    "proof_gap": "1/18",
+    "weights": [
+      [
+        14,
+        "absolute_distance_cap",
+        "1/18"
+      ],
+      [
+        19,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        22,
+        "monotone_speed_loss",
+        "1/36"
+      ],
+      [
+        25,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        28,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        31,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        34,
+        "monotone_speed_loss",
+        "1/12"
+      ],
+      [
+        37,
+        "upper_integral",
+        "1/18"
+      ],
+      [
+        39,
+        "entrant_rear",
+        "1/6"
+      ],
+      [
+        41,
+        "monotone_speed_loss",
+        "1/18"
+      ],
+      [
+        43,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        50,
+        "lower_integral",
+        "1/9"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/9"
+      ]
+    ]
+  },
+  "edge/approaching_follower/0.5": {
+    "step": "1/2",
+    "proof_gap": "13/4",
+    "weights": [
+      [
+        53,
+        "entrant_rear",
+        "1/2"
+      ],
+      [
+        54,
+        "receiver_rear",
+        "1/2"
+      ]
+    ]
+  },
+  "edge/front_and_rear/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "2",
+      "10/9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "0",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "edge/front_and_rear/0.5": {
+    "step": "1/2",
+    "proof_gap": "4",
+    "weights": [
+      [
+        65,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  },
+  "edge/natural_opening/0.0": {
+    "step": "1/2",
+    "brakes": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "min_margin": "1",
+    "at": "3",
+    "constraint": "entrant_rear"
+  },
+  "edge/natural_opening/0.5": {
+    "step": "1/2",
+    "proof_gap": "3",
+    "weights": [
+      [
+        65,
+        "entrant_front",
+        "1"
+      ]
+    ]
+  }
+}

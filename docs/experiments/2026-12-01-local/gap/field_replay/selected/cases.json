@@ -1,0 +1,284 @@
+[
+  {
+    "case": "960-0-pair",
+    "window": 960,
+    "band": 0,
+    "geometry": "pair",
+    "pool": 1376,
+    "t": 1118848209700,
+    "ids": {
+      "receiver": 647,
+      "entrant": 678
+    },
+    "sampling_hash": "000946f390fe81b37cf4736908ed1b6c101d6b626497a375fa8b0bb5278d2337",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "960-0-front",
+    "window": 960,
+    "band": 0,
+    "geometry": "front",
+    "pool": 1318,
+    "t": 1118848029700,
+    "ids": {
+      "receiver": 291,
+      "entrant": 295,
+      "leader": 289
+    },
+    "sampling_hash": "0017a9093124f3c8865f3d789b915ccb97c7d4b03526186d4cc308726f53b192",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "960-0-rear",
+    "window": 960,
+    "band": 0,
+    "geometry": "rear",
+    "pool": 1292,
+    "t": 1118848079700,
+    "ids": {
+      "receiver": 373,
+      "entrant": 365,
+      "follower": 364
+    },
+    "sampling_hash": "00072b9fe58842ee3cfa9862299d774389cb005809c53f7c248d73182ecad0ca",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "960-1-pair",
+    "window": 960,
+    "band": 1,
+    "geometry": "pair",
+    "pool": 1345,
+    "t": 1118847959700,
+    "ids": {
+      "receiver": 199,
+      "entrant": 196
+    },
+    "sampling_hash": "00420e0110595d7138f693acebae8ff7819ebeeb35271d7141c47880ded91c6f",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "960-1-front",
+    "window": 960,
+    "band": 1,
+    "geometry": "front",
+    "pool": 1279,
+    "t": 1118848029700,
+    "ids": {
+      "receiver": 301,
+      "entrant": 305,
+      "leader": 294
+    },
+    "sampling_hash": "0065ea0dc6d2d56b220fb14c1da285eb458590759852379821da23ac93915dca",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "960-1-rear",
+    "window": 960,
+    "band": 1,
+    "geometry": "rear",
+    "pool": 1284,
+    "t": 1118848089700,
+    "ids": {
+      "receiver": 456,
+      "entrant": 451,
+      "follower": 457
+    },
+    "sampling_hash": "002edda3dce1c25f88cd758b6d25819961a967809cdfdc48ad6abbe41f658c51",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "960-2-pair",
+    "window": 960,
+    "band": 2,
+    "geometry": "pair",
+    "pool": 1819,
+    "t": 1118848079700,
+    "ids": {
+      "receiver": 390,
+      "entrant": 403
+    },
+    "sampling_hash": "0016e904d7bedd5424ed5444c7d96b8165f620e8238de20aa60f5763ab32a20c",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "960-2-front",
+    "window": 960,
+    "band": 2,
+    "geometry": "front",
+    "pool": 1733,
+    "t": 1118848139700,
+    "ids": {
+      "receiver": 540,
+      "entrant": 539,
+      "leader": 530
+    },
+    "sampling_hash": "0004aac8df50d173d0d71e15d2de164bc21c82ff6b00e8671484157123c3a6f3",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "960-2-rear",
+    "window": 960,
+    "band": 2,
+    "geometry": "rear",
+    "pool": 1728,
+    "t": 1118848129700,
+    "ids": {
+      "receiver": 601,
+      "entrant": 578,
+      "follower": 610
+    },
+    "sampling_hash": "001fc126a0a17d4d42e280e689ad2ff4278188f91607ac44e259655d922caa9b",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "1860-0-pair",
+    "window": 1860,
+    "band": 0,
+    "geometry": "pair",
+    "pool": 1441,
+    "t": 1118849009700,
+    "ids": {
+      "receiver": 386,
+      "entrant": 381
+    },
+    "sampling_hash": "0016fb08d14d947942e187c518042f6beb7bdac3090a1fee6ca813a9d411028f",
+    "status": "missing",
+    "flags": "source_lane_changed"
+  },
+  {
+    "case": "1860-0-front",
+    "window": 1860,
+    "band": 0,
+    "geometry": "front",
+    "pool": 1355,
+    "t": 1118849099700,
+    "ids": {
+      "receiver": 591,
+      "entrant": 605,
+      "leader": 588
+    },
+    "sampling_hash": "004402ae2183f344df46695dfdbe6b1df15b49bac47356b35a74daa7a66bcd35",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "1860-0-rear",
+    "window": 1860,
+    "band": 0,
+    "geometry": "rear",
+    "pool": 1344,
+    "t": 1118848929700,
+    "ids": {
+      "receiver": 164,
+      "entrant": 200,
+      "follower": 170
+    },
+    "sampling_hash": "00005e8133ff54d9b78e6a60eda5eb55bead7b6de69fd18c83a103408996ad4f",
+    "status": "missing",
+    "flags": ""
+  },
+  {
+    "case": "1860-1-pair",
+    "window": 1860,
+    "band": 1,
+    "geometry": "pair",
+    "pool": 1453,
+    "t": 1118848909700,
+    "ids": {
+      "receiver": 314,
+      "entrant": 328
+    },
+    "sampling_hash": "0040eac46518546501750d9e9bf70ee1de4830b608c93ce3ae63371f18ad36dd",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "1860-1-front",
+    "window": 1860,
+    "band": 1,
+    "geometry": "front",
+    "pool": 1376,
+    "t": 1118848869700,
+    "ids": {
+      "receiver": 206,
+      "entrant": 196,
+      "leader": 198
+    },
+    "sampling_hash": "003460afd4a0b0ae3862952b86e5b639650bca275606976bbc3d550c57be3073",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "1860-1-rear",
+    "window": 1860,
+    "band": 1,
+    "geometry": "rear",
+    "pool": 1366,
+    "t": 1118849049700,
+    "ids": {
+      "receiver": 560,
+      "entrant": 567,
+      "follower": 572
+    },
+    "sampling_hash": "004b92bcfc51b241fae65a01110b3f659167e1f7f6bb79e62ee1eeca400e94f4",
+    "status": "ready",
+    "flags": "accel_above_4.5"
+  },
+  {
+    "case": "1860-2-pair",
+    "window": 1860,
+    "band": 2,
+    "geometry": "pair",
+    "pool": 1807,
+    "t": 1118849049700,
+    "ids": {
+      "receiver": 574,
+      "entrant": 578
+    },
+    "sampling_hash": "0004b842f2344cd3fe5b9bdcffe19e6d2d02ea76e6e77f91e5a6807773570c55",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "1860-2-front",
+    "window": 1860,
+    "band": 2,
+    "geometry": "front",
+    "pool": 1702,
+    "t": 1118848889700,
+    "ids": {
+      "receiver": 220,
+      "entrant": 217,
+      "leader": 213
+    },
+    "sampling_hash": "003008140a673ff1f6b0e373dad3d19c9e01859911d605afc6b887bd4c2f1ac6",
+    "status": "ready",
+    "flags": ""
+  },
+  {
+    "case": "1860-2-rear",
+    "window": 1860,
+    "band": 2,
+    "geometry": "rear",
+    "pool": 1676,
+    "t": 1118848909700,
+    "ids": {
+      "receiver": 335,
+      "entrant": 323,
+      "follower": 339
+    },
+    "sampling_hash": "00021d0a8b94c920e16cbcb3da10b734dde7fec98cd7e5c82d66c97fb7e7c769",
+    "status": "ready",
+    "flags": "accel_above_4.5|source_lane_changed"
+  }
+]

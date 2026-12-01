@@ -1,0 +1,22 @@
+{
+  "command": [
+    "D:\\yanjiu1\\SUMO\\sumo-1.27.1\\bin\\netconvert.exe",
+    "--node-files",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\road\\native.nod.xml",
+    "--edge-files",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\road\\native.edg.xml",
+    "--connection-files",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\road\\native.con.xml",
+    "--output-file",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\road\\native.net.xml",
+    "--no-internal-links",
+    "true",
+    "--offset.disable-normalization",
+    "true",
+    "--junctions.corner-detail",
+    "0"
+  ],
+  "returncode": 0,
+  "stdout": "Success.\n",
+  "stderr": ""
+}

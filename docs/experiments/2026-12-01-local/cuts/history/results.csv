@@ -1,0 +1,46 @@
+split,case,seed,mode,input_sha256,stable,all_stable,end_counts,end_error_m,end_c,end_b,end_r,end_loads,exit_c,exit_b,exit_r,exit_loads,stop_s,expansion_first_good,arrived,collisions,teleports,after_end,after_first_exit,ambiguous,lost
+dev,222,6,geometry,ef02795e9620b0cd4c8ba4b5ed4f524e0eb523c728fc43de73f0c65c1d4123ff,form / contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,108.7,78.1,6,0,0,0,0,0,0
+dev,222,20,geometry,1d4d145ad8c9f4cabee7b3d9cb3995db47573c55a5e6f16ba586a67bb6db8189,form / contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,108.7,78.1,6,0,0,0,0,0,0
+dev,222,41,geometry,c5d0583dc64800c2465397e1809680b1adced23fb52433e95d6c950a19f2b87c,form / contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,108.8,78.1,6,0,0,0,0,0,0
+dev,late222,6,geometry,a2a68485071a31012f19f4a1cb4cd02eb34890dbf25a306df0d2820638d83128,contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,68.4,37.8,6,0,0,0,0,0,0
+dev,late222,20,geometry,8b368edff09d19088824479514acb5baf7ded6ac3542945f06d07ea5096f4b38,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.6,41.2,6,0,0,0,0,0,0
+dev,late222,41,geometry,5de8b9fa7dd5a19afdbb23e9e6b0410fb0bbfab14014e0e4cb1d334899236e5a,contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,68.3,37.7,6,0,0,0,0,0,0
+dev,late006,6,geometry,80291d46a185d136e8be84684697e8bd305e30fc712805f2fe83dfcd3f7c857b,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,12,3,5,2/2/3/2/2/1,69.0,38.3,6,0,0,0,0,0,0
+dev,late006,20,geometry,953d4562ace7b8ffdb6ff1945f07628a0efbcf9d11001435d6b0355459534e6c,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,12,3,5,2/2/3/2/2/1,68.9,38.3,6,0,0,0,0,0,0
+dev,late006,41,geometry,9330e50623661954bf709c0b5f611aedaa0e72fc90e691461d3ed3f138ee59ae,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,12,3,5,2/2/3/2/2/1,68.9,38.3,6,0,0,0,0,0,0
+dev,222,20,geometry_private_history,1d4d145ad8c9f4cabee7b3d9cb3995db47573c55a5e6f16ba586a67bb6db8189,form / contract,0,2/3/1,12.3043,5,2,1,0/1/1/0/2/1,6,2,1,0/1/1/1/2/1,114.5,,6,0,0,1,1,0,14
+dev,222,41,geometry_private_history,c5d0583dc64800c2465397e1809680b1adced23fb52433e95d6c950a19f2b87c,form / contract,0,2/3/1,12.3043,5,2,1,0/1/1/0/2/1,6,2,1,0/1/1/1/2/1,114.5,,6,0,0,1,1,0,14
+dev,222,6,geometry_private_history,ef02795e9620b0cd4c8ba4b5ed4f524e0eb523c728fc43de73f0c65c1d4123ff,form / contract,0,2/3/1,12.3043,5,2,1,0/1/1/0/2/1,6,2,1,0/1/1/1/2/1,114.4,,6,0,0,1,1,0,14
+dev,late006,20,geometry_private_history,953d4562ace7b8ffdb6ff1945f07628a0efbcf9d11001435d6b0355459534e6c,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+dev,late006,41,geometry_private_history,9330e50623661954bf709c0b5f611aedaa0e72fc90e691461d3ed3f138ee59ae,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+dev,late006,6,geometry_private_history,80291d46a185d136e8be84684697e8bd305e30fc712805f2fe83dfcd3f7c857b,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+dev,late222,20,geometry_private_history,8b368edff09d19088824479514acb5baf7ded6ac3542945f06d07ea5096f4b38,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.6,41.2,6,0,0,0,0,0,14
+dev,late222,41,geometry_private_history,5de8b9fa7dd5a19afdbb23e9e6b0410fb0bbfab14014e0e4cb1d334899236e5a,contract,0,2/3/1,12.3043,5,2,1,0/1/1/0/2/1,6,2,1,0/1/1/1/2/1,74.1,,6,0,0,1,1,0,14
+dev,late222,6,geometry_private_history,a2a68485071a31012f19f4a1cb4cd02eb34890dbf25a306df0d2820638d83128,contract,0,2/3/1,12.3043,5,2,1,0/1/1/0/2/1,6,2,1,0/1/1/1/2/1,74.1,,6,0,0,1,1,0,14
+dev,222,20,geometry_history_preview,1d4d145ad8c9f4cabee7b3d9cb3995db47573c55a5e6f16ba586a67bb6db8189,form / contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,109.1,82.1,6,0,0,0,0,0,14
+dev,222,41,geometry_history_preview,c5d0583dc64800c2465397e1809680b1adced23fb52433e95d6c950a19f2b87c,form / contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,7,2,2,0/2/1/1/2/1,109.2,82.1,6,0,0,1,1,0,13
+dev,222,6,geometry_history_preview,ef02795e9620b0cd4c8ba4b5ed4f524e0eb523c728fc43de73f0c65c1d4123ff,form / contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,109.1,82.2,6,0,0,0,0,0,14
+dev,late006,20,geometry_history_preview,953d4562ace7b8ffdb6ff1945f07628a0efbcf9d11001435d6b0355459534e6c,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+dev,late006,41,geometry_history_preview,9330e50623661954bf709c0b5f611aedaa0e72fc90e691461d3ed3f138ee59ae,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+dev,late006,6,geometry_history_preview,80291d46a185d136e8be84684697e8bd305e30fc712805f2fe83dfcd3f7c857b,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+dev,late222,20,geometry_history_preview,8b368edff09d19088824479514acb5baf7ded6ac3542945f06d07ea5096f4b38,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.6,41.2,6,0,0,0,0,0,14
+dev,late222,41,geometry_history_preview,5de8b9fa7dd5a19afdbb23e9e6b0410fb0bbfab14014e0e4cb1d334899236e5a,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.7,41.7,6,0,0,0,0,0,13
+dev,late222,6,geometry_history_preview,a2a68485071a31012f19f4a1cb4cd02eb34890dbf25a306df0d2820638d83128,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.7,41.7,6,0,0,0,0,0,14
+holdout,222,109,geometry_history_preview,0b178751255f60dae6611e8e9b950b45da5158bfdd465ae111ec1b608bf39c5a,form / contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,7,2,2,0/2/1/1/2/1,109.1,82.1,6,0,0,1,1,0,13
+holdout,222,109,geometry,0b178751255f60dae6611e8e9b950b45da5158bfdd465ae111ec1b608bf39c5a,form / contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,108.7,78.1,6,0,0,0,0,0,0
+holdout,222,151,geometry_history_preview,1b0474225551f6b568985450f818c117200bfc7918fa9904ae624b318993441c,form / contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,109.0,82.0,6,0,0,0,0,0,14
+holdout,222,151,geometry,1b0474225551f6b568985450f818c117200bfc7918fa9904ae624b318993441c,form / contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,108.7,78.0,6,0,0,0,0,0,0
+holdout,222,73,geometry_history_preview,d343a07cb98decfe208407e54f77f326a88cd99c49950c3f045f8f06c367b74f,form / contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,7,2,2,0/2/1/1/2/1,109.1,82.1,6,0,0,1,1,0,14
+holdout,222,73,geometry,d343a07cb98decfe208407e54f77f326a88cd99c49950c3f045f8f06c367b74f,form / contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,108.7,78.1,6,0,0,0,0,0,0
+holdout,late006,109,geometry_history_preview,f77b3dced9f38a37325f18d6bf4ec67beb9f74a4d6dac4249966dba672cab5eb,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+holdout,late006,109,geometry,f77b3dced9f38a37325f18d6bf4ec67beb9f74a4d6dac4249966dba672cab5eb,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,12,3,5,2/2/3/2/2/1,68.9,38.3,6,0,0,0,0,0,0
+holdout,late006,151,geometry_history_preview,5a2f40242d5b7dab8249ad471798f5ff3a428c0bd52fb699cb00abfe236cf1eb,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+holdout,late006,151,geometry,5a2f40242d5b7dab8249ad471798f5ff3a428c0bd52fb699cb00abfe236cf1eb,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,12,3,5,2/2/3/2/2/1,68.9,38.3,6,0,0,0,0,0,0
+holdout,late006,73,geometry_history_preview,575c6e1a573027759fa277925487085e9c8d3e8d17098f6cb0e0591344ac6e0e,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,13,3,6,2/2/3/2/2/2,69.0,38.3,6,0,0,1,1,0,13
+holdout,late006,73,geometry,575c6e1a573027759fa277925487085e9c8d3e8d17098f6cb0e0591344ac6e0e,contract / expand,1,2/2/2,0.0,12,3,5,2/2/3/2/2/1,12,3,5,2/2/3/2/2/1,69.0,38.3,6,0,0,0,0,0,0
+holdout,late222,109,geometry_history_preview,c2af047abc275cb86b2cc961b76e38f56c1d4bc7352fb584975d38d5967567ed,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.7,41.3,6,0,0,0,0,0,14
+holdout,late222,109,geometry,c2af047abc275cb86b2cc961b76e38f56c1d4bc7352fb584975d38d5967567ed,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.7,41.3,6,0,0,0,0,0,0
+holdout,late222,151,geometry_history_preview,b5129c98fd6a4340c9ed9faf9d46631a2c87284f1c942c3ce4d3784c2f81eb2d,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.6,41.2,6,0,0,0,0,0,14
+holdout,late222,151,geometry,b5129c98fd6a4340c9ed9faf9d46631a2c87284f1c942c3ce4d3784c2f81eb2d,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,6,2,1,0/1/1/1/2/1,68.6,41.2,6,0,0,0,0,0,0
+holdout,late222,73,geometry_history_preview,a3eff6ede7d40693bf657b91d994bf61b2b7ea10597162efe26ee7ff2686c5c7,contract / expand,1,2/2/2,0.0,6,2,1,0/1/1/1/2/1,7,2,2,0/2/1/1/2/1,68.7,41.7,6,0,0,1,1,0,14
+holdout,late222,73,geometry,a3eff6ede7d40693bf657b91d994bf61b2b7ea10597162efe26ee7ff2686c5c7,contract / expand,1,2/2/2,0.0,6,2,3,0/0/2/0/2/2,6,2,3,0/0/2/0/2/2,68.2,37.6,6,0,0,0,0,0,0

@@ -1,0 +1,729 @@
+{
+  "overlap": [
+    {
+      "observer_x": -160,
+      "view": [
+        [
+          -160,
+          0
+        ],
+        [
+          -80,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "optimum": [
+        2,
+        1,
+        0
+      ],
+      "shared_car_destinations": [
+        2
+      ]
+    },
+    {
+      "observer_x": 80,
+      "view": [
+        [
+          0,
+          1
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          100,
+          2
+        ]
+      ],
+      "optimum": [
+        0,
+        0,
+        0
+      ],
+      "shared_car_destinations": [
+        1
+      ]
+    }
+  ],
+  "overlap_grid": {
+    "lane_configurations": 243,
+    "disjoint_shared_target_sets": 18
+  },
+  "indistinguishable_worlds": [
+    {
+      "observed": [
+        [
+          -30,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          20,
+          2
+        ]
+      ],
+      "full_lanes": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "global_optimum": [
+        3,
+        1,
+        0
+      ],
+      "ego_destinations": [
+        2
+      ]
+    },
+    {
+      "observed": [
+        [
+          -30,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          20,
+          2
+        ]
+      ],
+      "full_lanes": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "global_optimum": [
+        0,
+        0,
+        0
+      ],
+      "ego_destinations": [
+        1
+      ]
+    }
+  ],
+  "chain_formed": {
+    "initial": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "profiles": [
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "endpoint_relaxation": [
+      0,
+      0,
+      0
+    ],
+    "trips_scored": 1800,
+    "trip_optimum": [
+      6,
+      2,
+      1
+    ],
+    "trip_witness": {
+      "rows_by_stage": [
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          1,
+          2
+        ]
+      ],
+      "loads": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "all_stage_optimal_trip_scores": [
+      [
+        6,
+        2,
+        1
+      ],
+      [
+        6,
+        2,
+        2
+      ],
+      [
+        6,
+        2,
+        3
+      ]
+    ],
+    "stage_optimal_best": [
+      6,
+      2,
+      1
+    ],
+    "stage_optimal_worst": [
+      6,
+      2,
+      3
+    ]
+  },
+  "chain_column": {
+    "initial": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "profiles": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "endpoint_relaxation": [
+      6,
+      2,
+      2
+    ],
+    "trips_scored": 162000,
+    "trip_optimum": [
+      12,
+      3,
+      5
+    ],
+    "trip_witness": {
+      "rows_by_stage": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "loads": [
+        2,
+        2,
+        3,
+        1,
+        2,
+        2
+      ]
+    },
+    "all_stage_optimal_trip_scores": [
+      [
+        12,
+        3,
+        5
+      ]
+    ],
+    "stage_optimal_best": [
+      12,
+      3,
+      5
+    ],
+    "stage_optimal_worst": [
+      12,
+      3,
+      5
+    ]
+  },
+  "free_midpoint_formed": [
+    {
+      "profile": [
+        0,
+        6,
+        0
+      ],
+      "trip_optimum": [
+        8,
+        2,
+        2
+      ],
+      "trips_scored": 90
+    },
+    {
+      "profile": [
+        1,
+        5,
+        0
+      ],
+      "trip_optimum": [
+        6,
+        2,
+        1
+      ],
+      "trips_scored": 540
+    },
+    {
+      "profile": [
+        2,
+        4,
+        0
+      ],
+      "trip_optimum": [
+        4,
+        1,
+        0
+      ],
+      "trips_scored": 1350
+    },
+    {
+      "profile": [
+        3,
+        3,
+        0
+      ],
+      "trip_optimum": [
+        6,
+        2,
+        1
+      ],
+      "trips_scored": 1800
+    },
+    {
+      "profile": [
+        4,
+        2,
+        0
+      ],
+      "trip_optimum": [
+        8,
+        2,
+        2
+      ],
+      "trips_scored": 1350
+    },
+    {
+      "profile": [
+        5,
+        1,
+        0
+      ],
+      "trip_optimum": [
+        10,
+        2,
+        4
+      ],
+      "trips_scored": 540
+    },
+    {
+      "profile": [
+        6,
+        0,
+        0
+      ],
+      "trip_optimum": [
+        12,
+        2,
+        6
+      ],
+      "trips_scored": 90
+    }
+  ],
+  "free_midpoint_column": [
+    {
+      "profile": [
+        0,
+        6,
+        0
+      ],
+      "trip_optimum": [
+        10,
+        2,
+        4
+      ],
+      "trips_scored": 90
+    },
+    {
+      "profile": [
+        1,
+        5,
+        0
+      ],
+      "trip_optimum": [
+        10,
+        2,
+        4
+      ],
+      "trips_scored": 540
+    },
+    {
+      "profile": [
+        2,
+        4,
+        0
+      ],
+      "trip_optimum": [
+        10,
+        2,
+        4
+      ],
+      "trips_scored": 1350
+    },
+    {
+      "profile": [
+        3,
+        3,
+        0
+      ],
+      "trip_optimum": [
+        12,
+        3,
+        5
+      ],
+      "trips_scored": 1800
+    },
+    {
+      "profile": [
+        4,
+        2,
+        0
+      ],
+      "trip_optimum": [
+        14,
+        3,
+        6
+      ],
+      "trips_scored": 1350
+    },
+    {
+      "profile": [
+        5,
+        1,
+        0
+      ],
+      "trip_optimum": [
+        16,
+        4,
+        5
+      ],
+      "trips_scored": 540
+    },
+    {
+      "profile": [
+        6,
+        0,
+        0
+      ],
+      "trip_optimum": [
+        18,
+        4,
+        6
+      ],
+      "trips_scored": 90
+    }
+  ],
+  "column_forms": {
+    "source": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "target_counts": [
+      2,
+      2,
+      2
+    ],
+    "assigned": [
+      1,
+      1,
+      2,
+      2,
+      0,
+      0
+    ],
+    "cut_flows": [
+      -2,
+      -4
+    ],
+    "score": [
+      6,
+      2,
+      2
+    ],
+    "sorted_score": [
+      6,
+      2,
+      2
+    ]
+  },
+  "formed_stays": {
+    "source": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "target_counts": [
+      2,
+      2,
+      2
+    ],
+    "assigned": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "cut_flows": [
+      0,
+      0
+    ],
+    "score": [
+      0,
+      0,
+      0
+    ],
+    "sorted_score": [
+      0,
+      0,
+      0
+    ]
+  },
+  "column_drops_directly": {
+    "source": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "target_counts": [
+      3,
+      3,
+      0
+    ],
+    "assigned": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cut_flows": [
+      -3,
+      -6
+    ],
+    "score": [
+      9,
+      2,
+      3
+    ],
+    "sorted_score": [
+      9,
+      2,
+      3
+    ]
+  },
+  "formed_drops": {
+    "source": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "target_counts": [
+      3,
+      3,
+      0
+    ],
+    "assigned": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "cut_flows": [
+      -1,
+      -2
+    ],
+    "score": [
+      3,
+      1,
+      0
+    ],
+    "sorted_score": [
+      3,
+      1,
+      0
+    ]
+  },
+  "sorted_counterexample": {
+    "source": [
+      0,
+      0,
+      1
+    ],
+    "target_counts": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "assigned": [
+      3,
+      3,
+      2
+    ],
+    "cut_flows": [
+      2,
+      3,
+      2
+    ],
+    "score": [
+      7,
+      3,
+      2
+    ],
+    "sorted_score": [
+      7,
+      3,
+      3
+    ]
+  },
+  "balanced_target_counterexample": {
+    "source": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "target_counts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "assigned": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2
+    ],
+    "cut_flows": [
+      5,
+      4,
+      2
+    ],
+    "score": [
+      11,
+      3,
+      3
+    ],
+    "sorted_score": [
+      11,
+      3,
+      4
+    ]
+  }
+}

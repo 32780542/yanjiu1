@@ -1,0 +1,29 @@
+{
+  "corridor_base": "11.24版 36c29a7",
+  "new_seeds": [
+    73,
+    109,
+    151
+  ],
+  "development_seeds": [
+    6,
+    20,
+    41
+  ],
+  "cases": [
+    "222",
+    "late222",
+    "late006"
+  ],
+  "sha256": {
+    "corridor/policy.py": "85fba28f46f263b0b25aa156eab80b7c8bf087d064a16b9f5a9ef048aefcdc5a",
+    "corridor/road.py": "b1151e66850fc88eb8ece0fa4da9e3618d59446de0e3c2ba356bc2dbf099fedd",
+    "corridor/run.py": "0cbe01b0923fe43685ac9d4f1df36fb36a2b730aedb7c2d4e12d41ecddb0556c",
+    "corridor/measure.py": "5acc9cb73143c37306b64313a04d1bbabd70e744115b056cfce67c21c9cd3784",
+    "corridor/audit.py": "77413f2ef1ad881b75ae271e9c70a8533baab6a0281e4e230d042e5acb95b4b8",
+    "cuts/lane_assignment.py": "2e53951f802381ccfc199f625766b4ee1bd470ad816c90a14fca9141b3a7759e",
+    "cuts/history/trial.py": "612d1b72e539722622c1095a8e2f5bfb8c68573fd908a1a2b6d0689274173c29",
+    "cuts/history/history_policy.py": "6c84a636e1130a70899751e910b69159b0e5ba97d714ce4ed3fe0cb3eb3fd90e",
+    "cuts/history/preview.py": "8e93b62e8e5636a64f033a6867dbcd4f748a0db2539db141dc2b5680eade47a2"
+  }
+}

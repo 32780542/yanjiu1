@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes><vType id="local" length="4.0" width="1.8" minGap="1.5" tau="0.2" accel="5.0" decel="10.0" emergencyDecel="30.0" maxSpeed="33.3" speedFactor="1.0" speedDev="0.0" sigma="0.0" carFollowModel="IDM" emissionClass="HBEFA3/PC_G_EU4" /><route id="road" edges="upstream downstream" /><vehicle id="e" type="local" route="road" depart="0" departLane="2" departPos="827.2" departSpeed="28.8" /><vehicle id="r" type="local" route="road" depart="0" departLane="1" departPos="824.2" departSpeed="28.8" /></routes>

@@ -1,0 +1,47 @@
+{
+  "version": [
+    22,
+    "SUMO 1.27.1"
+  ],
+  "physical": {
+    "length": 4.0,
+    "width": 1.8,
+    "minGap": 1.5,
+    "tau": 0.2,
+    "accel": 5.0,
+    "decel": 10.0,
+    "emergencyDecel": 30.0,
+    "maxSpeed": 33.3,
+    "speedFactor": 1.0,
+    "speedDev": 0.0,
+    "sigma": 0.0,
+    "carFollowModel": "IDM",
+    "emissionClass": "HBEFA3/PC_G_EU4"
+  },
+  "dx": 3,
+  "step": 0.1,
+  "options": [
+    "-n",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\road\\native.net.xml",
+    "-r",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\case.rou.xml",
+    "--step-length",
+    ".1",
+    "--lanechange.duration",
+    "1",
+    "--time-to-teleport",
+    "-1",
+    "--collision.action",
+    "warn",
+    "--collision.mingap-factor",
+    "0",
+    "--seed",
+    "271",
+    "--no-step-log",
+    "true",
+    "--duration-log.disable",
+    "true",
+    "--error-log",
+    "D:\\yanjiu1\\keyan1-dec01\\docs\\experiments\\2026-12-01-local\\gap\\deadline-01\\sumo_warnings.log"
+  ]
+}
